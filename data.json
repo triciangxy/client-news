@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T06:56:50Z",
+  "generated_at": "2026-12-07T20:39:59Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,9 +250,9 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 74.95,
-      "change": 0.04999999999999716,
-      "changePct": 0.06675567423230595,
+      "price": 74.8,
+      "change": -0.10000000000000853,
+      "changePct": -0.13351134846463086,
       "currency": "HKD",
       "prevClose": 74.9,
       "dayHigh": 75.8,
@@ -266,8 +266,8 @@
       "changePct": 1.834862385321101,
       "currency": "KRW",
       "prevClose": 87200.0,
-      "dayHigh": 89900.0,
-      "dayLow": 87100.0,
+      "dayHigh": 0.0,
+      "dayLow": 0.0,
       "marketState": "",
       "exchange": "KSE"
     },
@@ -520,12 +520,6 @@
           "pubDate": "Fri, 01 Sep 2023 01:29:02 GMT"
         },
         {
-          "title": "ゆうちょ銀行口座へのお振込方法",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9jMG5OMnh4a0dicVNvLVhFbjBoMnd0N2JEYWNzdVkzR1hjdGFwX3ZRVWxFZXZKMFdJekRwTU1IQ3ktNUNWeVVNdmU1eVpSZmxiVHlrV0c5cENKdmxuVWdBVHJUN1NicXFzOF9YWW1FTE5oQmdQQmdENk9JWTlGT1VWbVRvVFE?oc=5",
-          "pubDate": "Mon, 26 Feb 2018 09:21:27 GMT"
-        },
-        {
           "title": "JAP AN POST BANK Annual R eport JAP AN POST BANK Annual R eport",
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91X1R0MHBSbkp1NmdYVjNDN3F4S1FYX2JOTkZhZUZWMTJ5Qm5lS3l4Wnk1WTk5bmxnR1c2d0Y0VTlydFNjSEdjRTdvQmdfRWwzS0FYQXQ2RVpPTkRuaVUyR3BRQkxmRlJ4eWZvMldBWjQyb1BjQk5aUmI1c3M?oc=5",
@@ -536,6 +530,18 @@
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53VEV3VEJqcGpMMXV1NUVIUTV6b2RhZnNjbGFIRml0SmNkSHotdXdrTTJFQ0dXZUs2MUxXTHJTTDlzR0VnWUpKaXNnc0VVWWdVV2xJMmlKdGtPX1RaMG0ydmNSSkhkNnVTeFVVNWFDTm5odlNPWkdj?oc=5",
           "pubDate": "Thu, 20 Nov 2025 08:00:00 GMT"
+        },
+        {
+          "title": "ゆうちょ銀行口座へのお振込方法",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9jMG5OMnh4a0dicVNvLVhFbjBoMnd0N2JEYWNzdVkzR1hjdGFwX3ZRVWxFZXZKMFdJekRwTU1IQ3ktNUNWeVVNdmU1eVpSZmxiVHlrV0c5cENKdmxuVWdBVHJUN1NicXFzOF9YWW1FTE5oQmdQQmdENk9JWTlGT1VWbVRvVFE?oc=5",
+          "pubDate": "Mon, 26 Feb 2018 09:21:27 GMT"
+        },
+        {
+          "title": "委 任 状",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
+          "pubDate": "Sun, 25 Feb 2018 20:59:50 GMT"
         },
         {
           "title": "User Guide",
@@ -556,22 +562,16 @@
           "pubDate": "Sun, 25 Feb 2018 19:58:30 GMT"
         },
         {
-          "title": "委 任 状",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
-          "pubDate": "Sun, 25 Feb 2018 20:59:50 GMT"
-        },
-        {
           "title": "Our apps cannot be used with some residence cards",
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jZEh0OWJtWTdNWHUtbVVYMFk4bk9VWDFXbHhrMFo0c1VFMm1TMVo0VmR3OEYyQTJlLVpKZzFSRnBBdjVSWTQydGZ0aXZvVU9lWmFVWmN4WEhuTFJIcWdocGpCaUFkUVJSZ0tRTFBLcw?oc=5",
           "pubDate": "Mon, 25 May 2026 05:22:44 GMT"
         },
         {
-          "title": "ESG Investment and Financing | JAPAN POST BANK",
+          "title": "Selected Financial Information For the Nine Months Ended December 31, 2025",
           "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5bnRSbkF3dkc5bXJuV0tKdG1rRjBPd3hPblIyMDRFVkRjb0xub0l2RWh4dXBYY3AtZGNfdU1ZbFpmdlkxM2ZKWXNLaDVqdGxmNWhvMURSbkRzMGlYUU5ibUlHdFVUeGVYcG9kVjQtQWV2WnBXRzZSeElhbnBBM2s?oc=5",
-          "pubDate": "Thu, 12 Jan 2023 17:40:53 GMT"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uaDd1TWNoZzdYOGVqdUNmVWhQZEJxak1CcFRYNmZqeXlfWGQzX2k0bGE4ZFBGZFYtSWpxcnRydW80NFZ3cFdZTXdlVjZRYWstT2xvcFpGUkRmMkU3V1Y3NVFwbm1ycFA2elFndWhOcWlsUzZhWUtz?oc=5",
+          "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT"
         }
       ]
     },
@@ -608,6 +608,12 @@
           "pubDate": "Mon, 30 Nov 2026 08:04:00 GMT"
         },
         {
+          "title": "Powering the Next Phase of Energy Resilience",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlVvRWNxaHV1ejZueXotX2NibFZha2tMd1c5djg1X29yYTNlVjZHLUtualRZMG00X2ZyT0pBemM1cEYzU1I3TWc3bXBQMTFkXzAtQkNwQk53QVJSTmNseUpSLWVFQkhuSHd1SnZvNzJTQWF5LXlpSWhXY0FrSG5VX081bnYzWXAxWkg2clpCTzZJaFFrUXp4UjlEcEdPeFZaZjRSSjVPbjNscXhXYTBhbHg1aFJzd2tvNW1UQkhNRWppLUlwUmt2eTU1ZWU2SlBybE1vdlhLTVZqZw?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 16:34:22 GMT"
+        },
+        {
           "title": "Powering AI in a Resource-Constrained World: Dr. Ilham Kadri",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUmlCWHo5Z3FMZzVRazJmN2k3Ry1qc2JQWFgtNW5sQ1lSZHpQVXhkZVByZi1pWUxvMnB3czZjQ3R1WHdPdlZ3b1RPd0lpUzZ2LXQtVFN6ejRPWDdGRktBbVNXcFhTOE9kOFcwdC1jeUFCbkxWQUVaMmptNXBEZkFaQWM3S0M3ekROY3NfQTAwdDIzSUc1NWxkWHdxaS1JQzIxek1ScEg0Q01aVzJmMzNla2NDb2hIVERsc3I1MU9yamVTOWVWNTB3SmNYMnlfWDF1UGc?oc=5",
@@ -636,12 +642,6 @@
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVEFMMnRmT2plWkdNcG5LdGxhTXlsVm1MUGt1MUE1d0xVbnpLVWdRanBnUUQzSjZEUkJiZ0k3YnlYWE9nSkdaYnpOQmZmdXJUS05nTjVkbGROWXlmemdJek1jYzY4MVV5LW1oVXI1eEEwSzRoUmF6WGlxbzhfVGJ0WWFiM0dtVWV5SmppN2F4RUp4YXlmbzFiLTlqMThGd2RtYXBNNlNYVllxeDFzalBMMllmVnh0eG5XU29ZSFREdzhVMWVzY19RRUFJSVUxelVxMWhDTVc4MUpjMUtvd3JER3YxUUtRbkc3ZU54M21fY3JwOGFDdUhjb0ljMUhiQm14dEE?oc=5",
           "pubDate": "Mon, 25 May 2026 07:00:00 GMT"
-        },
-        {
-          "title": "A New Milestone in Singapore’s Energy Transition",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNjh4eG84T0VucjhxTW1Sc19fRVIwSzJTZTE4UmQxeHdpRFJHbFZsVlZENDd4M3ByQ1UzUTl0Wko1LUFmMXRZcG9EVnVFTDhMWWszclRjT2JRTjVuTm1uejcyd0htdXdfb3IyNW13VGFBWTFhZk1EV2NiV3A5alV6Mm5GSzBZUGdBVVIzbHREYTQtMnF5SzlmNjlPdm5sandCM2VrZWppWXdyQ0hrRldKalQ0VFRTZTlsNkdFejFWd25wam1YMmlHbw?oc=5",
-          "pubDate": "Fri, 24 Apr 2026 07:00:00 GMT"
         }
       ]
     },
@@ -678,12 +678,6 @@
           "pubDate": "Tue, 01 Dec 2026 07:31:36 GMT"
         },
         {
-          "title": "VP, Business Analyst (Public Equities), Technology Group",
-          "source": "gic.careers",
-          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1NtdUZmbU1Wa3JicS1MeEVUZWJmWm1XM05nVTJUeU5WZTM2QkUtN0taZUJzODgzQW84TkZUVEY1ZUhnYWJVU0d0XzFJdEF2MnI4NjB2M0t3bVJuMTM5VzZUcTZBdHNMLVVicTVBYVFwTWNwa2xjV0RiMEp4T3kyajh5UzJVbzVPaDBfcEJpck02dUt4SXg0U0FydkRBV3pfeXJ0NVNQUTh5a3dUc0lIZkN5WGNTSk55?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 13:32:29 GMT"
-        },
-        {
           "title": "VP, Database Engineer, Technology Group",
           "source": "gic.careers",
           "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDl0alJyOW95enVYc3dRdDdzejFQUGdGRjQtRFJ3SVVqVnNUNWx0N2FwR1ZtMTRnZnJtLVZiODJFcTVsLXlURTFNR1lZZjZKWWpUZGZIQk9WbnFzaS1ScENNUlFIZjI4UlVrU2pselpxendIOWtENzVXUVEtSDFVRWNlNU5XbFJxeTlaX2RtaUhBSDdrdDQ0MElSdEw?oc=5",
@@ -712,6 +706,12 @@
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1lHa294cC1FUWxicnhnSzVWV1h0T3B0Tzk5U0RYREIxS01JNEFzN0hEanJMUnN2U09nQkF1TGtqNTlYQ0wyTmtoVC1wZng5VTdJOW93TkNIamt3MWRSRkRWaWx0UHFrLXVmRmV2QURadnprMkJHaUlNU1hURFE1NEdueHNFbjI1NklwUnVGZ3lpOGRfS2lrOUVWZUVoUmlma2VNSl92MHF0RHNM?oc=5",
           "pubDate": "Mon, 19 Aug 2019 07:00:00 GMT"
+        },
+        {
+          "title": "Blackstone, GIC & MassMutual to acquire Goldman Sachs’ shareholding in Rothesay Life",
+          "source": "GIC",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHdDeUdxdzJkWVEyUWRVbTFHRzU1alc3dVNFZFp1dmN4X3dBMmpBZkFlVzU1SmZEVXdONDBCbW5yV0dmdV91T1pyckZiTkdBYTl1ZjJSaW4zQjB0OUNyTVNMZnZRUHhmTXAwZ1FSUl9GSkJDLXJiNFlxWVVPbnpKNjNtdFVDTzRETXpIVEg5a2doZnYxM3lEb04yNENNYlVBSklZcTItRjZ4cXNEb3hieGZBbGJTdUNsRUE?oc=5",
+          "pubDate": "Wed, 09 Aug 2017 07:00:00 GMT"
         }
       ]
     },
@@ -946,6 +946,12 @@
           "pubDate": "Tue, 01 Dec 2026 00:08:27 GMT"
         },
         {
+          "title": "Adviser Online How to Videos",
+          "source": "Hostplus",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM1FtX0ZjZUs1a0o5VndXSTJFOTVGRGRCSFlfLUM2YVEtbkRRSDBWWXU5LTJVSTlPQkphN29raUl0NkI0NllpeDJpM3E4aDNWenBtbmFrS2lhVnVfcVVwTVZnRUVVaEYzTzRnMTlycElESjY4eVpIVV9NSWg0VWJsNWppT1VJS01n?oc=5",
+          "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT"
+        },
+        {
           "title": "What is a ServicePlus Centre?",
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44RmhEWnFDekpHZExMTDRPQmVraW5LcWdOTjF2alktWHJaT255V2VMVDlxOENCTlcyOVl5T1c5cGs4aGd5Y1Zub3NndTdVQWk4YkJndzB1WjdTV2dZaVNpMmdwNVNXOUk?oc=5",
@@ -986,12 +992,6 @@
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVFo0bXg5d3NHdHgxZmt0dnN2SXVoNTJCUDVXYm1BZ3dUVlZKZEpUVS1mYWMxcmh2VUt5UjI0WTVvVl9sWXdJeU52NDM2cjJ1UkNHSWg4X3YwajlxTWJRRnhjazRXaGZQYUduYWYwbk1nN1VIT2NvU3ZnZHVwT1J0YVQwdmRXVUVsdjVpUmpFZVVNX0JfVFN1aUJucUEyMl9IV3J4TE1RSVZfSTMtcHhncVVacnRLS3hfSVlaM1Y3Y2ZmekwtRVdoZWQyRFEydGM?oc=5",
           "pubDate": "Tue, 16 Dec 2025 10:21:42 GMT"
-        },
-        {
-          "title": "Pension end of year performance December 2025",
-          "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS29LZERadjljejlKYnRvY0FQNlJDNVdaR3NWZy1tVUZLVjFrMXFHT3YzOGNwUUtlVWNNQzk3TThDVUdpRmZFdkdESkgtbnRxTDBoMGgyY25TY254SW1EcVczRDY4VzBzUWhtNlJUS2YwbnpyMDZEN09ZQXhQZkgteEU2OWFTVjJtRDg3c0xjd09OVHZjSEt4Z3Z0dXBMVHpMdkdpRFgxWQ?oc=5",
-          "pubDate": "Sat, 07 Mar 2026 12:29:40 GMT"
         }
       ]
     },
@@ -1003,6 +1003,12 @@
         "query": "site:tcorp.nsw.gov.au"
       },
       "items": [
+        {
+          "title": "Weekly bonds outstanding - 4 December 2026 - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xVDhOOE1HQnVlRGdqN3Ffc0hJZGwzZFdCV2hUckZlMHN3WHJnVzBTa1RRZzRnei1UQUJ6MW1CcjhrN3VDblpKZGx6cHFObFk5VzNGTE5fOE9kTjVBU0FjWEtHS1BvWTV0Z3Y1X0psWWFVWkg4cncwTFlLLU4?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
+        },
         {
           "title": "TCorp secondary market turnover datahub – September 2026 - TCorp",
           "source": "NSW Government",
@@ -1056,12 +1062,6 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMipgJBVV95cUxQXzJULXQwYjNDNXdkc3R1NnJVc2Zta1NvRTd0UURMUDE0dVhlZllSU1dBNkNzWENUdElfRWx6eUhMNVZqRURyTHB4VmhJNFhlUnVNUUNXUlNUNnkwNEhhNFBKUjZYZGNjamlDbHhtMklYcjFwRC1PbDlQZTVmTEN6T1F2Q1laVE5NU1FRbkVwX2NLZDhDS1l3SUJzSjQ4N2J0b3JXQzBkMEpuWHZIMFRrdE5ld25vMDdXVUJHRWRYWmVqSEQxb1N2amswTnZYZThUV3VQbGRYSEZ6UUdXS1J3cDctUUNXcXlxemM2cmxCMjVPRzhrd1h5Mm1oNElVbFRzQVpzWVlVcEFmZ1VfSHRaRG1xME5iMGhYT2NDZ205VGU3Z2ZFSlE?oc=5",
           "pubDate": "Thu, 24 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Market announcement - TCorp",
-          "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMilwJBVV95cUxNQzBRUmNQQnRfMWZ3Znd3a2xEbXByWjBnZkpNYVpOQVpES1lGMy1HcGFvTC1vSlhfUWtyS25MbmhJMHRuYTdFaHBZNGhtZnN3T1dwcGlDX0ZVWEttREV4Y1czSHpWY1I2dVkzcXVmZlNLNmdsS3AxWm5GWTFMNlJFWlE0SVVNLTlKY2JUcDRRUGlrZ1BBa3ZPanNhOGY1UTRPWlFDdDdIclBCeWs2QzRJdDUzRnJWRU84V3Y2SlY3VG94Y0lLYWRzZDNTWnY0ZkxpRUJUNW8zcUxTaVNjUG1xdE9udjNCanpfNDAyXzRLZ0VXRzVkejFwMWVXcV9Zck9rd0pWM25FQUtlUjBvaGIyaEM2Z2owb28?oc=5",
-          "pubDate": "Thu, 23 Jul 2026 07:00:00 GMT"
         }
       ]
     },
