@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-04T13:28:38Z",
+  "generated_at": "2026-12-07T06:56:50Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,46 +250,46 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 74.9,
-      "change": -0.6499999999999915,
-      "changePct": -0.860357379219049,
+      "price": 74.95,
+      "change": 0.04999999999999716,
+      "changePct": 0.06675567423230595,
       "currency": "HKD",
-      "prevClose": 75.55,
-      "dayHigh": 75.9,
-      "dayLow": 74.8,
+      "prevClose": 74.9,
+      "dayHigh": 75.8,
+      "dayLow": 74.45,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 87200.0,
-      "change": -700.0,
-      "changePct": -0.7963594994311717,
+      "price": 88800.0,
+      "change": 1600.0,
+      "changePct": 1.834862385321101,
       "currency": "KRW",
-      "prevClose": 87900.0,
-      "dayHigh": 88800.0,
-      "dayLow": 86600.0,
+      "prevClose": 87200.0,
+      "dayHigh": 89900.0,
+      "dayLow": 87100.0,
       "marketState": "",
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1686.5,
-      "change": -55.5,
-      "changePct": -3.1859931113662454,
+      "price": 1661.5,
+      "change": -25.0,
+      "changePct": -1.4823599169878445,
       "currency": "JPY",
-      "prevClose": 1742.0,
-      "dayHigh": 1734.5,
-      "dayLow": 1685.5,
+      "prevClose": 1686.5,
+      "dayHigh": 1704.0,
+      "dayLow": 1652.0,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 3099.0,
-      "change": -62.0,
-      "changePct": -1.9614046187915217,
+      "price": 3050.0,
+      "change": -49.0,
+      "changePct": -1.5811552113585026,
       "currency": "JPY",
-      "prevClose": 3161.0,
-      "dayHigh": 3171.0,
-      "dayLow": 3099.0,
+      "prevClose": 3099.0,
+      "dayHigh": 3158.0,
+      "dayLow": 3041.0,
       "marketState": "",
       "exchange": "Tokyo"
     }
@@ -304,10 +304,22 @@
       },
       "items": [
         {
-          "title": "We Relax – We Calm the Mind Yoga Programme - Mankadawala Maha Vidyalaya",
+          "title": "AIA Healthiest Schools",
           "source": "AIA Healthiest Schools Programme",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTFA5TmpVakpBUzRmanhDNDIzQ2NSYmJZUHVBeUlETkV0Z1hfbWhsWkRRVEhySHZmVTF3cGNQZjhSQWVPYU15cUt2dDJVSFBFcDdseUYybEwxZFlzVVBsa3J4Vi1rWjU4eTFQOUo1VA?oc=5",
-          "pubDate": "Wed, 26 Aug 2026 12:43:58 GMT"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1USlFYY0pJdU1VMWNZeEVKOXBCaHFNTGFfWnExVjVSLUVjb0pEZUdFOVVRY0lsVkQ4TFFnWW4yTHM1bkw0WDdnRkU2VE9UTkJpRXBFbDFtYV9mdndORmhBZzVsTm9YTFdtcGR1NnlBYw?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 23:07:33 GMT"
+        },
+        {
+          "title": "AIA Healthiest Schools",
+          "source": "AIA Healthiest Schools Programme",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QMDlkajN6ZzVOMjYxcGRKMlEyczU5b25oMURsT002S19IcEJQc2lVMmpsRkFURXREY1o0LXpBODNtZ0VoQzg5ZExTZldzZWVIMVhCT3JucjhQU0ZBNWlfc0Y5UQ?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 15:13:14 GMT"
+        },
+        {
+          "title": "AIA Healthiest Schools",
+          "source": "AIA Healthiest Schools Programme",
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sTjRNNkVkNzc4Z1NqY0ppLUxoRDJBZGJwb0xBSjdDS1Z0cnhrU2hQWXRZZFRpYkxBU2o1aFpZSURXSi1YbTdIRnJjX3Qwak9zRHlEUFYtYlNmU0ZYNlRrOTF0RWEtdy1yNlpR?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 03:43:16 GMT"
         },
         {
           "title": "How to recognise social anxiety disorder: Causes, symptoms and treatments",
@@ -350,18 +362,6 @@
           "source": "AIA Group Limited",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFpBRUotNWtsc2RMbFNDWDFqbl80Y3ZGR21GUUpDdmQzZ0VZVGJKZXg2WkFCVWNXTExSUWJiX1BzVDluUHJRTHFBVEhxLXNGRElQbnZPQTh4SUdMc3JfUWZpbkdnV1VoYzdZbk5VVGlVRWxWTkNONVNhSG1KZ1dvQkNDZGZXaGRET3FLaGp1YjJDbnpOaUFkWEdTSGxFQVg1Ull0MzlsOGRnZ1pJZUJpc2pEUlF4TmFFNkoydVRLZGlLUHlHOHBSeXpsTlpEY0k?oc=5",
           "pubDate": "Tue, 18 Dec 2012 08:00:00 GMT"
-        },
-        {
-          "title": "Breadcrumb Component | AIA Qi Design System for Navigation Context",
-          "source": "AIA Design",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vLVNLb1U1TDJkdE9ySWlnOVF2VGlYUmpIeDAzUkhfMGtyTVVJemU3NE9ycUk1RUdUWW45V2FpaG5SV1F0ejBGYnRVNUszVFk3QkVfc0d3?oc=5",
-          "pubDate": "Fri, 14 Mar 2025 03:44:03 GMT"
-        },
-        {
-          "title": "Healthy Finances",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1S2lEdDJRMnNDQU02M2s1ZFlqUTVYdnR2VDVEMWQyV1ZtdDh0bzE0ZG1SWURueUxucDR5MGNGWm91RW91a0dEb2hGQno5TW40bnRub25KV0tLVGY4ZDFhaGlvSkdlTksyajBfclhObTMzdVZ5d0VlS3d3?oc=5",
-          "pubDate": "Fri, 22 Jul 2022 04:22:23 GMT"
         }
       ]
     },
@@ -374,7 +374,13 @@
       },
       "items": [
         {
-          "title": "Shinhan Financial Group",
+          "title": "Shinhan Bank",
+          "source": "신한은행",
+          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1KTC1pZ1MzZm45RnJFRVpFVUlkbzZfSHZXUEtSdjZEb21zUmpMUlJkT0czcnZvelQxWHo3TQ?oc=5",
+          "pubDate": "Mon, 01 May 2017 16:42:16 GMT"
+        },
+        {
+          "title": "Shinhan Financial Group-ESG Reporting | ESG Report",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0WUtKSWlnMklxUGtNUENZZnA3M09NcDJDNnJLak5hY1Q4SEJkWURmVWVLVGViTUFRbzJGRVllc2hWNFZPMUNxZ1NGQnE2OEdjcU9PeXZ0aUJnbVd5Z1E?oc=5",
           "pubDate": "Mon, 29 Jul 2024 07:38:36 GMT"
@@ -426,12 +432,6 @@
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84Ymw4c0hMYjdaYVVkMlgtdmpTSjNIQ2VYazQ0Ul9hZ3gzNVUwcS1mVWYwWTBjVmpRUVcxR3Ezb2tybXVBMmhMZWV3ZFZPNjUxb1o5eFpralZBc2Ixck9iQkw3cUs?oc=5",
           "pubDate": "Wed, 24 Jul 2024 02:36:04 GMT"
-        },
-        {
-          "title": "Shinhan Financial Group-History | Growth",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zVzROSlN4Q0FPWmctX0tMeEZCYXB1bld5bTN5VkxQMWZ3QXJBYTY0a043YU9WVUxDX0xBU0JsTkFIWGx5eWhicnlmcUlWWV82QzZTV1RjdW0zcWpX?oc=5",
-          "pubDate": "Mon, 29 Jul 2024 11:19:17 GMT"
         }
       ]
     },
@@ -514,16 +514,28 @@
       },
       "items": [
         {
+          "title": "Japan Post Bank Debit Application Method (Website Version)",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFo5M0QzMWhYVjR2NlVwbWlCNlNMcGY4aEFJZE50WVdSbV9BSU82bENYd0hDV2pwSk04SjI1VkliQnFjV1hmNHhBUjlTbTlvQmg4QTROc3VOZ193YlhCX2dJMWRvemc0MUxRUnlTTkh3OUN1ZzEtSzNwR1J3Tmc4dFJRNGlTNlI5bzFiNUNn?oc=5",
+          "pubDate": "Fri, 01 Sep 2023 01:29:02 GMT"
+        },
+        {
+          "title": "ゆうちょ銀行口座へのお振込方法",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9jMG5OMnh4a0dicVNvLVhFbjBoMnd0N2JEYWNzdVkzR1hjdGFwX3ZRVWxFZXZKMFdJekRwTU1IQ3ktNUNWeVVNdmU1eVpSZmxiVHlrV0c5cENKdmxuVWdBVHJUN1NicXFzOF9YWW1FTE5oQmdQQmdENk9JWTlGT1VWbVRvVFE?oc=5",
+          "pubDate": "Mon, 26 Feb 2018 09:21:27 GMT"
+        },
+        {
+          "title": "JAP AN POST BANK Annual R eport JAP AN POST BANK Annual R eport",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91X1R0MHBSbkp1NmdYVjNDN3F4S1FYX2JOTkZhZUZWMTJ5Qm5lS3l4Wnk1WTk5bmxnR1c2d0Y0VTlydFNjSEdjRTdvQmdfRWwzS0FYQXQ2RVpPTkRuaVUyR3BRQkxmRlJ4eWZvMldBWjQyb1BjQk5aUmI1c3M?oc=5",
+          "pubDate": "Tue, 01 Jul 2025 07:00:00 GMT"
+        },
+        {
           "title": "FY2025 H1 IR Presentation",
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53VEV3VEJqcGpMMXV1NUVIUTV6b2RhZnNjbGFIRml0SmNkSHotdXdrTTJFQ0dXZUs2MUxXTHJTTDlzR0VnWUpKaXNnc0VVWWdVV2xJMmlKdGtPX1RaMG0ydmNSSkhkNnVTeFVVNWFDTm5odlNPWkdj?oc=5",
           "pubDate": "Thu, 20 Nov 2025 08:00:00 GMT"
-        },
-        {
-          "title": "委 任 状",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
-          "pubDate": "Sun, 25 Feb 2018 20:59:50 GMT"
         },
         {
           "title": "User Guide",
@@ -544,34 +556,22 @@
           "pubDate": "Sun, 25 Feb 2018 19:58:30 GMT"
         },
         {
-          "title": "Press Release \"Financial Results for the Fiscal Year Ended March 31, 2026\"-JAPAN POST BANK",
+          "title": "委 任 状",
           "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9ROWZ5a1lLUkczSHhRTGZrYWVBUEx2RFNYbl9MT1o4ejRHR3FBRGN5M0Q0V1hQb3E3V2p1Nko5cXRNb2NqYW9Xcy1jVHN0WGFKaks2YUxPaWI4WWhVc1hPMzd5ZlVfcEFydFBhNDIzVlY3NTBSUU82QnhLUQ?oc=5",
-          "pubDate": "Fri, 15 May 2026 11:08:46 GMT"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
+          "pubDate": "Sun, 25 Feb 2018 20:59:50 GMT"
         },
         {
-          "title": "Japan Post Bank Debit Application Method (Website Version)",
+          "title": "Our apps cannot be used with some residence cards",
           "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFo5M0QzMWhYVjR2NlVwbWlCNlNMcGY4aEFJZE50WVdSbV9BSU82bENYd0hDV2pwSk04SjI1VkliQnFjV1hmNHhBUjlTbTlvQmg4QTROc3VOZ193YlhCX2dJMWRvemc0MUxRUnlTTkh3OUN1ZzEtSzNwR1J3Tmc4dFJRNGlTNlI5bzFiNUNn?oc=5",
-          "pubDate": "Fri, 01 Sep 2023 01:29:02 GMT"
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jZEh0OWJtWTdNWHUtbVVYMFk4bk9VWDFXbHhrMFo0c1VFMm1TMVo0VmR3OEYyQTJlLVpKZzFSRnBBdjVSWTQydGZ0aXZvVU9lWmFVWmN4WEhuTFJIcWdocGpCaUFkUVJSZ0tRTFBLcw?oc=5",
+          "pubDate": "Mon, 25 May 2026 05:22:44 GMT"
         },
         {
-          "title": "External Assessments and Endorsement of Initiatives | JAPAN POST BANK",
+          "title": "ESG Investment and Financing | JAPAN POST BANK",
           "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1LcnJrRHNpd1lUU0RYQVgzbjhWY3lEdHQ4Q3JEZzk3WGF6Q19sREVqRWxzVDVGUTRUdVlzZGNDaUpxZDE3Z3dNTEw4dlZoOEdzdkMxV3pVNC0yaHZGNm1fdGN4UjhlSkRGOVU5NHdtYw?oc=5",
-          "pubDate": "Fri, 10 Dec 2021 11:47:32 GMT"
-        },
-        {
-          "title": "ESG Data | JAPAN POST BANK",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTE50TC1ZemRnRENkZl9nX3QxbG1LNUhzMzA3VEw2UUpVdHh0RjE5N0hZS0xHRE9EaW41dmhkTXRfUkNnNExBUG42QkVpcmxlTU1IUFBKSGlDY1MwZGdDcXRjNVJjQ1lQb1pyaUN6QlBIRDh0U25M?oc=5",
-          "pubDate": "Wed, 26 Jan 2022 17:51:59 GMT"
-        },
-        {
-          "title": "Stock Listing and Stock Procedure-JAPAN POST BANK",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE9lVjEyQkduQU1NQW9nb1hwY2g1MU1xUmZ0OHFsZGNUQVBXbzJyUm9TUjd4bUlGWk1JVEFfZjlkOEtvVXZVM3k5dTh0eUhnU0JBZ3VTUWZOSHVyQ3ByVXlQbkd0SFlIQXBzczdzSElGWQ?oc=5",
-          "pubDate": "Tue, 27 Feb 2018 04:40:19 GMT"
+          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFB5bnRSbkF3dkc5bXJuV0tKdG1rRjBPd3hPblIyMDRFVkRjb0xub0l2RWh4dXBYY3AtZGNfdU1ZbFpmdlkxM2ZKWXNLaDVqdGxmNWhvMURSbkRzMGlYUU5ibUlHdFVUeGVYcG9kVjQtQWV2WnBXRzZSeElhbnBBM2s?oc=5",
+          "pubDate": "Thu, 12 Jan 2023 17:40:53 GMT"
         }
       ]
     },
@@ -596,52 +596,52 @@
           "pubDate": "Tue, 24 Nov 2026 04:03:37 GMT"
         },
         {
-          "title": "Temasek Sustainability Report 2026",
+          "title": "Beyond More Power: Building Resilient Energy Systems",
           "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdllPbG9wLWxtZlBTNFN3QXBxY040RlFpNHBkVmhJcGt6Zkl2Y2hNSEtTUGtXeDVIMXJ1VWxDSXVrU05xZlluUm1LUmhKZk12aGd5b3ZCN3hqSEZDZkdQZEZZRlRxQjJTRGhGSkxCSllXMDZrTUk4dklJaEZRUEhvYXk2TVVZZ0RlQ1hqZFZ4NW5fdEsweklPa0JlS09KaTlzdF9NNjNheEZibTI4MFRZYjVkWWY4dw?oc=5",
-          "pubDate": "Wed, 08 Jul 2026 07:01:21 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNVWFWc3Rnc19JOTNtT05DaXJhY2gxWmVRR3lXNkVIcFB3aHV1SjJSNHpXaU9RQlRrY1Vnd0pYMkxqbHl4VGMwNzBYNDB5WmJNMXRBTW02TGxHcG44Ujh3Z3A4QVBGWnlwSko4bVJ3bXBVNDlPWjlUcjREWWRxZHRFa2x4ZnUza1pTM2d3U09EZ01VT3NHdlRmUTJBUGxEbHF4QTBhVTZaZFYzZmpjeUtxSWt6MjJYMUtRSGwzQTNrQW1FN0ZaZFp5VUZkcXRHbjVlS0V6WVVhU3RIa0JHUlpWQkIwaw?oc=5",
+          "pubDate": "Tue, 24 Nov 2026 07:58:54 GMT"
         },
         {
-          "title": "Careers",
+          "title": "Investing for Long-Term Growth and Resilience in the US",
           "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTTZzaEtNNUJkQUI4T0lVbGtWSGg3bFRGODZ2eURTNnBfTTVHd2tON3M1a3U3cnV3ZHZoRGtzTjVVazExcU5ySElUQXdlczJFRHZCRFVSVTJTdw?oc=5",
-          "pubDate": "Wed, 01 Dec 2021 07:41:52 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORzRJcnZtSDVmd2xMWUtLdThFaXpYNC11LTQtNGJLWFlnV1YtSmRrUHdCdXJ5UHlCMXBTU0lIS3NjdWxWek1JY09zdWpRRy1Wb2N6b1lwcDdtNVNNWnc5WWU3YUtrdlNEcExOZFd0Q2YxUnpNRGFhUnpnTU94OVlrSVNIRU1FU1NQM2tISjg2U0RYYXN2cHp4Q2pUWUtkWDFMZVNDZVl6MTFpQTEzLTUwTE1sVnFxaHF0cEwxR0xXVUphRWhHNEdBREdOdTJWSlE?oc=5",
+          "pubDate": "Mon, 30 Nov 2026 08:04:00 GMT"
         },
         {
-          "title": "Temasek Review 2026 Media Briefing: CEO Address Video Transcript",
+          "title": "Powering AI in a Resource-Constrained World: Dr. Ilham Kadri",
           "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOUkg1M3dWS09MZjVYdzhkQU45X3JnZGltN01tRl9sMm5JTlRlcXM0MFB2ZXNUdFFybjNtcGsteEluZ0wzMXVYXy1OUk9VVW50clh0c3VCY0Vmd0g4M1lGWnpERTV4THVGSjZXaHZLS0NVaVI3anFraEI1NmxVYTBWY3YtdlVIWjRla1pEeWJ2SVFFNzVhdHVrU1owSVJ4WnBSNkZBaWZPUkRQcXZvZENJMmdSeW5CUUdpSjBPSXpDNWFTTWxJX0NKZGE0WXZMT2NaWEE?oc=5",
-          "pubDate": "Wed, 08 Jul 2026 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUmlCWHo5Z3FMZzVRazJmN2k3Ry1qc2JQWFgtNW5sQ1lSZHpQVXhkZVByZi1pWUxvMnB3czZjQ3R1WHdPdlZ3b1RPd0lpUzZ2LXQtVFN6ejRPWDdGRktBbVNXcFhTOE9kOFcwdC1jeUFCbkxWQUVaMmptNXBEZkFaQWM3S0M3ekROY3NfQTAwdDIzSUc1NWxkWHdxaS1JQzIxek1ScEg0Q01aVzJmMzNla2NDb2hIVERsc3I1MU9yamVTOWVWNTB3SmNYMnlfWDF1UGc?oc=5",
+          "pubDate": "Thu, 03 Dec 2026 15:56:15 GMT"
         },
         {
-          "title": "Temasek Appoints Susan Wagner to its Board",
+          "title": "AI Is Advancing Fast. Is the Workforce Keeping Pace?",
           "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQWjY2RHhIdm1CTkhGWGxTVlBrVk93MFFLczRnazk3MFZUTkM4RUlSTzBLcUJ2cTFzWlpCZExuNV9XQ2FSMmtzSFgweXIwWVUySTFTYmF4QjRVYkJQeHFUZkVCS01OLTU1MUR0aXpaRDhaZTl4Wl9reHVkZG9DVlRhVDlsbnNGUmMwZmdjdHJHTHhoc3gxZW1XQ2RpS25vMjdYU0o3U2tiYjZMZFd3bmRfXw?oc=5",
-          "pubDate": "Fri, 25 Sep 2026 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQcEFnWjB5ejY0MGVkNjhNUTlTaGtORGNRN2RMUUVKbG5MZThpOGVQUjdTWm5QcldISEwtbGpzM1F4blRTVDBubUUtSFZhRDdPempsV2xYbUJ3NjFDZ0xpMDdNQjNoSDBjbVBSekVqVmFCeG4tSVpXS3BQQktSRXAyV0RYajhfQTZwUjhndUZfUGppNE10VThBUlFPd3J0LWFSMzBqSGx4NVpZMy01YXRHVDZERzhScHBTZ3BuazBtTFFMNE5TMnlsOFIzZjU?oc=5",
+          "pubDate": "Thu, 12 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Contact Us",
+          "title": "Backing Innovent through a Decade of Growth",
           "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE4wcDI4VUdFV3RnS0JTVGt6SlZCS2Vmd2doT1FYNm5VZDRRX3JqdldpOFdCZ2J6Z2szUGVZQjBpZENkczRnTVZiUi1hR0ZLUnBmWWc?oc=5",
-          "pubDate": "Thu, 05 Dec 2019 15:58:36 GMT"
+          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWW1HZUVyWm5qWXAtQmU5Zk5xWjQwVDFILUZka0d3TTRXbzZTOF82eEY5NGQwTGwwWHdvQlZmeTlZbkdpN1pSWWJCNWw0dWFndDRMbEtJdnZmeHpiTFNERmRaUGtmWnNpTGYzcWNaczQ0OUFXMmp0b3IyWTIwckFFa19zeFRVNG5idnZwRWNYV29BRFp3S3JxYVRRMFNPSEJYTWRzbGNzZ2I2TDRwVFJ3Rmpidjk5b3luUno1b3BTUQ?oc=5",
+          "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Our Investments",
+          "title": "Associate/Senior Associate (12 months contract), Operations (Trading Assistant) Job Details",
           "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE55bVpKRlJMU1ZBTDZqOGNtM1NYWVpzYTdRbklwSi1MMm5vV2c2eENXelQ3VnpfMXJyZnlIYWZqaDJKclNJTUF6TlV2ekF6RDB1OXNERWQxQnQ?oc=5",
-          "pubDate": "Fri, 03 Dec 2021 08:55:17 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWDlRSEVudFFhUDRQbUVXQWE2Y2FBRE4ycXpqN2xsMm90MTA5QlFFQ2ZaN2pPclluZzZCdDhyamtwbGJvM1g2NDk4OEN2X1NwMXJxaHVuNEpVY01qbExPQjBybW5ZSTNtOUx3Um1vbUNUSndOSlRidGhnUG5hQ1dNcFdXU0lqSDhDSjNmbnFMZnMtUDZEdS10S21IeXdtV3hmMktwaDJySEVwajIxTk5NR1M3MGYtY3M3VzZvZkFlVEFJdkIyVXZwcjBNYWdnVElGZWRpQmRB?oc=5",
+          "pubDate": "Wed, 18 Nov 2026 18:10:07 GMT"
         },
         {
-          "title": "Newsroom",
+          "title": "AI and the Energy Transition: Enabling Efficiency while Managing Trade-offs",
           "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9qbFdicmswNVM3QkdqZ2JaNFBKZHYwSDNiM29jUWN0M1RVdHhtRXhEd0FpYUVKREF5RGVVcnpGN1d0TDV3QW04ZmlqQzgwYWRmb05kQTdndktHNUJQNE5vcExLN3VNUGZHSlE?oc=5",
-          "pubDate": "Tue, 30 Nov 2021 20:51:40 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVEFMMnRmT2plWkdNcG5LdGxhTXlsVm1MUGt1MUE1d0xVbnpLVWdRanBnUUQzSjZEUkJiZ0k3YnlYWE9nSkdaYnpOQmZmdXJUS05nTjVkbGROWXlmemdJek1jYzY4MVV5LW1oVXI1eEEwSzRoUmF6WGlxbzhfVGJ0WWFiM0dtVWV5SmppN2F4RUp4YXlmbzFiLTlqMThGd2RtYXBNNlNYVllxeDFzalBMMllmVnh0eG5XU29ZSFREdzhVMWVzY19RRUFJSVUxelVxMWhDTVc4MUpjMUtvd3JER3YxUUtRbkc3ZU54M21fY3JwOGFDdUhjb0ljMUhiQm14dEE?oc=5",
+          "pubDate": "Mon, 25 May 2026 07:00:00 GMT"
         },
         {
-          "title": "FAQs",
+          "title": "A New Milestone in Singapore’s Energy Transition",
           "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAwcEdaOEw2SGp1b2lLdHFlZ0U0ay1xY3ZUcHBYaE5PQnRpbm01ckM2bVAzUW1NSVlLaHl2emx5UHlINm5LNmo2cUlDcmpndHhOMzZJaWJ3?oc=5",
-          "pubDate": "Wed, 09 Jul 2025 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNjh4eG84T0VucjhxTW1Sc19fRVIwSzJTZTE4UmQxeHdpRFJHbFZsVlZENDd4M3ByQ1UzUTl0Wko1LUFmMXRZcG9EVnVFTDhMWWszclRjT2JRTjVuTm1uejcyd0htdXdfb3IyNW13VGFBWTFhZk1EV2NiV3A5alV6Mm5GSzBZUGdBVVIzbHREYTQtMnF5SzlmNjlPdm5sandCM2VrZWppWXdyQ0hrRldKalQ0VFRTZTlsNkdFejFWd25wam1YMmlHbw?oc=5",
+          "pubDate": "Fri, 24 Apr 2026 07:00:00 GMT"
         }
       ]
     },
@@ -654,64 +654,64 @@
       },
       "items": [
         {
+          "title": "AVP/VP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Equities",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeG1XMkQtNnpHQmM2UXI4LWhGZ3Z5VTgzdXlhcGZPZ1ZxWU5xdWE0OC1yc0c0YllONDFvN280a3NJRHhkczltdTBXY212VkxUaG85Y28wSlE0NEN6VWRyU1NuWThZWEZrQ3hTNzhrRmFOWE1qYS1pS2tXMFJCcXc2dl9mTnE3djJoVldnRWJuWVBvd0xielJvb2t5akVQdmtSMS1EVGtkZDRUcC00cElDRWxnZEltcC1GMUpWem1ob014VlpjMm9EU1NVR2dMVTdpQkFhcQ?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 11:10:23 GMT"
+        },
+        {
+          "title": "GIC",
+          "source": "GIC",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HRGRXMlFIZGpyMEVUck5XaVBQM3JlbkY2YjN6ZjRiS1NkOWx2Q2JOWjlCRW5Tbk00T1pUd0RWVEJCU3M2UmVkSG1xMHY3RUV6eW5NNUZjalNweG1qVjh1ZmV3QjhZOHNqa1owd1NwVWVDTm8?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 21:37:56 GMT"
+        },
+        {
+          "title": "Associate/AVP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Fixed Income",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYTNickFnWHJuVkVISWpHS1l3alVqRDZ6dGJodzZBTlozb3AtbFM3alBKVE43ZzNLQXZpcV9QQ3QzX3FleU9BUU0zaVB0NUdfV1JCdldoa0ZsallXLW5kelpwMTllX3lxaTdnV3F6bGRFSXNzU0NOaDBscjItYzNlU3BBZkxrWjduMGtuN1lwT3lBZW5md3QtTElxQW42NHNyc1FkMjJCd3dzQTQtd0d3QlJqQ0lSSVJWbnY5aVNBd3lMeVR3OVp4U0ZFVGRzdWJET0xfTVZkMUc2Y3pMd0pBSTlxMWtkb00?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 22:00:13 GMT"
+        },
+        {
           "title": "GIC Announces New Partnership with TRIAL Holdings, Inc. for Further Business Growth in Japan",
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1RqNlVuR3UxLXVGUEpUd2wzRFdHajl3bkEwTXhCUkxzZWRqWHBiOU1ZcXFDdEFKNHA2YUNKTnhzUlFDOGlHVGoyRVFnX2pOMmJkVGxnWWs0UjBWZXc0QjBGNlRvYWVEQXYtOThtNkRHS3AxOEFaMDk0NFdNdU9iRnVWWGpFSlpmTVN4RnpZemlobFpfbTdMQWJVUDBJWjdLSGNiVmhOZ3N1THNTZkF6LTY3bWVUQXBLVHV4V3I1TkFhTnhIV3c?oc=5",
           "pubDate": "Tue, 01 Dec 2026 07:31:36 GMT"
         },
         {
-          "title": "Pricing the What Ifs",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnbk54UkU2NG5lT2k1MmZwSE5tOVd2a2lMZmUtMnNwZEtpajdlWmpKcEJTcXJ2aUhxbm53OVJacTFOMl9KT3laRF9GeURiRnZzbDFRcGpidVRFdmk4UU1aV0VYcUZjMFFoakNPVGFCQmJYTTJGQm00dQ?oc=5",
-          "pubDate": "Thu, 19 Nov 2026 08:00:00 GMT"
+          "title": "VP, Business Analyst (Public Equities), Technology Group",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQT1NtdUZmbU1Wa3JicS1MeEVUZWJmWm1XM05nVTJUeU5WZTM2QkUtN0taZUJzODgzQW84TkZUVEY1ZUhnYWJVU0d0XzFJdEF2MnI4NjB2M0t3bVJuMTM5VzZUcTZBdHNMLVVicTVBYVFwTWNwa2xjV0RiMEp4T3kyajh5UzJVbzVPaDBfcEJpck02dUt4SXg0U0FydkRBV3pfeXJ0NVNQUTh5a3dUc0lIZkN5WGNTSk55?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 13:32:29 GMT"
         },
         {
-          "title": "Liew Tzu Mi",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE5lS3NPckdmTllic2lwSENHS3V3Ri1CWVpsZnM1bUx6R2xWQWw5b19zRGtOdnVTTy1zeDdubDlFeGVxQkpNNlpIX1RoNjhRQnJDWE5LZGZDdWZLWnBjNW04ajl2U2doNDV5U25mcHR3?oc=5",
-          "pubDate": "Fri, 17 Jun 2022 05:05:29 GMT"
+          "title": "VP, Database Engineer, Technology Group",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNRDl0alJyOW95enVYc3dRdDdzejFQUGdGRjQtRFJ3SVVqVnNUNWx0N2FwR1ZtMTRnZnJtLVZiODJFcTVsLXlURTFNR1lZZjZKWWpUZGZIQk9WbnFzaS1ScENNUlFIZjI4UlVrU2pselpxendIOWtENzVXUVEtSDFVRWNlNU5XbFJxeTlaX2RtaUhBSDdrdDQ0MElSdEw?oc=5",
+          "pubDate": "Tue, 10 Nov 2026 06:28:21 GMT"
         },
         {
-          "title": "Macro Outlook",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE5oS192S21oc1dTMlBwdC1RN2tnUjIteTFaQURpbExCdUpXNktDWkhpMnBkXzNlZm9PNm1FM3NQcjNzaWJ2RFJyYTBqdTBWUzJyNE5GWnMwTkQ4ellY?oc=5",
-          "pubDate": "Fri, 21 May 2021 16:21:27 GMT"
+          "title": "Associate/AVP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Equities",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxPRGMteDltVzFiZjNzcFRqbW1jMHdnZWhvX1Z2VHdPaHdlNVJoT0lGTTFTV2lpQUhSTGlvUFlkSUtuUnQzYmZQWktzYUZKeGRuSVdFRlJKb19FWWZkeUQ0V0I2eGVkSi1odDRieHQzS1RmWVJjODYwdnZNNWpzLVpDekRoamNtd3I1NWZ1OFdTblpyRHdFYzM5MGFoMTBDckhadTItWTR0dlZoLWNxRHVFQWkwU0hDQnFXMzZGaWJtZFpaYXVpTFhRTzBJWHh1bnJHbDA3MWpoLV96MHFzUU51aUlR?oc=5",
+          "pubDate": "Wed, 11 Nov 2026 00:47:07 GMT"
         },
         {
-          "title": "Contact Us",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTFBmR3hPX3JzX0hkM0txcVBzUkpwVHdvdkpIaGhHMDlCUnhKMW9sMDFGb2MyZVkyZ1BkYW5DLWJxeTBXOHJtcnlsU0Z3?oc=5",
-          "pubDate": "Wed, 21 Mar 2018 22:23:30 GMT"
+          "title": "SVP, Security Engineering Lead, Technology Group",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPVEIxR3BiQ1puOGw0WGtkUGlSSWhVYnpfT0xqVWR6dUJNODN2U2lCWkNjWHVyUnVNYnFySklfQmNVQXI4NGNKQkE4TjQ5X2VpUXdLUWtwWmV3dXoxM3B2WlNmbC1DMm1iMVgzQm9iQUVpR3VLUDNRM0VvbEVpSl9PYlRMbUVGSTItTFQxTC1zT1hUOXZQTDFUWFcwQWQ5ZVF6R2ppUWNwaWQ?oc=5",
+          "pubDate": "Mon, 16 Nov 2026 15:01:22 GMT"
         },
         {
-          "title": "Dr Prakash Kannan",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE1Jb2paLWJnSzh5QlRBWW00UTdJOWFNUlBkUGhUN3pYeVZfZk5kRzlEVmNDRjlJOUhiNWdQNTZIX1lSMFozN0ROdmVIcHBuR2NudnU5MEZyOEtURk5WcW1zenFnZVlWQjhNb1BIUlFDZFpGRXk0dXc?oc=5",
-          "pubDate": "Mon, 08 Jul 2024 09:40:12 GMT"
+          "title": "VP, Site Reliability & Observability Engineering (Datadog, Arize), Technology Group",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZWJaQXN5em9lcjhUME94SEZVcGdENkpERlNmR05ieERTc0d4bFJqaldqYjFqM1VITUl2S2RmYU5NVkRZWjVCRzFVUXkydXZtaHctZDNDeVo4OUVFLUZQcW1abFpqX2hIb1dnSzUwTERUNUt1MnZkckdJYjhhZWV3YlRXeThtd0VzZ0FOcWFpd1VtREhBWUgzbHdPd0UwSVd2ekoyLUplSEkwb242VjZ0TnhMNXJnTGFJcUtaM20wQ2tCUWpnTFFaVU43WllBMGNpdGl2elpVYm5YWDlTLTJ3?oc=5",
+          "pubDate": "Mon, 16 Nov 2026 16:51:49 GMT"
         },
         {
-          "title": "Santiago Principles",
+          "title": "GIC acquires 25.1% stake in Lendlease International Towers Sydney Trust",
           "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE9MckxwbFZ3T3RVdGc4QkpzT1hlekNSXzBDXzFUUXNKWFlyOC1UWVRXZ3FCUzl5R0pKTnNyS0t5TkQ0TmVGdDVhYkEyMEs2RWJ3eng1RW9qZ2JvRHVKZXpoWlVxajlTVnpL?oc=5",
-          "pubDate": "Fri, 21 May 2021 15:21:10 GMT"
-        },
-        {
-          "title": "Cai Wenzheng",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE5LZ2pIQzhHM2V1VjR6LWs2Rm12ZlV4cEZzUWY2ZU1kbDM5NVNWYzU4NzgtanAwOXFORWFyMWJRdm9FRWZzeG5IZFE2dHE1bVQ5akN1NktmZnBaV0Y4N1RTVjFUOS1hTHl0cHBfTGkzTQ?oc=5",
-          "pubDate": "Mon, 03 Jun 2024 19:06:06 GMT"
-        },
-        {
-          "title": "Wealthsimple Announces $750 Million Equity Round at $10 Billion Post-Money Valuation to Accelerate Growth",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxOM0l5VDhKNm5USUNLTTJOWDVEWkVEcVhka2xGMWw0SnpBaUhyLXJ3aEtXeVhVdmYyeHphMVRKZ1NvbnlOZ0RrUXExTjZnOTBHUjdxMFlSSTlCV2RyZWx1RW5hUy1QcW54bFVEM21VM3VDSXhNU3FRMGZUZ0M5aDd5ZHdLWTFOY3NCSktCU2FFeW1uUEg0dzZnRHBaVTd2ejVpd1V2V2ZBaDFLN29ub2Y3dU5qRjZ0bE9FTkd5eGI3ZVI0c2p6SVNHTXYzQmxEZGZxOFdIeEZoTQ?oc=5",
-          "pubDate": "Tue, 28 Oct 2025 07:00:00 GMT"
-        },
-        {
-          "title": "Girish Karira",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE1oS0pmUl9pX2ZWT3FlZUlCQXlsdHpIT3FjTUR3LWVzSFJjM3hTcWNacXpkNzBFMlIxamZyTFFEV2hWNl9ma0NQSlFPSmc5M1pLazY3eG9OR0loTWVrNE9qV2c5eU14ZTZvZzhna1ZFLVg?oc=5",
-          "pubDate": "Fri, 24 Jun 2022 12:14:11 GMT"
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1lHa294cC1FUWxicnhnSzVWV1h0T3B0Tzk5U0RYREIxS01JNEFzN0hEanJMUnN2U09nQkF1TGtqNTlYQ0wyTmtoVC1wZng5VTdJOW93TkNIamt3MWRSRkRWaWx0UHFrLXVmRmV2QURadnprMkJHaUlNU1hURFE1NEdueHNFbjI1NklwUnVGZ3lpOGRfS2lrOUVWZUVoUmlma2VNSl92MHF0RHNM?oc=5",
+          "pubDate": "Mon, 19 Aug 2019 07:00:00 GMT"
         }
       ]
     },
@@ -794,64 +794,64 @@
       },
       "items": [
         {
-          "title": "Overview │ Our Portfolio │ Investments │ Korea Investment Corporation",
+          "title": "Press Releases",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMibEFVX3lxTE5nSXV1RXRWeEtYUkl1eXliSFE4YnM5NXlZZWlpUGlkYVg1U0RpWUJWN19DV21jZWRjX3FkUktKYlRUU2Y3NmkzeDVwQl9RV0w2R0tCamc1eTVwLXBDNGdhSXlMN002REtLVGRPbQ?oc=5",
-          "pubDate": "Tue, 01 Jul 2025 03:47:22 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LOGtzQzVFdG5Lb1JxX01hV3FtYTlIeTRoYS1LMTI0Rnd1azhaTm5vcEFtU3F3bnFzcmNzOThJZ2lkclFseDJhX1VSSjJMWTVpQXltR29rcEM5WEU?oc=5",
+          "pubDate": "Tue, 18 May 2021 07:00:00 GMT"
         },
         {
-          "title": "PRESS RELEASE",
+          "title": "Job Opportunities at KIC(Tokyo Office) | Job Openings │ Careers │ Korea Investment Corporation",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE4zSGRhRVIxVEpWc2ZNZnRIdDVBTEJoYWJpd0F4S0xNR3VOUGY1U0UwMmtWUF94U2RibFpFc2xHMWRMVGhrdnpQekZONnF1RXlrOXE0SjV1QjJVOEU1bXc?oc=5",
-          "pubDate": "Wed, 17 Aug 2022 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE1zYjFEQXk4ME5QLVNNUms4TEw3NVJHc2J5WHhzQzhEanZwWm1CbmpseHJZN3EwSGE0NllfUHpXTmdLTXpxM2pzdnZENHUtRkhUaXpsaV9Kaw?oc=5",
+          "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "Job Opportunities at KIC(New York Office) | Job Openings │ Careers │ Korea Investment Corporation",
+          "title": "Press Releases 리스트 │ Latest Stories │ Newsroom │ Korea Investment Corporation",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE81eDFhQWZvYzZhUWJMd2hvN3ItYldRd0UtZDctMV8xc2c2Y1YteDRFN0o5TEpQMTRhTXNocHRwa2wyZjZveDVHa29qSUEzeWE3czN6ZXJVOA?oc=5",
-          "pubDate": "Mon, 27 Dec 2021 08:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DOGxwRUFkcG9xVnpxaG1yZG1ZSkhwOXp4aUpuSnktQVI3VGxtWTRkYjEzdTlIVXBtRGtqR1dsdkhQdm1fS0pYcXZVWl9LOGJRSHZ4Q05uY2U?oc=5",
+          "pubDate": "Mon, 07 Jul 2025 05:21:28 GMT"
         },
         {
-          "title": "San Francisco Office │ Our Offices │ About Us │ Korea Investment Corporation",
+          "title": "Benchmark │ Our Portfolio │ Investments │ Korea Investment Corporation",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE82WEFUTk9VNklhZjJRbmFYTmJHVGRHQUI1TDRnN0VkWE9wWEdVNXhsSERNbV9iN09SUE9Ta1c1dWNZS0xtLTVyZ3hKWk9uZWJwN3FzcVJhWjFqbVgtUWVjNk9jWXVkZk5yX3E0clBn?oc=5",
-          "pubDate": "Tue, 29 Jul 2025 23:31:34 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4MzNRUTdUS3luTkxmZWVTc1JnaTdTMERod01JTGIzWmhtN3MySThvUkhPeXl3OV96c21XLXgyM0o5aUJzek5QOVI1NDIwaXZ2Sm16SmtQY05BcU5zNG9nZHp3?oc=5",
+          "pubDate": "Fri, 27 Jun 2025 04:39:25 GMT"
         },
         {
-          "title": "Invitation To Bid",
+          "title": "Untitled",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE5yTjZYUUx3V0VrOTlnUnhQZHFjUERCOVBsZjlLNGtIc0JHc1ZvTTc1UUZsME9UOFA1U1JRLUx4by1TMnF2UVNEQ3llbXBiTThtU3k0RGktQlZORDRuY3c?oc=5",
-          "pubDate": "Mon, 20 May 2024 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaaUhlZ3dfWmRnMXh3enJaV0tnaW9QYlduSGFlangtbmhuZ3d1WFZVYmEyd1BMZjFBenUxNEZ1MkxnTnUwRFFvRXhZdFlzbDNsbW9YVHl0VEJSSVJjQ2I5V2pGQVFZRXE0eWtyaXFyXy1UUGJSV2R5TU9B?oc=5",
+          "pubDate": "Fri, 12 Sep 2025 17:18:18 GMT"
         },
         {
-          "title": "Announcements 리스트 │ Announcements │ Newsroom │ Korea Investment Corporation",
+          "title": "KIC 2023 Annual Report",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFAzZldKOVpxZXVwb0tLS3hfWlI3OTJoSWZCMlZ0TEhwejFjMWRkaE15a2RJUVRrdkdONzExbGhTVnFxcXMyc1JPTkJMeDdnSkc2OWlmekRrYnJsTE5E?oc=5",
-          "pubDate": "Mon, 23 Jun 2025 05:23:37 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE02djlxbk1mNDZvOVctakZpVDVEX0hhR3ZLS2tZTXF5RnNja3pSZkV2TzFhQkFkbmFGRFphNU5wVzZGb293Sm1VVzN2ajNRb0pXZmkxNw?oc=5",
+          "pubDate": "Fri, 12 Sep 2025 16:42:14 GMT"
         },
         {
-          "title": "Job Opportunities at KIC(Singapore Office) | Job Openings │ Careers │ Korea Investment Corporation",
+          "title": "Press Releases 리스트 │ Latest Stories │ Newsroom │ Korea Investment Corporation",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE5Zcm5iTjZqTVpMTmFEQjZtcV9hU3NCdEI5cE9sYjh6QUpDa2RTN29jdEQ2bFVobE91cFBuUjdadUxPTjdYeUdzdGEteDFCOHpFczE2amZ0bw?oc=5",
-          "pubDate": "Mon, 11 Oct 2021 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xX2ZKSS0xWFJ0VUNBbndqMV92M1NBTzNGbWVDYmtGaUtIdUJCeUlyVkJWZm9HOVNBa3dNVHRQd0wtOUg4Y3IzLTMySkFtbG1WXy1DaTZfZw?oc=5",
+          "pubDate": "Mon, 07 Jul 2025 05:27:18 GMT"
         },
         {
-          "title": "PRESS RELEASE",
+          "title": "Mumbai Office │ Our Offices │ About Us │ Korea Investment Corporation",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE4yZjBydWNkZF9uNzBVQ21aWTJDUzdjRmsyUDdGWkRJTzVlUDVLcEdoeklEaG5CYWkzMnB5akRQMWQ2MHZmWjJJWnN5R0llTGVqaFJ3YmdEdW4?oc=5",
-          "pubDate": "Fri, 15 Jul 2016 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SenRuRlJXYTN0aUtoVGN0VzJielZpRk9nNFEwLXR1a01TQmNlZ203X0V4eWFzanMyeHA2TXZETWdnRy1qSXZ6UTY1a0d5b3duMFVkMDZNSlpEVkM0bjRTTzRMMXo?oc=5",
+          "pubDate": "Sun, 16 Nov 2025 17:05:31 GMT"
         },
         {
-          "title": "CROSAPF 2014 - Welcome Remarks by Dr. Sang-Jik Yoon, Minister of Trade and Industry and Energy | Speeches │ Latest Stories │ Newsroom │ Korea Investment Corporation",
+          "title": "Client Privacy Notice│ Korea Investment Corporation",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9oMFJ6Y0JlUDVsMUVRNVJfMU1xMzR4TEQ3SmVZUWFzbXhmRjFwcE9Pb0d5dWt4ZkgwVHNQYmFDSnFzdGZyQ2tPNEJvYlROLVMycWc?oc=5",
-          "pubDate": "Tue, 16 Sep 2014 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Ca2pUOElDNW9yX1ZLeE5KM1VyU3FoQktBUmszNHhiNzZQS19lcExYRU9qekozcE9tUllaQ1pIa3NGNlVfTTNQTkxTaUM?oc=5",
+          "pubDate": "Sun, 22 Jun 2025 09:03:18 GMT"
         },
         {
-          "title": "PRESS RELEASE",
+          "title": "Co-investments │ Engaging Korean LPs │ Empowerment │ Korea Investment Corporation",
           "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9BenpPYUVfc3BYWTRmSTJpY1RhT29zZmxwRVdNeW13ZlptMEtrR0JUSjZSa1V5RkxpNnp0QzBDbFRMMVU5bU52enhOYmZYMVAtRHJoS2JGckhiY3JSV0E?oc=5",
-          "pubDate": "Fri, 30 Jun 2023 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsR3lFNHBWSE96QkhnbEZWOWcwOEFsNjBhTmszQi1teGFkY1VyaXMwYUdjMng2RlJJOXJpMnlHQlEwT3hKZ0h3UnRTS0hpOC1rNUFxSlFvNF8tNnlaMmI2ZlFPbzRkTGJpQzE5SWQ3Vy1wOV9j?oc=5",
+          "pubDate": "Sat, 28 Jun 2025 22:19:53 GMT"
         }
       ]
     },
@@ -864,10 +864,22 @@
       },
       "items": [
         {
+          "title": "Press Release",
+          "source": "기금운용본부",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1zcWUtZk5oZnNmZ3dWVHBrZjRpa0dmS3FFc21pWEcwbWwxd3QyYzJVU0NuQ1Rrb2lYYkpjeU9NUEItVF8tbjA3VDZrSVdLSWl5VS1WVjUzRm5DWDBRcC1qaEdXVThJS0NNdjFPYmt4MVNtS3hoVDFrdA?oc=5",
+          "pubDate": "Fri, 28 Aug 2026 07:00:00 GMT"
+        },
+        {
           "title": "National Pension Service",
           "source": "국민연금공단",
           "url": "https://news.google.com/rss/articles/CBMihAFBVV95cUxPMjAzSU9TTU54d19Vcm1YX3E0c3JEOUdfdGNzc1FnWjBZLWdMNUM1TXd3b01ORHRBd3ZYNzVGMXFzYlk0TmVsazdNVDlPWmZUUXM1SGI1SGgwVXh6bThUYUV5MmRhSjBPeVUzNUM1UWgtamZDejdrS051R1lvTHRvZ2JIYXA?oc=5",
           "pubDate": "Tue, 24 Nov 2026 01:22:50 GMT"
+        },
+        {
+          "title": "영문 0709 최종22.indd",
+          "source": "국민연금공단",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE53b25MdnhOZDdkQjAxWHJvckVqM0tFMVNrcnBNRzJ2MG56Z29BRFYwRXlUR0duTnlRWW9WanV3Nmp4ZjBLam5kUmcwcUQ0NlI2WnlXajEwRjZxV21iRjFmdTBJV0poRW9s?oc=5",
+          "pubDate": "Mon, 27 Jul 2026 21:53:48 GMT"
         },
         {
           "title": "2024 National Pension Service",
@@ -888,34 +900,28 @@
           "pubDate": "Sat, 06 Jun 2026 18:27:34 GMT"
         },
         {
+          "title": "HAPPY PENSION LINKING GENERATIONS",
+          "source": "국민연금공단",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1wb3FaYlo1dzJ0VHBSVnpGVFZpOE8zcDhfV2pGdjZMZDBlWlN4cncxQml5X0dWX1JfdlJ3T0M1YVgwRElpR21udEkzdEdvNjJhRHh1bmFGNElwbU5fYlgteWx4enBBQzFJeWZZQkxNdXZPdy16djl5QlJQSXY?oc=5",
+          "pubDate": "Mon, 01 Nov 2010 07:00:00 GMT"
+        },
+        {
           "title": "National Pension Service",
           "source": "국민연금공단",
           "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQRGYzTFR4cUZmUVI2ODJuUXBMeWNUOFlsOXBCV0pUbnhrajdWU2F4bmhxMHBhREo1MVpZUndnX3lPcFlZaHozRUxxcy1MX3JfZHAtbkZ4eG1SQmt6UGhFeUxCYXdxYnBOVldfV1RkbkJ6ajI3Nnk0U2wzNUpFSE1DWlJTMTNnYzYz?oc=5",
           "pubDate": "Thu, 28 May 2026 10:18:09 GMT"
         },
         {
-          "title": "National Pension Service Investment Management > Publications > Press Releases",
-          "source": "기금운용본부",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE4zWE1KTkVaUE1WcmZVVExxR1Z3UkRrYWhoYlM1SXNqRjE1cVhZbklOS0xBSjREeHdOUjljNkVZQ0t1RWR5Wk1kV3pCTk1HSWI2QXgtV1hIdUJiLXJEVGFrYXBrTTl4al9xR1dNdXZuUjdEOTVaMTZCdlQ1SFdFUmM?oc=5",
-          "pubDate": "Wed, 07 May 2025 03:20:37 GMT"
+          "title": "National Pension Service",
+          "source": "국민연금공단",
+          "url": "https://news.google.com/rss/articles/CBMihgFBVV95cUxQMnJmVmJRQk5feDJPNF91QnZnREJkX3hEbmp0N19rSlU4WXVlVkhoTlRDd1VqeVhSMlp1eGJoWGVzRWJNTVVjZVozTW00VHlZQW15eXkyVDdtVzBMV0NBMEhqXy13SUdFNmtSTTNuRm9XeW5iT0hfQzdFZmV1NnFqY3dFNWdqUQ?oc=5",
+          "pubDate": "Fri, 15 May 2026 12:48:43 GMT"
         },
         {
-          "title": "National Pension Service Investment Management > RI Activities > Shareholder Activities",
-          "source": "기금운용본부",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wSUR6b2JoRFJvTXlQVUw5d3I1SXVwSUpiSGFCN0NkWWRMVkRvY1RTaVpRVWp3WHJCaGx2Mm9hSG0wRXRDM25ZbmJrd1ZMYVlfZVpDaWowWUl1cXhaVkZyVWhNN1ZEZUQ0N1E?oc=5",
-          "pubDate": "Wed, 07 May 2025 07:04:27 GMT"
-        },
-        {
-          "title": "Executive Fund Director & Chief Investment Officer",
-          "source": "기금운용본부",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YVXFRR2NmTEFvdlpiSU9aMUFpTGtndzc4NHZ6Z3FtdVBYaENuSkFnQWJUdWdOM0U1VDBYWGYyTmRSVmxMcTUwVGdHWXVZdzR0NHBOb2NZbFVNc0dmZzY1S1FWem1sOVE?oc=5",
-          "pubDate": "Wed, 07 May 2025 03:20:45 GMT"
-        },
-        {
-          "title": "National Pension Service Investment Management",
-          "source": "기금운용본부",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Pa0dlNzRXeGtqN3NyRWpZS285UWg3MnhqaTVsSm1qSXJ6cjNPeTE1WC1HN2lTRkRCcGdvWkZnRHFSVE0wOW02TDZB?oc=5",
-          "pubDate": "Tue, 06 May 2025 23:22:09 GMT"
+          "title": "National Pension Service",
+          "source": "국민연금공단",
+          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbmI1UXU3cVUzRjlOeEdLNjZsN19velN6WktSaE9TOFhqNDFlVzQ1N2hsQ2phMnc3WEI0U3JLYk1NdzVWdWxDdS1LNVg5MkxxQjJ5UV96dXduLXRzWFNpcVhDTkFYX1FocUNoZGRkTlFsOHUzcXVNQ3h1aWxWVXBOMDZJQ0k2VWxEX3lpME40WU9aUQ?oc=5",
+          "pubDate": "Wed, 07 May 2025 04:17:22 GMT"
         }
       ]
     },
@@ -940,52 +946,52 @@
           "pubDate": "Tue, 01 Dec 2026 00:08:27 GMT"
         },
         {
-          "title": "Retirement Bonus",
+          "title": "What is a ServicePlus Centre?",
           "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjTlgxbzlvTzY4TnBNTklaSTNRLUJvV0NYdDdyWmE4VFJiZDI5SW1IaG5faExJcWpPLTRLNGJtbFpSYnlzQzhTYUhYSE1uczBJM0hveVJIN3NOc0Y5OTl1T0w5NzJSbFdaWnUw?oc=5",
-          "pubDate": "Mon, 10 Nov 2025 08:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44RmhEWnFDekpHZExMTDRPQmVraW5LcWdOTjF2alktWHJaT255V2VMVDlxOENCTlcyOVl5T1c5cGs4aGd5Y1Zub3NndTdVQWk4YkJndzB1WjdTV2dZaVNpMmdwNVNXOUk?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 04:01:58 GMT"
         },
         {
-          "title": "Hostplus Statement on Cyber Incident",
+          "title": "GOVERNMENT SUPER CO-CONTRIBUTION",
           "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9qbS12elhfelJ3ZnRBeVZPc0dhMERNaFNoMEZraWZERVZtUDM3aWNiRkJrVlk5MU92R01LWngzTlRyaTRDZEpZLXh3RmlLc1ZXbl9HQ0dfekhsYW9CSURwZ0N3R2NYWkFMcE12SzhkY0JxNVJKTUlBR1hNNEZlN1E?oc=5",
-          "pubDate": "Fri, 04 Apr 2025 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbXJCQWZMSXd2VE5DSDFxVTlZZklFVERtYXdGa1MwNFVHRmJPRkl2U3QxTnFtV2Q0OTg5UzhOUndLcFhhaHpSa0VuQlJkUS13eHJ3OWhsT056NW1sLWpXSmlIbEZwVDBZYzhseWt5R3NhNnpkaWdwNUl0QVNFOHhIbkZmbDZvLUdzNVoxdXQtQWl4NDRZRUZrSHB4b1B0WHRkWTdEMmZ4X1V3YmZkVUJ1WW1rNzRCQ2U5cmZralBvX2dNUUgyWi1xZlBxQzZiRVFRSHJxUWZ1TGY4RzA?oc=5",
+          "pubDate": "Wed, 01 Jul 2026 07:00:00 GMT"
         },
         {
-          "title": "Choiceplus",
+          "title": "MINUTES OF THE HOSTPLUS 2024 ANNUAL MEMBERS’ MEETING",
           "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQmtGaDhKNHlyY1g0a2tKSk5pbEJJLTdYQ3JBY2hDQ0lsOGNIR2ZDLURQYWZWdlYxM2ozS0piLW9QbDJEUDdvdWlVeVhZNll1aV9YSGFRMVoyWjg4cXlaSVZpeWoyTy03UmlVR0Z0YXBBb1pHY1VjYS1ldFExLUZVNExiQWMtNWtrWFkycUg5UTNkRERUQjNkQ2lJTU13SER0SWNJa2ExRnZIa3F1UmtxUQ?oc=5",
-          "pubDate": "Tue, 27 Dec 2022 02:57:01 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxOSXo0MTc5MVpVcmJkQUo2VVctNXRxSW1nclM3TWhlZVJ5MW5TdVNWRXpSOXVEc25LTWthSHU1NXZsZGNqX184RHNyaW9ndE90WTAzcDV2Zm1QajViZTNaOVF3MnhGSXp3YXdkc1Jna1VubkdnX0RFNm9oeXNia1hWOC1BZ1VZWXpTSUtiYU9ZSEZBRWprTEdXTnhwZXBzSTFnUTVmMzRNRUU4czV2VUZlVUlpV0Z6ZTVLOTVKWmVkQVJtWFdHR3hnV0cwVTdZVzBxa2c4eWpR?oc=5",
+          "pubDate": "Thu, 05 Dec 2024 08:00:00 GMT"
         },
         {
-          "title": "MySuper dashboard",
+          "title": "Meet our trusted Financial Advisers",
           "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOaktaeXFUQUItYzBrb3ZHUXY5YVp3Vm9MWXJkYjd1SVRJaXhzLXo3T1FWUkpfeVFMX2NfcWhNTVJCX1hRbEc1SUhOYkhzOTktcGo5SGhjdW9MT1ByM3BWMzVaUGljdWFsRW94Vm9MUUl3MTk5TldId2I0X1JvVF9zODFTbTN1ckdXM1RVaXBIeVhYUHRJaWRNVjd3?oc=5",
-          "pubDate": "Tue, 06 Dec 2022 19:30:55 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPN01Zc1o5TElOeDJPcmFJVHlBNHZUbDl2WVA5Qmc5WWJ3MEwyY2ZZUlhDRlZ6OVFQSDlIVG16c05FNXVBazdmRjJrOHJ1VVdRYjZaelV0WVlEbWVicWRiYUFXVmZYM1dXX0dvWDYtUnNibUVMUTFISFpPSHhlUDZLbzE1TFZuYzA5OFc0TTlrRWpjekZCLWRKQmlfN1BmbjhIMS1IbGdTTWdGTXZDV2JLNnUtR3FjaG9IS1I4SkdUT0c?oc=5",
+          "pubDate": "Thu, 16 Apr 2026 02:58:19 GMT"
         },
         {
-          "title": "Online enquiry form",
+          "title": "HOSTPLUS SUPERANNUATION FUND ANNUAL FINANCIAL REPORT 30 JUNE 2026 Registered Address of the trustee is Host-Plus Pty. Limited Le",
           "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE9sSUZfS0dzbVZkenBKMnZUZzhvaHdVVXVuXzgxaloyeFE0MmxneGQxMWdwcG5JaDZLS1FBZENtcnRxcWlqd2txbVFBeEpJQlNqWTh4bWFoOUhRUkFjVnN2SmxaVlpVMTRtM2g2akJYX1U?oc=5",
-          "pubDate": "Wed, 07 Dec 2022 02:11:24 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiigJBVV95cUxOMEJxTElIYnBPRGlSVHdoU2FCSmJCaktieXlCOEM2dGlfVnNWUUZXRTFWYTBNMWtOUGdzei0xSnlXZ1hjV2licHZUcE5vNmJzeThqUVBVekw3VWJqRkg3cDNoRXJZZjFWOWNub1g0RnpOZEVYZ0p5M2ZReWxxWDhmQmQ3YTVTV2xmZ3U1Y1lVZWxMRjlTaTlpYWNPLWppTGZwWUdmT1dlZ1NFMkJRbzIxRHFNT1NlMno1YXhmVzBYNkdnX3ZOR0dGcHBFanNJZjZ4STFGbm1hSk1FWjhJNUNSY2FmZHBMMlpDSV9NN0htRDFKNlRPb3g4MzB0ZzdNSEN2UnRfOFp3Vzh6QQ?oc=5",
+          "pubDate": "Tue, 30 Jun 2026 07:00:00 GMT"
         },
         {
-          "title": "Helping to protect your super from online fraud and scams",
+          "title": "Review -",
           "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5kYV9nd1hCdnBaQUxyc0I0bnlOYUI4dV9VZGlUei0xLW9vSDVnbjAtLVM5dmhlQTEwR05wU1I5VkZUMlFHVGpBSjBJVVl6U04tbzhrMC1SNFAyemo0ZVF2R2g3WEF5c3hk?oc=5",
-          "pubDate": "Tue, 25 Jul 2023 15:41:35 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxOSHF4cUh5aV9IWVAwX0FDU05xNnZxOWtDNzN2NEJOcnQ5LVVqWGM1NjZadm1BNmNhTjF3RXJjOU4tQkpSS1pxVGMwYjlpdWROS20wa0VGRnpyeExfZXZpMWRELTc1ME9STnNvNXE5WXdWdjM0RjJmTUFNaFo4V0lBZnhUTnJUUk9lYkxvbzBPeHJKRExxaUhHYjRkdWFONmRJdWM1NkdJRzQ0RGpzZWc0UUNZWi04MENsLUdyUTQwbndPcWpuYXloV3Axc05MelcxcEMyQ3VfUF9wOVFaaTZsRQ?oc=5",
+          "pubDate": "Mon, 30 Mar 2026 07:00:00 GMT"
         },
         {
-          "title": "Hostplus Executive",
+          "title": "HOW TO TRANSFER FUNDS FROM A SELF-MANAGED SUPER FUND (SMSF) INTO HOSTPLUS",
           "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMimAFBVV95cUxPay11eG9XdTItdzFMaUpoRG5NWXZVT2lmTEpiOGdybXhQY2JfWDBiNm5FTHllaFRJZ19Jd2RmcF81RmVab0sxWVlxenRzNjhaVWFpMlJDbGZPY05ma2lNQW82NFJtdC1lZy1XenRrOTc1MUszdGdNSlNTS3ZhUGlfQlRWUnQ1UjFqejVBZXJnaTU2SzF4UXdyZQ?oc=5",
-          "pubDate": "Wed, 07 Dec 2022 05:03:54 GMT"
+          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVFo0bXg5d3NHdHgxZmt0dnN2SXVoNTJCUDVXYm1BZ3dUVlZKZEpUVS1mYWMxcmh2VUt5UjI0WTVvVl9sWXdJeU52NDM2cjJ1UkNHSWg4X3YwajlxTWJRRnhjazRXaGZQYUduYWYwbk1nN1VIT2NvU3ZnZHVwT1J0YVQwdmRXVUVsdjVpUmpFZVVNX0JfVFN1aUJucUEyMl9IV3J4TE1RSVZfSTMtcHhncVVacnRLS3hfSVlaM1Y3Y2ZmekwtRVdoZWQyRFEydGM?oc=5",
+          "pubDate": "Tue, 16 Dec 2025 10:21:42 GMT"
         },
         {
-          "title": "Contact Hostplus",
+          "title": "Pension end of year performance December 2025",
           "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFBKVFBQNk5lc2l2Z0NUTTZSMnJnUVY1djdfVEc1NHdMOERHUEs1QTN5Wnd1NmNMbEk0bjFaM0tLQUFQeURRWVJtekExYWtSQlN5Njd3MFBn?oc=5",
-          "pubDate": "Tue, 06 Dec 2022 21:04:05 GMT"
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS29LZERadjljejlKYnRvY0FQNlJDNVdaR3NWZy1tVUZLVjFrMXFHT3YzOGNwUUtlVWNNQzk3TThDVUdpRmZFdkdESkgtbnRxTDBoMGgyY25TY254SW1EcVczRDY4VzBzUWhtNlJUS2YwbnpyMDZEN09ZQXhQZkgteEU2OWFTVjJtRDg3c0xjd09OVHZjSEt4Z3Z0dXBMVHpMdkdpRFgxWQ?oc=5",
+          "pubDate": "Sat, 07 Mar 2026 12:29:40 GMT"
         }
       ]
     },
@@ -1010,22 +1016,16 @@
           "pubDate": "Wed, 06 May 2026 07:00:00 GMT"
         },
         {
-          "title": "Monthly economic report",
-          "source": "TCorp",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5PdVpldV9PRWJzME5oMS1qOHNzSTBpZ0psZ1EtMzNvZmFwZ1VqeGZiMEUtaG5aUEVDakRjek1jcDJ3akFhcm5haVN6akk4NVZZN3F1Y05ncjBCUlFid3hFZUJVWlFidHg3NGFMcndPNVQ2clZkM2ZxWTFDZzBGZw?oc=5",
-          "pubDate": "Fri, 02 Oct 2026 12:25:47 GMT"
-        },
-        {
           "title": "Annual Report 2026 - TCorp",
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85RDZRSU9kYl9OLVc4WTVDallGYmVjYjRRRHdnbWU1N0lYZGxyWmxCckdSZlpKQzFmaTdoeXMtUzk1YktVWW1WVG8yV1BHOTJlRXNPZXlLSndPbm1oRGFGQzdoajc2MThpRFJjTlJMVQ?oc=5",
           "pubDate": "Thu, 29 Oct 2026 05:35:32 GMT"
         },
         {
-          "title": "NSW Sustainability Bond Framework 2024 - TCorp",
+          "title": "TCorp Q3 FY26 Funding Update - TCorp",
           "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Fa1VodlA4aktpX3ZkT0hoNnBYLTJvR3BIYVQxSldiaS1OTlUyWW0yUU5sVGJoczNWdUhBR2hvaWdxYmhCbHA4NGZ3MWRPRms2ZENfams1YTJDMk9BSkh6dENqTENkTGdsUlZBZkNRdktxRjVhclZQN3JkVVhWUQ?oc=5",
-          "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBjY0ZYS3J6ZXdCU3hEclJGUEtMeHN6UUIzUDN4NzRHUVN4Q0dQUklfdjFUdmk3MmN1Rlp4Q1Y0d3dFUXNPNHpPZm0xUVlsWjdDNXRzaHMyWEk5WkF4OFkxQUFtZ25HTkprdVJJ?oc=5",
+          "pubDate": "Fri, 24 Apr 2026 11:49:05 GMT"
         },
         {
           "title": "Article by TCorp Head of Investment Research and Strategy, Ali Parker - TCorp",
@@ -1044,6 +1044,12 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE54VGV6WDRPS1pGVm9wUzc0Q2c0SnZqWGpiYlJLajk1RnNMOWh0OVNzOFVWMEhfS1dSZGZ4RkdBbTJndWZ5MTFIa0tRUk5tNG1BcUNXclV1VklnLVZmOGJjX1hLZEFIblpqa2xGVl9JWGowWUl1QjF1dw?oc=5",
           "pubDate": "Wed, 09 Sep 2026 12:22:36 GMT"
+        },
+        {
+          "title": "Fireside Chat with Rob Kenna, Chief Executive TCorp - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPLUd6SDNaYlJEbnBKdmdzU1ZMT1NIMGM5RUFud0hNamY0SW9CTUF4RnU5TEQ0d2x5SGRWSThOSmFJZGJ3R2I3QUNhZzl2RVFWTzVvQzNtb2JHUXg2LWxnV29TcmdYWDRkZjZsUllSWWxIclkwZTZGTHU3WWx5UWVBd3FZUUhhTlgwYVlfSjFWek56UzU2a3c?oc=5",
+          "pubDate": "Thu, 02 Apr 2026 07:00:00 GMT"
         },
         {
           "title": "Market announcement - TCorp",
@@ -1086,12 +1092,6 @@
           "pubDate": "Thu, 29 Jun 2023 10:17:31 GMT"
         },
         {
-          "title": "Investment in the European Infrastructure Debt Fund Managed by DWS | Newsroom | Nippon Life Insurance Company",
-          "source": "日本生命保険相互会社",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuSmtFTDlkQzItMkxmMGZtNkFHbHl2Z0FzU1pvcTA0Z0drQ1pLVS1zanNHZUZqa09fenZDQnZHLVNYSUZtVGVoY01La2FTZUJUSVN4SzFwanRXNHpOUUJj?oc=5",
-          "pubDate": "Tue, 04 Nov 2025 08:00:00 GMT"
-        },
-        {
           "title": "Global Subsidiaries, Affiliates, and Representative Offices | Nippon Life Insurance Company",
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9Balh0NVZTak1keXRMNVNLZllrVEIydlltalVKamFGTlFhVjE1SUdic09OY1F6SldZTi1EVmhmcEsxYXBXaEcwLURYN0pMRDd6cTY3ZmJDd0l3OVlvdTlPdUs3OFhqN2UzbnFMUDZ4N252QldvZnY4LXp3?oc=5",
@@ -1126,6 +1126,12 @@
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vTEVXSVdwM3ZrUmJtdHdhSVU3TF9EcmMyR2JNQ05icEhSOTA1cG5mRVRLX0pPdkFKZDhyY1VUTjM1QmVLV2hQdkk0dEpiSG05YzB3S2VWaU14bEVZVktiMEhsaw?oc=5",
           "pubDate": "Thu, 29 Jun 2023 13:15:42 GMT"
+        },
+        {
+          "title": "Reports and Publications | Nippon Life Insurance Company",
+          "source": "日本生命保険相互会社",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fYVVuUXQwanZJaDh5cGIwQzcyaEdqeGNxTmYyeEFiTGl4TThhQnczMnRuTDlIMnZtazdKTU81ZnJGeXFRR01rdFRpN2JHZVE5?oc=5",
+          "pubDate": "Mon, 16 Mar 2026 01:21:57 GMT"
         }
       ]
     },
@@ -1138,10 +1144,28 @@
       },
       "items": [
         {
+          "title": "FWD and Junior Achievement inspire over 60,000 students in Asia to dream big with financial literacy",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUGNsR0ZBUGNsN3NFcGhqdVJ5Zk8tV1Y0SjRNcVdlN2tWQXptSUhodElHVUVjOVRzVDJDa2hPd3VJdHhULUI3UHBjOUtMa29GVVlEeXdGbld2cTIzSklYTVZaSnZESWJxU2wtSlJQSEpMVHgxZFItekJ5UWViYXFseWdpMnFxRVFZYkU4Z1dBMFJOVTE0WXRnR2JtTHF4VV9ZVG9CYXF1WVJ2cmNyQ2wtbEd6TW03czZVTmFIQ3ZjM3QtQ1FESkwtZGFPZlFBbkRadWM4RUxpeXE5N2taQlZwTQ?oc=5",
+          "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "FWD Group Holdings Limited Interim Results Presentation 2025",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxOR3k4elBnZDdqSGtXTmYwc0FhdHgybkx4Sm5Ha3JVd3VKT1NUT1FMeHVpTzVwRE1jRUktWDJ1YTdEZHBQSTZ3cjNQT2V3TmxNc0JaMGJYR3R4Tjh3NEVTU1NpTmdUQnlQLWF5NWpFckotLUlBNFF1bWFOOE11VDV4OEplZkNnUWxvWHJ3YzVnQThVUW1fZXVtVzhudjI1ZGNfekRUN1U5RzRBMl81UURDWkpvV1cxTVN1SDhBQ0o3OWZjNDZxQ3NhY3ZLMk8tT2dsenh4OGRzYU81X3RCV1lVWlg2SjNXa2VSV05BeUVjNlJVWDRSOVZNRQ?oc=5",
+          "pubDate": "Fri, 29 Aug 2025 07:00:00 GMT"
+        },
+        {
           "title": "FWD Group appoints Jeffrey Woo as President Director of FWD Indonesia",
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUWlMZUdFaWZxb1N1T1l2ZnpJYnBLaG4tcEVQVUNmYWlwRDZrUFZmVER5aFBtTFU2V3hDQlFBU0gxSS1jc041RjJqNmNhOGloSW9sT2J5R19LdXI1a0dJX1Fzd20yeEtqeEtaZXhsbGowVkRGaGd4NjhZN24xUTRQS3Etb2hpOFlzTjNFb2Q2NlBsZUNVVVVFWjJ4aU8wUWVrU1VONU1NUzZyR1NHc2tzenFsQi1HSEVz?oc=5",
           "pubDate": "Tue, 02 Jun 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Code of Ethics and Business Conduct v3",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPRGh1ODRnSnVCWlN5bFB5R2lHTXBsaFNxWUN6dXVITFhUMVNaVFBmejdyLWIyVVBnZkFvQXViTlRFQkthejhqOHhVcGpBd1kzZi02amE4NDNXTE1aazYwZkp2NWhWLXNUbk5NSGgzSVpnRUVMdnNrZ0Y3d0RmWUsycmc4Nkp3U0V5b1RqOEV0ZUN5djBsR0hjbXNrVnlZcVpWQllORFZhb1lFQllMSnB4eGdFRFdlZ1VMYWZLYVgxYTdjTGRXMUVmRlhzUHk?oc=5",
+          "pubDate": "Fri, 04 Aug 2023 11:47:59 GMT"
         },
         {
           "title": "FWD Group collaborates with Yale School of Management to offer exclusive bespoke learning programme for Bancassurance and IFA partners",
@@ -1156,46 +1180,28 @@
           "pubDate": "Wed, 06 May 2026 02:58:17 GMT"
         },
         {
-          "title": "Craig Tunstall | Interim Group CRO",
+          "title": "FWD Group 2026 interim results presentation",
           "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5KRFNMbkI4RkhhYzVQVi1RYmtLRUJUd0xtUzJ4NzgtNnNlUm96UFRPRjhrQnY4UkQza0NkWUUxZEN3Skl3bVZiaEh4RGFqYzZ2di1jUzNUdGZQdF9fY042NUYzaFZUUDg?oc=5",
-          "pubDate": "Wed, 06 May 2026 03:20:56 GMT"
-        },
-        {
-          "title": "Huynh Thanh Phong | Group CEO",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTFBVdjByVVNtOU01X1FLS2JZTHJicjJDcFlTTVZkVGVGNVNZZUdYemgxWEVMRG11REtVdm9XenIwTFNDNXRrMHVxaTZUOXVRcGNnMHRuUkVsTnVmc1l1aDZoTUN5Mm8xNGZIdG5v?oc=5",
-          "pubDate": "Wed, 06 May 2026 02:56:35 GMT"
-        },
-        {
-          "title": "Binayak Dutta",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1NODJ6ZENWbkV6cnFaeUVyVTZkVGpHSV82OS00MXZEWEN5dFkycmZETGJsUDE0aWN6M0tmQ3BxZ1ZMWUUxMkJ1UEZTdlZmWnBUMVl2VjlIcmgxMDhsTnN2SVIyNUY3dw?oc=5",
-          "pubDate": "Wed, 06 May 2026 03:25:59 GMT"
-        },
-        {
-          "title": "FWD Group appoints Martin Zingg to Board of Directors",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPenVBdFZ0aC1BYzNZblE3RUdTRnF2MTZvU09Vamk5and0aGsxQU5fZlIxZk9EWGNiWWVBY1BpOTN4MDhlN1d4Y3gzdGRWVUdkZ1VORUkwSTRMaWlKTVdpeWV2MzRzN1hGYm5sSkpQdEVWUG91VElpRUFEbW5FekpyOVJFT0s0UU9QMzdaSEp0cVBfem9ES0IySldQYmdTdndvRzAw?oc=5",
-          "pubDate": "Fri, 29 May 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Ken Lau",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE9UNjh6Q3JVajVlRjZ6d29YdFBrbURyaHZPVGpkTXdlNjQyZXhSTzRRcWY4Wjl6b3RtUzlvYUlZMm1ScThfZHdDVGlnVE03Smo0Nms4QnJzNkM1WEdiNkE?oc=5",
-          "pubDate": "Wed, 06 May 2026 02:20:07 GMT"
-        },
-        {
-          "title": "Tsuyoshi Ijichi named Incoming Representative Director, President and Chief Executive Officer, FWD Japan",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQb25US2ptbl9ieTlrQUR6NlNsNFpJY1k4T1BQRDNyR1hCSWZKQjVLY2VuMTNiN0RiX09KeF9TS0R2dFI3TzJ4V0UzVmxmcW80ZWh0QnkxZFQ0VU5jNU1TbWFKN3pqLW40UW5VS1V4Y3NKNXB0QW0zeW1MYjhUdWlaZXJPei1USC1CalhiQnNZQ1p3d2x3cHcwR2R6aEpKQUZNVS1UbnNfYm5SZGtsQVg3b1hXc2tKNUYtZDJZZkN5c2k1aUlRZU9jSHlhUVdQckxYd0Y2d0hrRWRWeC1RZnVtdmlCWVE?oc=5",
-          "pubDate": "Tue, 07 Jan 2025 18:25:09 GMT"
-        },
-        {
-          "title": "FWD Group reports record profit amid continued growth",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxOYm1XbnQxVnFNRkswbTNOalREcHpSSGtTWktMZTFQa1pqRVN6Sl9fOU1UbEdlQjMzMFZlWkJtbTVhdmItS1E3RlBJN0FTdG0xV2VCeWlMdkNoTUVCdEYxMFdtcHBwdmFZWkJqLUw5QklKZnQ4dXJLNWpUZlhGaXRBWTVxbmdRNlhDSWxHbkpnUmhCdHU3X3BEX25iUjZ4dzMwR1M4?oc=5",
+          "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHZkSFNnMDdRQTFxMHlMdk4wSnlHaG5JR1Z0TjBFZnd1RTd5RHJQc3cxSTZ0dTdMTklIeEloaWxUeWhSTFlpeE1KSlJTYjQxZ2VBRWc5dzkwbmt1cDB6NU1VVHMtRWtDWkMtdTI5ZzZrbmh5ZGZCem5sMHlhVnhvYjdDUnIyYjRxTDJFbDN0T19ZQ3BkcTVFY09FNlk1VERBWmVYVFZ5ZjU4Q3dmVk5wQVJ4Mk9Cd2FRN3IyczZpMkRodVpYWExvWmF6R29jUDctdzVEX1ljVVZrcHdlUkVIeWgwRjdlcWhLYVFGVXlUSEdvUmREQ1lpSw?oc=5",
           "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Our fact sheet",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JYTMzRTl3aURIUkhOTUUzZkMxdTNCT3NTMHpmeElocnZrRDRzb2FNem8xb2JMWnAxV3pGWklXLVhLOTAyREtZQjU4RnRIVFU?oc=5",
+          "pubDate": "Wed, 13 May 2026 05:04:26 GMT"
+        },
+        {
+          "title": "2025 Annual Report Chairman’s statement",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxQOW1aSFdPcC1JUVJLWkN6Ynk3RmZLN2V3OVY4Q0dMSmQ4ZU5CbXdycTQ1ZHp6a2pTUkFOYVo2ZWpsbzBlM2hzZlpRb2dteUZKQUpYdDVFSGVLcnJLTzAtbWJFdy1uVzlPNWdZUUd6ajVFRmVVRWxiVXV5dzVUMTY4SnpNSXVBUFlFNWRnWm1LVzZwaTJkMkRGZkFtRWtLb3JtNHVKNjFUSk5fcDUzSW9QejdaMFFlekkyVjVLTTc2LVM2TzRMeXlZTGFzdmx1LVYteXExWmR5U2lTUQ?oc=5",
+          "pubDate": "Thu, 16 Apr 2026 16:13:07 GMT"
+        },
+        {
+          "title": "FWD Vendor Code of Ethics and Business Conduct",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxNSklKVUkyMUZidzVnMkRpUG83bjhVT1U2ZFhuNU1LZF94OURqUl9HOHNmOUhrR1p2bXdxaDRocUhJVWdxcEZ5RTJxRWtUZ2lxSEhDa1VaajdLQ21YNFZrZTg0c3BHaXVpTC01SGQybUFQa3dzWjF0OF9hMmhWekFDbGNDa1l5NXljd2d1RWhOYUpDd2FZNlBFLVAyZ3YyNFpqWFozZUlLRmZHaDlLV0lERUF1dEJxT3RzVGZXMEpsTF96TjVNVWhQa0tfR1JBVWxMZVgyd19zWS11Y0l1NTZCcHFJVQ?oc=5",
+          "pubDate": "Wed, 02 Mar 2022 08:00:00 GMT"
         }
       ]
     },
