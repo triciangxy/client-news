@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-07T20:39:59Z",
+  "generated_at": "2026-12-08T10:15:19Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,46 +250,46 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 74.8,
-      "change": -0.10000000000000853,
-      "changePct": -0.13351134846463086,
+      "price": 76.25,
+      "change": 1.4500000000000028,
+      "changePct": 1.9385026737967954,
       "currency": "HKD",
-      "prevClose": 74.9,
-      "dayHigh": 75.8,
-      "dayLow": 74.45,
+      "prevClose": 74.8,
+      "dayHigh": 76.45,
+      "dayLow": 74.3,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 88800.0,
-      "change": 1600.0,
-      "changePct": 1.834862385321101,
+      "price": 91200.0,
+      "change": 2400.0,
+      "changePct": 2.7027027027027026,
       "currency": "KRW",
-      "prevClose": 87200.0,
-      "dayHigh": 0.0,
-      "dayLow": 0.0,
+      "prevClose": 88800.0,
+      "dayHigh": 93200.0,
+      "dayLow": 88800.0,
       "marketState": "",
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1661.5,
-      "change": -25.0,
-      "changePct": -1.4823599169878445,
+      "price": 1681.0,
+      "change": 19.5,
+      "changePct": 1.173638278663858,
       "currency": "JPY",
-      "prevClose": 1686.5,
-      "dayHigh": 1704.0,
-      "dayLow": 1652.0,
+      "prevClose": 1661.5,
+      "dayHigh": 1681.0,
+      "dayLow": 1637.5,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 3050.0,
-      "change": -49.0,
-      "changePct": -1.5811552113585026,
+      "price": 3000.0,
+      "change": -50.0,
+      "changePct": -1.639344262295082,
       "currency": "JPY",
-      "prevClose": 3099.0,
-      "dayHigh": 3158.0,
-      "dayLow": 3041.0,
+      "prevClose": 3050.0,
+      "dayHigh": 3023.0,
+      "dayLow": 2986.5,
       "marketState": "",
       "exchange": "Tokyo"
     }
@@ -314,6 +314,12 @@
           "source": "AIA Healthiest Schools Programme",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1QMDlkajN6ZzVOMjYxcGRKMlEyczU5b25oMURsT002S19IcEJQc2lVMmpsRkFURXREY1o0LXpBODNtZ0VoQzg5ZExTZldzZWVIMVhCT3JucjhQU0ZBNWlfc0Y5UQ?oc=5",
           "pubDate": "Sat, 05 Dec 2026 15:13:14 GMT"
+        },
+        {
+          "title": "What Tokyo’s healthiest seniors taught me about ageing well",
+          "source": "AIA Group Limited",
+          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOeFYzZGN2TlQwZk1tSDFxWjNXeTBHVGM5di1hc29vWUNabEU2ekVNLU5JRVFfalhCcEl3YkZFb3Z2dXlKYTlwQm81QXh5MUtqUmNlM1E2WGlUMnN5bExvaFY4OElONHN3V05KSzRGSUE4WGhubEJaUg?oc=5",
+          "pubDate": "Tue, 08 Dec 2026 07:33:00 GMT"
         },
         {
           "title": "AIA Healthiest Schools",
@@ -356,12 +362,6 @@
           "source": "AIA Design",
           "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tTFRXNWtNV1R5dWRKS1FiMzdPSmwtcmFaWVZCY211c1VEbWtScEFpT29sS1NFd09RazM1TXRYbF9jM3VkeFdUSGZRbVoxczFw?oc=5",
           "pubDate": "Thu, 13 Mar 2025 12:26:24 GMT"
-        },
-        {
-          "title": "AIG Divests Remaining Holding in AIA, Marking a Milestone in AIA’s History",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFpBRUotNWtsc2RMbFNDWDFqbl80Y3ZGR21GUUpDdmQzZ0VZVGJKZXg2WkFCVWNXTExSUWJiX1BzVDluUHJRTHFBVEhxLXNGRElQbnZPQTh4SUdMc3JfUWZpbkdnV1VoYzdZbk5VVGlVRWxWTkNONVNhSG1KZ1dvQkNDZGZXaGRET3FLaGp1YjJDbnpOaUFkWEdTSGxFQVg1Ull0MzlsOGRnZ1pJZUJpc2pEUlF4TmFFNkoydVRLZGlLUHlHOHBSeXpsTlpEY0k?oc=5",
-          "pubDate": "Tue, 18 Dec 2012 08:00:00 GMT"
         }
       ]
     },
@@ -373,12 +373,6 @@
         "query": "site:shinhangroup.com OR site:shinhan.com"
       },
       "items": [
-        {
-          "title": "Shinhan Bank",
-          "source": "신한은행",
-          "url": "https://news.google.com/rss/articles/CBMiPEFVX3lxTE1KTC1pZ1MzZm45RnJFRVpFVUlkbzZfSHZXUEtSdjZEb21zUmpMUlJkT0czcnZvelQxWHo3TQ?oc=5",
-          "pubDate": "Mon, 01 May 2017 16:42:16 GMT"
-        },
         {
           "title": "Shinhan Financial Group-ESG Reporting | ESG Report",
           "source": "신한금융그룹",
@@ -432,6 +426,12 @@
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84Ymw4c0hMYjdaYVVkMlgtdmpTSjNIQ2VYazQ0Ul9hZ3gzNVUwcS1mVWYwWTBjVmpRUVcxR3Ezb2tybXVBMmhMZWV3ZFZPNjUxb1o5eFpralZBc2Ixck9iQkw3cUs?oc=5",
           "pubDate": "Wed, 24 Jul 2024 02:36:04 GMT"
+        },
+        {
+          "title": "Shinhan Financial Group-History | Growth",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zVzROSlN4Q0FPWmctX0tMeEZCYXB1bld5bTN5VkxQMWZ3QXJBYTY0a043YU9WVUxDX0xBU0JsTkFIWGx5eWhicnlmcUlWWV82QzZTV1RjdW0zcWpX?oc=5",
+          "pubDate": "Mon, 29 Jul 2024 11:19:17 GMT"
         }
       ]
     },
@@ -584,12 +584,6 @@
       },
       "items": [
         {
-          "title": "Our Leadership",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBweXE0Wnpwa3ZNWkxaYjZsNlpnNFBfZVpCZkx3dmx3ZWk2SmsxdnVsc1pObUFYY1hvV1llb05BVlQ3ZEhBVDFEVEhPalVCaHZ5c3BaN2FaZDExRUxqZ1JHS1ZyOA?oc=5",
-          "pubDate": "Wed, 01 Dec 2021 07:06:38 GMT"
-        },
-        {
           "title": "Temasek redeems S$500 million 1.8% Temasek Bond due 2026",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHFGVDF3cG9mbDhXTUNwX0RWOFBvWU1pQURJc09kUHFTMW4wWFo2RkF1SGZtbWVKYzdPNkVyaTRxQ0dwZHJJa3BoeEkyS1pFSDhraGNpSnE1dmx1WkxsRmI5d0JJTlJjc1E3ZWtKVkNhS2drZW9aTlBEMlJfZTRVMEF4cnc1c1FYcW5MSEhwdGVmcDROTHRmUXVUUEkwN1U1RVFHajhMQTdMTGZTYmVTU0UtdWl6eDh3eklwdXE0aUpvb1E?oc=5",
@@ -612,6 +606,12 @@
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPRlVvRWNxaHV1ejZueXotX2NibFZha2tMd1c5djg1X29yYTNlVjZHLUtualRZMG00X2ZyT0pBemM1cEYzU1I3TWc3bXBQMTFkXzAtQkNwQk53QVJSTmNseUpSLWVFQkhuSHd1SnZvNzJTQWF5LXlpSWhXY0FrSG5VX081bnYzWXAxWkg2clpCTzZJaFFrUXp4UjlEcEdPeFZaZjRSSjVPbjNscXhXYTBhbHg1aFJzd2tvNW1UQkhNRWppLUlwUmt2eTU1ZWU2SlBybE1vdlhLTVZqZw?oc=5",
           "pubDate": "Mon, 07 Dec 2026 16:34:22 GMT"
+        },
+        {
+          "title": "Home",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE1rS3l6MFI0amJfa1BSLV9pd0VMZnJZRHR3VURlOHh2enhZakhIVTFqREg2aE56NlF6M0Q4N1N5dk04eU5nakpYQlEzU0lrdFZFVU0wbkJDdVAxbUlhVWJFS20wODRaZw?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 10:52:06 GMT"
         },
         {
           "title": "Powering AI in a Resource-Constrained World: Dr. Ilham Kadri",
@@ -654,6 +654,18 @@
       },
       "items": [
         {
+          "title": "Who We Are",
+          "source": "GIC",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nUnRlazljZkZ6bWZ2Z1ZxOGtnMkhrazY4Vy0tOFlNU1V3clliNWt0YTFHRlNaUW9yWnFQeXlrbW9JVlAzVk1qRmxn?oc=5",
+          "pubDate": "Fri, 21 May 2021 16:21:27 GMT"
+        },
+        {
+          "title": "GIC Announces New Partnership with TRIAL Holdings, Inc. for Further Business Growth in Japan",
+          "source": "GIC",
+          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1RqNlVuR3UxLXVGUEpUd2wzRFdHajl3bkEwTXhCUkxzZWRqWHBiOU1ZcXFDdEFKNHA2YUNKTnhzUlFDOGlHVGoyRVFnX2pOMmJkVGxnWWs0UjBWZXc0QjBGNlRvYWVEQXYtOThtNkRHS3AxOEFaMDk0NFdNdU9iRnVWWGpFSlpmTVN4RnpZemlobFpfbTdMQWJVUDBJWjdLSGNiVmhOZ3N1THNTZkF6LTY3bWVUQXBLVHV4V3I1TkFhTnhIV3c?oc=5",
+          "pubDate": "Tue, 01 Dec 2026 07:31:36 GMT"
+        },
+        {
           "title": "AVP/VP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Equities",
           "source": "gic.careers",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeG1XMkQtNnpHQmM2UXI4LWhGZ3Z5VTgzdXlhcGZPZ1ZxWU5xdWE0OC1yc0c0YllONDFvN280a3NJRHhkczltdTBXY212VkxUaG85Y28wSlE0NEN6VWRyU1NuWThZWEZrQ3hTNzhrRmFOWE1qYS1pS2tXMFJCcXc2dl9mTnE3djJoVldnRWJuWVBvd0xielJvb2t5akVQdmtSMS1EVGtkZDRUcC00cElDRWxnZEltcC1GMUpWem1ob014VlpjMm9EU1NVR2dMVTdpQkFhcQ?oc=5",
@@ -670,12 +682,6 @@
           "source": "gic.careers",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYTNickFnWHJuVkVISWpHS1l3alVqRDZ6dGJodzZBTlozb3AtbFM3alBKVE43ZzNLQXZpcV9QQ3QzX3FleU9BUU0zaVB0NUdfV1JCdldoa0ZsallXLW5kelpwMTllX3lxaTdnV3F6bGRFSXNzU0NOaDBscjItYzNlU3BBZkxrWjduMGtuN1lwT3lBZW5md3QtTElxQW42NHNyc1FkMjJCd3dzQTQtd0d3QlJqQ0lSSVJWbnY5aVNBd3lMeVR3OVp4U0ZFVGRzdWJET0xfTVZkMUc2Y3pMd0pBSTlxMWtkb00?oc=5",
           "pubDate": "Fri, 04 Dec 2026 22:00:13 GMT"
-        },
-        {
-          "title": "GIC Announces New Partnership with TRIAL Holdings, Inc. for Further Business Growth in Japan",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1RqNlVuR3UxLXVGUEpUd2wzRFdHajl3bkEwTXhCUkxzZWRqWHBiOU1ZcXFDdEFKNHA2YUNKTnhzUlFDOGlHVGoyRVFnX2pOMmJkVGxnWWs0UjBWZXc0QjBGNlRvYWVEQXYtOThtNkRHS3AxOEFaMDk0NFdNdU9iRnVWWGpFSlpmTVN4RnpZemlobFpfbTdMQWJVUDBJWjdLSGNiVmhOZ3N1THNTZkF6LTY3bWVUQXBLVHV4V3I1TkFhTnhIV3c?oc=5",
-          "pubDate": "Tue, 01 Dec 2026 07:31:36 GMT"
         },
         {
           "title": "VP, Database Engineer, Technology Group",
@@ -706,12 +712,6 @@
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1lHa294cC1FUWxicnhnSzVWV1h0T3B0Tzk5U0RYREIxS01JNEFzN0hEanJMUnN2U09nQkF1TGtqNTlYQ0wyTmtoVC1wZng5VTdJOW93TkNIamt3MWRSRkRWaWx0UHFrLXVmRmV2QURadnprMkJHaUlNU1hURFE1NEdueHNFbjI1NklwUnVGZ3lpOGRfS2lrOUVWZUVoUmlma2VNSl92MHF0RHNM?oc=5",
           "pubDate": "Mon, 19 Aug 2019 07:00:00 GMT"
-        },
-        {
-          "title": "Blackstone, GIC & MassMutual to acquire Goldman Sachs’ shareholding in Rothesay Life",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHdDeUdxdzJkWVEyUWRVbTFHRzU1alc3dVNFZFp1dmN4X3dBMmpBZkFlVzU1SmZEVXdONDBCbW5yV0dmdV91T1pyckZiTkdBYTl1ZjJSaW4zQjB0OUNyTVNMZnZRUHhmTXAwZ1FSUl9GSkJDLXJiNFlxWVVPbnpKNjNtdFVDTzRETXpIVEg5a2doZnYxM3lEb04yNENNYlVBSklZcTItRjZ4cXNEb3hieGZBbGJTdUNsRUE?oc=5",
-          "pubDate": "Wed, 09 Aug 2017 07:00:00 GMT"
         }
       ]
     },
@@ -946,12 +946,6 @@
           "pubDate": "Tue, 01 Dec 2026 00:08:27 GMT"
         },
         {
-          "title": "Adviser Online How to Videos",
-          "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxOM1FtX0ZjZUs1a0o5VndXSTJFOTVGRGRCSFlfLUM2YVEtbkRRSDBWWXU5LTJVSTlPQkphN29raUl0NkI0NllpeDJpM3E4aDNWenBtbmFrS2lhVnVfcVVwTVZnRUVVaEYzTzRnMTlycElESjY4eVpIVV9NSWg0VWJsNWppT1VJS01n?oc=5",
-          "pubDate": "Mon, 09 Nov 2026 08:00:00 GMT"
-        },
-        {
           "title": "What is a ServicePlus Centre?",
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44RmhEWnFDekpHZExMTDRPQmVraW5LcWdOTjF2alktWHJaT255V2VMVDlxOENCTlcyOVl5T1c5cGs4aGd5Y1Zub3NndTdVQWk4YkJndzB1WjdTV2dZaVNpMmdwNVNXOUk?oc=5",
@@ -992,6 +986,12 @@
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVFo0bXg5d3NHdHgxZmt0dnN2SXVoNTJCUDVXYm1BZ3dUVlZKZEpUVS1mYWMxcmh2VUt5UjI0WTVvVl9sWXdJeU52NDM2cjJ1UkNHSWg4X3YwajlxTWJRRnhjazRXaGZQYUduYWYwbk1nN1VIT2NvU3ZnZHVwT1J0YVQwdmRXVUVsdjVpUmpFZVVNX0JfVFN1aUJucUEyMl9IV3J4TE1RSVZfSTMtcHhncVVacnRLS3hfSVlaM1Y3Y2ZmekwtRVdoZWQyRFEydGM?oc=5",
           "pubDate": "Tue, 16 Dec 2025 10:21:42 GMT"
+        },
+        {
+          "title": "Pension end of year performance December 2025",
+          "source": "Hostplus",
+          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS29LZERadjljejlKYnRvY0FQNlJDNVdaR3NWZy1tVUZLVjFrMXFHT3YzOGNwUUtlVWNNQzk3TThDVUdpRmZFdkdESkgtbnRxTDBoMGgyY25TY254SW1EcVczRDY4VzBzUWhtNlJUS2YwbnpyMDZEN09ZQXhQZkgteEU2OWFTVjJtRDg3c0xjd09OVHZjSEt4Z3Z0dXBMVHpMdkdpRFgxWQ?oc=5",
+          "pubDate": "Sat, 07 Mar 2026 12:29:40 GMT"
         }
       ]
     },
