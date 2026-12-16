@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-15T18:53:01Z",
+  "generated_at": "2026-12-16T11:19:54Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,46 +250,46 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 69.95,
-      "change": -1.0,
-      "changePct": -1.409443269908386,
+      "price": 68.75,
+      "change": -1.2000000000000028,
+      "changePct": -1.7155110793423916,
       "currency": "HKD",
-      "prevClose": 70.95,
-      "dayHigh": 70.35,
-      "dayLow": 68.6,
+      "prevClose": 69.95,
+      "dayHigh": 69.1,
+      "dayLow": 68.3,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 80100.0,
-      "change": -6400.0,
-      "changePct": -7.398843930635839,
+      "price": 81000.0,
+      "change": 900.0,
+      "changePct": 1.1235955056179776,
       "currency": "KRW",
-      "prevClose": 86500.0,
-      "dayHigh": 0.0,
-      "dayLow": 0.0,
+      "prevClose": 80100.0,
+      "dayHigh": 81300.0,
+      "dayLow": 77100.0,
       "marketState": "",
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1570.5,
-      "change": -44.5,
-      "changePct": -2.7554179566563466,
+      "price": 1563.0,
+      "change": -7.5,
+      "changePct": -0.4775549188156638,
       "currency": "JPY",
-      "prevClose": 1615.0,
-      "dayHigh": 1607.0,
-      "dayLow": 1570.5,
+      "prevClose": 1570.5,
+      "dayHigh": 1578.5,
+      "dayLow": 1516.0,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2742.5,
-      "change": -33.5,
-      "changePct": -1.206772334293948,
+      "price": 2719.0,
+      "change": -23.5,
+      "changePct": -0.8568824065633547,
       "currency": "JPY",
-      "prevClose": 2776.0,
-      "dayHigh": 2773.0,
-      "dayLow": 2724.5,
+      "prevClose": 2742.5,
+      "dayHigh": 2743.0,
+      "dayLow": 2618.0,
       "marketState": "",
       "exchange": "Tokyo"
     }
@@ -358,10 +358,10 @@
           "pubDate": "Fri, 14 Mar 2025 03:44:03 GMT"
         },
         {
-          "title": "Healthy Finances",
+          "title": "TRANSCRIPT AIA China Growth Strategy",
           "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFA1S2lEdDJRMnNDQU02M2s1ZFlqUTVYdnR2VDVEMWQyV1ZtdDh0bzE0ZG1SWURueUxucDR5MGNGWm91RW91a0dEb2hGQno5TW40bnRub25KV0tLVGY4ZDFhaGlvSkdlTksyajBfclhObTMzdVZ5d0VlS3d3?oc=5",
-          "pubDate": "Fri, 22 Jul 2022 04:22:23 GMT"
+          "url": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNVkQ3XzNBWkxfd2RoUnA3Q25OQXd6Z1F6WDdXX2EwbWs4YjcyU1dpVi0xZGFXMFF0aXFYY1RWeDN0eF9jVVVhV2xrVEtQV2gwSmZCQUJyVThCalQyakltX2dvTWc1cHBXVDZZSU1GNGZRZVQyMVJEY3pUMWp1SXdSckpPcjBOVGlJUThOMFhBNFRoWG5RWXVZaXF0S0M1djh6QmNJamRNM0xjRnl6X2ZaOTNSZE9MMGFxOThJMTBkZHh6djM0SDdrVkhNTU41emh0UW1SNDNPVXlfN0NNN3lyVXB2YjNlT2toX1NPSm9XRTE?oc=5",
+          "pubDate": "Wed, 20 Aug 2025 22:16:19 GMT"
         }
       ]
     },
@@ -416,19 +416,19 @@
           "pubDate": "Tue, 23 Jul 2024 08:35:10 GMT"
         },
         {
-          "title": "Shinhan Financial Group",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TXJiS1BrZ01IUGwyUVRwRjBiUXVRUW5vaXlJZ2xKZW8teTFZSzBOejkxOHIyVWJWcUpiY2p5dTVlTU9la1dQMnNtYVBRNkxLYWpaMmVZY1U?oc=5",
-          "pubDate": "Wed, 24 Jul 2024 16:09:20 GMT"
-        },
-        {
           "title": "Shinhan Financial Group-Members",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84Ymw4c0hMYjdaYVVkMlgtdmpTSjNIQ2VYazQ0Ul9hZ3gzNVUwcS1mVWYwWTBjVmpRUVcxR3Ezb2tybXVBMmhMZWV3ZFZPNjUxb1o5eFpralZBc2Ixck9iQkw3cUs?oc=5",
           "pubDate": "Wed, 24 Jul 2024 02:36:04 GMT"
         },
         {
-          "title": "Shinhan Financial Group-History | Growth",
+          "title": "Shinhan Financial Group",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TXJiS1BrZ01IUGwyUVRwRjBiUXVRUW5vaXlJZ2xKZW8teTFZSzBOejkxOHIyVWJWcUpiY2p5dTVlTU9la1dQMnNtYVBRNkxLYWpaMmVZY1U?oc=5",
+          "pubDate": "Wed, 24 Jul 2024 16:09:20 GMT"
+        },
+        {
+          "title": "Shinhan the Financial Leader (Present-2017)",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zVzROSlN4Q0FPWmctX0tMeEZCYXB1bld5bTN5VkxQMWZ3QXJBYTY0a043YU9WVUxDX0xBU0JsTkFIWGx5eWhicnlmcUlWWV82QzZTV1RjdW0zcWpX?oc=5",
           "pubDate": "Mon, 29 Jul 2024 11:19:17 GMT"
@@ -538,6 +538,12 @@
           "pubDate": "Mon, 26 Feb 2018 09:21:27 GMT"
         },
         {
+          "title": "To Valued Customers who encounter a message at our bank ATM regarding an information update on your residence card/ period of stay-JAPAN POST BANK",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByUHo5QlpWNmdpQWhfNS1UdmJWNGoyV3ZzWEZBT3FfNzMyTm5VZjV0ci1GLVhHTU5kYnkwNFAwdGM0N3ZZUndxbEdHRGFabU5tRjJjcGdhNHlVeHRPOE1YeDNRVFUySEpNVHNsRGhLOA?oc=5",
+          "pubDate": "Tue, 04 Jan 2022 08:00:00 GMT"
+        },
+        {
           "title": "委 任 状",
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
@@ -548,12 +554,6 @@
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vejJMV2NWZ1l3TE53QVN3blFKRWRBLUNUY0FCcXRqSE02Q2htLUY0SGJZa05zRGs3NXdNVkw0ZWprT1pvYS00NlRlWW5KdUZvVUFnX2VyNW5ZdktRRXJ5OERKSHFqUll0b0V0YmZFeGFJY1dvXzg5NQ?oc=5",
           "pubDate": "Mon, 04 Mar 2024 05:10:51 GMT"
-        },
-        {
-          "title": "To Valued Customers who encounter a message at our bank ATM regarding an information update on your residence card/ period of stay-JAPAN POST BANK",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByUHo5QlpWNmdpQWhfNS1UdmJWNGoyV3ZzWEZBT3FfNzMyTm5VZjV0ci1GLVhHTU5kYnkwNFAwdGM0N3ZZUndxbEdHRGFabU5tRjJjcGdhNHlVeHRPOE1YeDNRVFUySEpNVHNsRGhLOA?oc=5",
-          "pubDate": "Tue, 04 Jan 2022 08:00:00 GMT"
         },
         {
           "title": "Investor Relations-JAPAN POST BANK",
@@ -568,10 +568,10 @@
           "pubDate": "Mon, 25 May 2026 05:22:44 GMT"
         },
         {
-          "title": "Japan Post Bank Debit Application Method (Website Version)",
+          "title": "Selected Financial Information For the Nine Months Ended December 31, 2025",
           "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPVFo5M0QzMWhYVjR2NlVwbWlCNlNMcGY4aEFJZE50WVdSbV9BSU82bENYd0hDV2pwSk04SjI1VkliQnFjV1hmNHhBUjlTbTlvQmg4QTROc3VOZ193YlhCX2dJMWRvemc0MUxRUnlTTkh3OUN1ZzEtSzNwR1J3Tmc4dFJRNGlTNlI5bzFiNUNn?oc=5",
-          "pubDate": "Fri, 01 Sep 2023 01:29:02 GMT"
+          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uaDd1TWNoZzdYOGVqdUNmVWhQZEJxak1CcFRYNmZqeXlfWGQzX2k0bGE4ZFBGZFYtSWpxcnRydW80NFZ3cFdZTXdlVjZRYWstT2xvcFpGUkRmMkU3V1Y3NVFwbm1ycFA2elFndWhOcWlsUzZhWUtz?oc=5",
+          "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT"
         }
       ]
     },
@@ -620,6 +620,12 @@
           "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
         },
         {
+          "title": "Associate/Senior Associate (12 months contract), Operations (Trading Assistant) Job Details",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNWDlRSEVudFFhUDRQbUVXQWE2Y2FBRE4ycXpqN2xsMm90MTA5QlFFQ2ZaN2pPclluZzZCdDhyamtwbGJvM1g2NDk4OEN2X1NwMXJxaHVuNEpVY01qbExPQjBybW5ZSTNtOUx3Um1vbUNUSndOSlRidGhnUG5hQ1dNcFdXU0lqSDhDSjNmbnFMZnMtUDZEdS10S21IeXdtV3hmMktwaDJySEVwajIxTk5NR1M3MGYtY3M3VzZvZkFlVEFJdkIyVXZwcjBNYWdnVElGZWRpQmRB?oc=5",
+          "pubDate": "Wed, 18 Nov 2026 18:10:07 GMT"
+        },
+        {
           "title": "AI and the Energy Transition: Enabling Efficiency while Managing Trade-offs",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVEFMMnRmT2plWkdNcG5LdGxhTXlsVm1MUGt1MUE1d0xVbnpLVWdRanBnUUQzSjZEUkJiZ0k3YnlYWE9nSkdaYnpOQmZmdXJUS05nTjVkbGROWXlmemdJek1jYzY4MVV5LW1oVXI1eEEwSzRoUmF6WGlxbzhfVGJ0WWFiM0dtVWV5SmppN2F4RUp4YXlmbzFiLTlqMThGd2RtYXBNNlNYVllxeDFzalBMMllmVnh0eG5XU29ZSFREdzhVMWVzY19RRUFJSVUxelVxMWhDTVc4MUpjMUtvd3JER3YxUUtRbkc3ZU54M21fY3JwOGFDdUhjb0ljMUhiQm14dEE?oc=5",
@@ -636,12 +642,6 @@
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdllPbG9wLWxtZlBTNFN3QXBxY040RlFpNHBkVmhJcGt6Zkl2Y2hNSEtTUGtXeDVIMXJ1VWxDSXVrU05xZlluUm1LUmhKZk12aGd5b3ZCN3hqSEZDZkdQZEZZRlRxQjJTRGhGSkxCSllXMDZrTUk4dklJaEZRUEhvYXk2TVVZZ0RlQ1hqZFZ4NW5fdEsweklPa0JlS09KaTlzdF9NNjNheEZibTI4MFRZYjVkWWY4dw?oc=5",
           "pubDate": "Wed, 08 Jul 2026 07:01:21 GMT"
-        },
-        {
-          "title": "Vice President (12 months contract), Technology (Enterprise Architect) Job Details",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNVkFHQVNmT19sVlYtUjZ1Z0Y4MU9MZWgxMmNmdV84LU5iTWdCenVsWXdUM0x4X2pGSGEzclZnT1hWa1NXSEpKS05MNjZtTkh3Q0llM0dNeTNlLUtpVGlXbkdjSFkxS3Vkdnlsc0h6OHRqYi1tcjd1dnRUTm1lT25YbzZCXzBqdVEzTFB0cnppVWxjLVpYU1dBYmo2aEIwek1WbzNLX2hpT0JTOVBuY2JYSjNjV2RJQ3NfdUg5YS1jMVFPc2lwZHZiWjdMbw?oc=5",
-          "pubDate": "Fri, 21 Aug 2026 09:11:55 GMT"
         }
       ]
     },
@@ -906,22 +906,22 @@
           "pubDate": "Fri, 15 May 2026 12:48:43 GMT"
         },
         {
-          "title": "National Pension Service Investment Management > About Us > Governance",
-          "source": "기금운용본부",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE1HTTY4RXBWVmpzbjdGVmd5VEVLT2lRN2NwaWlBYk9TMnp0SndtNEdRczdGcS1tUFk0ZmxEQ294X1B3akEtcG5WUDFGeUo5em5BRGs3NldjVDdEOFN4YUVLdndtWWJ0c1E?oc=5",
-          "pubDate": "Wed, 07 May 2025 01:28:39 GMT"
-        },
-        {
-          "title": "National Pension Service Investment Management > RI Activities > Shareholder Activities",
-          "source": "기금운용본부",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE9wSUR6b2JoRFJvTXlQVUw5d3I1SXVwSUpiSGFCN0NkWWRMVkRvY1RTaVpRVWp3WHJCaGx2Mm9hSG0wRXRDM25ZbmJrd1ZMYVlfZVpDaWowWUl1cXhaVkZyVWhNN1ZEZUQ0N1E?oc=5",
-          "pubDate": "Wed, 07 May 2025 07:04:27 GMT"
-        },
-        {
           "title": "National Pension Service",
           "source": "국민연금공단",
           "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbmI1UXU3cVUzRjlOeEdLNjZsN19velN6WktSaE9TOFhqNDFlVzQ1N2hsQ2phMnc3WEI0U3JLYk1NdzVWdWxDdS1LNVg5MkxxQjJ5UV96dXduLXRzWFNpcVhDTkFYX1FocUNoZGRkTlFsOHUzcXVNQ3h1aWxWVXBOMDZJQ0k2VWxEX3lpME40WU9aUQ?oc=5",
           "pubDate": "Wed, 07 May 2025 04:17:22 GMT"
+        },
+        {
+          "title": "Executive Fund Director & Chief Investment Officer",
+          "source": "기금운용본부",
+          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YVXFRR2NmTEFvdlpiSU9aMUFpTGtndzc4NHZ6Z3FtdVBYaENuSkFnQWJUdWdOM0U1VDBYWGYyTmRSVmxMcTUwVGdHWXVZdzR0NHBOb2NZbFVNc0dmZzY1S1FWem1sOVE?oc=5",
+          "pubDate": "Wed, 07 May 2025 03:20:45 GMT"
+        },
+        {
+          "title": "National Pension Service Investment Management",
+          "source": "기금운용본부",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Pa0dlNzRXeGtqN3NyRWpZS285UWg3MnhqaTVsSm1qSXJ6cjNPeTE1WC1HN2lTRkRCcGdvWkZnRHFSVE0wOW02TDZB?oc=5",
+          "pubDate": "Tue, 06 May 2025 23:22:09 GMT"
         }
       ]
     },
@@ -982,16 +982,16 @@
           "pubDate": "Mon, 30 Mar 2026 07:00:00 GMT"
         },
         {
-          "title": "HOW TO TRANSFER FUNDS FROM A SELF-MANAGED SUPER FUND (SMSF) INTO HOSTPLUS",
-          "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPVFo0bXg5d3NHdHgxZmt0dnN2SXVoNTJCUDVXYm1BZ3dUVlZKZEpUVS1mYWMxcmh2VUt5UjI0WTVvVl9sWXdJeU52NDM2cjJ1UkNHSWg4X3YwajlxTWJRRnhjazRXaGZQYUduYWYwbk1nN1VIT2NvU3ZnZHVwT1J0YVQwdmRXVUVsdjVpUmpFZVVNX0JfVFN1aUJucUEyMl9IV3J4TE1RSVZfSTMtcHhncVVacnRLS3hfSVlaM1Y3Y2ZmekwtRVdoZWQyRFEydGM?oc=5",
-          "pubDate": "Tue, 16 Dec 2025 10:21:42 GMT"
-        },
-        {
           "title": "Pension end of year performance December 2025",
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS29LZERadjljejlKYnRvY0FQNlJDNVdaR3NWZy1tVUZLVjFrMXFHT3YzOGNwUUtlVWNNQzk3TThDVUdpRmZFdkdESkgtbnRxTDBoMGgyY25TY254SW1EcVczRDY4VzBzUWhtNlJUS2YwbnpyMDZEN09ZQXhQZkgteEU2OWFTVjJtRDg3c0xjd09OVHZjSEt4Z3Z0dXBMVHpMdkdpRFgxWQ?oc=5",
           "pubDate": "Sat, 07 Mar 2026 12:29:40 GMT"
+        },
+        {
+          "title": "TargetMarketDetermination",
+          "source": "Hostplus",
+          "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUFJQZmVISHhSWHNhR2k1STVBcGF2Qm91dXNta0Z0UHc0a0c1dUsxWWRudEYxQVFONFB5cTk3elhHdmZJNjJjMnlFNG5lUml5Slhoc0dvYmJwWXFIVGFrTzJMa3d2cG9VVWtqeHdQeHlSVXdicUw1RHdHSkV6a3NMTkF1Q2lfamxtSF9HWEVPeWpxYklNa0xjYlpwTVBsNmhrLXNKMm1NZVJaWGlhalVTSW56aE15U0tYMUIweTl1Z0xYNXFxcTExdWZab2puejAzUExpcDZlajFSQ1ZhaEE?oc=5",
+          "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
         }
       ]
     },
@@ -1074,12 +1074,6 @@
       },
       "items": [
         {
-          "title": "Global | Nippon Life Insurance Company",
-          "source": "日本生命保険相互会社",
-          "url": "https://news.google.com/rss/articles/CBMiR0FVX3lxTFAwd2g0N0xjX3dzaDNnZkQzaGNwMDluSzFHbThJS1M2VTVycEJacjJuVWVnSjItdVktN25CenhxWEZ4ODhmQlg0?oc=5",
-          "pubDate": "Thu, 29 Jun 2023 09:42:46 GMT"
-        },
-        {
           "title": "Major Responsible Investment Examples | Sustainability | Nippon Life Insurance Company",
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PRUQ4ejI2UVlBWDQ0X0EzUkswMzlVcnZhZUVvS2hyajNoRGwxRzh2VF9KLVczRHp5ZktNV3VPUm0zNl9FaG95SXJ2azVpVzRBN3c2aXhwVFRZNnRaTmNMcHhXMWtTTEZ4Zi1zTnU5QTA?oc=5",
@@ -1132,6 +1126,12 @@
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFA1MnZuUlhnTk5nQ2RUbU9JUlUxOF9kb2V2bi1xUEZoa1o2XzFOMDEweC1GZ1hZdmNpQUVweXViRVppd3VxblFEdHYxLXZqYkhEVERIcVp1R2RzQnZ2Qk9ObEZ2RQ?oc=5",
           "pubDate": "Sun, 23 Nov 2025 22:15:14 GMT"
+        },
+        {
+          "title": "What We Do | About Us | Nippon Life Insurance Company",
+          "source": "日本生命保険相互会社",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vTEVXSVdwM3ZrUmJtdHdhSVU3TF9EcmMyR2JNQ05icEhSOTA1cG5mRVRLX0pPdkFKZDhyY1VUTjM1QmVLV2hQdkk0dEpiSG05YzB3S2VWaU14bEVZVktiMEhsaw?oc=5",
+          "pubDate": "Thu, 29 Jun 2023 13:15:42 GMT"
         }
       ]
     },
