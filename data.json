@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-18T04:30:24Z",
+  "generated_at": "2026-12-18T10:45:24Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,20 +250,20 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 69.75,
-      "change": 0.45000000000000284,
-      "changePct": 0.6493506493506535,
+      "price": 69.7,
+      "change": 0.4000000000000057,
+      "changePct": 0.5772005772005855,
       "currency": "HKD",
       "prevClose": 69.3,
       "dayHigh": 70.45,
-      "dayLow": 69.6,
+      "dayLow": 69.55,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 82800.0,
-      "change": 800.0,
-      "changePct": 0.975609756097561,
+      "price": 82600.0,
+      "change": 600.0,
+      "changePct": 0.7317073170731708,
       "currency": "KRW",
       "prevClose": 82000.0,
       "dayHigh": 84300.0,
@@ -272,20 +272,20 @@
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1598.0,
-      "change": 11.5,
-      "changePct": 0.7248660573589663,
+      "price": 1614.5,
+      "change": 28.0,
+      "changePct": 1.7648912700913961,
       "currency": "JPY",
       "prevClose": 1586.5,
       "dayHigh": 1631.0,
-      "dayLow": 1595.5,
+      "dayLow": 1592.0,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2776.5,
-      "change": 17.5,
-      "changePct": 0.6342877854295035,
+      "price": 2766.5,
+      "change": 7.5,
+      "changePct": 0.27183762232693004,
       "currency": "JPY",
       "prevClose": 2759.0,
       "dayHigh": 2828.0,
@@ -468,6 +468,12 @@
           "pubDate": "Sun, 23 Feb 2025 22:59:49 GMT"
         },
         {
+          "title": "IR Presentation Materials | Reports | Investor Relations | SUMITOMO MITSUI TRUST GROUP",
+          "source": "三井住友トラストグループ",
+          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBFbVlxbERPQy1OZlpna296TGJMRjB1RWc4dkdNTWRBaFVaRjJtN2ppWGlydjk4QW9Ld1hJNjBYdnpNaG5wbVg4SEItaTIzVFJla2lBWVVYN2tHRExTSnNIdmczdUc1QTdC?oc=5",
+          "pubDate": "Mon, 24 Feb 2025 01:44:06 GMT"
+        },
+        {
           "title": "Directors and Executive Officers | Company information | SUMITOMO MITSUI TRUST GROUP",
           "source": "三井住友トラストグループ",
           "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE9oTHVkSjNtQl9jT3VZQ2lMWG9tbUktTVQxSmhRMkxTSnM2dWVCckJONFU1cTg1cWV2Nm1CRlh2eXZxZEJVcnRaVUdXZUtPU0l1R2JUX0JyNA?oc=5",
@@ -490,12 +496,6 @@
           "source": "三井住友トラストグループ",
           "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11Nm5US2U3ZWgzVlAwZ29NZTRSMEtoT1VwU2ZyTDd1M0E4VmlZcTRiblpFWVhDNmUzNU9DZk9QQlZCd09pTXVWWmVVdw?oc=5",
           "pubDate": "Mon, 24 Feb 2025 01:51:23 GMT"
-        },
-        {
-          "title": "History Sumitomo Mitsui Trust Group, Inc.",
-          "source": "三井住友トラストグループ",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5mY3ZiT2xvazdNdm1MbGpvbW1tZFRISE16MU50QlVCaDhoSktwWV91T3VWeXF1bUJlS1Rfa1ZOdEcwYmFKTjlwUF9kNExna3E3WWVWUXl5eHpwRU90MzZwTmt5WnpvM0N0d3Bj?oc=5",
-          "pubDate": "Mon, 24 Feb 2025 00:09:02 GMT"
         },
         {
           "title": "CEO Message (Integrated Report 2026 -Annual Report-)",
@@ -553,7 +553,7 @@
           "title": "To Valued Customers who encounter a message at our bank ATM regarding an information update on your residence card/ period of stay-JAPAN POST BANK",
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByUHo5QlpWNmdpQWhfNS1UdmJWNGoyV3ZzWEZBT3FfNzMyTm5VZjV0ci1GLVhHTU5kYnkwNFAwdGM0N3ZZUndxbEdHRGFabU5tRjJjcGdhNHlVeHRPOE1YeDNRVFUySEpNVHNsRGhLOA?oc=5",
-          "pubDate": "Thu, 01 Jan 1970 00:00:00 GMT"
+          "pubDate": "Tue, 04 Jan 2022 08:00:00 GMT"
         },
         {
           "title": "Our apps cannot be used with some residence cards",
@@ -632,16 +632,16 @@
           "pubDate": "Mon, 23 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Backing Innovent through a Decade of Growth",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWW1HZUVyWm5qWXAtQmU5Zk5xWjQwVDFILUZka0d3TTRXbzZTOF82eEY5NGQwTGwwWHdvQlZmeTlZbkdpN1pSWWJCNWw0dWFndDRMbEtJdnZmeHpiTFNERmRaUGtmWnNpTGYzcWNaczQ0OUFXMmp0b3IyWTIwckFFa19zeFRVNG5idnZwRWNYV29BRFp3S3JxYVRRMFNPSEJYTWRzbGNzZ2I2TDRwVFJ3Rmpidjk5b3luUno1b3BTUQ?oc=5",
-          "pubDate": "Wed, 18 Nov 2026 08:00:00 GMT"
-        },
-        {
           "title": "AI and the Energy Transition: Enabling Efficiency while Managing Trade-offs",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVEFMMnRmT2plWkdNcG5LdGxhTXlsVm1MUGt1MUE1d0xVbnpLVWdRanBnUUQzSjZEUkJiZ0k3YnlYWE9nSkdaYnpOQmZmdXJUS05nTjVkbGROWXlmemdJek1jYzY4MVV5LW1oVXI1eEEwSzRoUmF6WGlxbzhfVGJ0WWFiM0dtVWV5SmppN2F4RUp4YXlmbzFiLTlqMThGd2RtYXBNNlNYVllxeDFzalBMMllmVnh0eG5XU29ZSFREdzhVMWVzY19RRUFJSVUxelVxMWhDTVc4MUpjMUtvd3JER3YxUUtRbkc3ZU54M21fY3JwOGFDdUhjb0ljMUhiQm14dEE?oc=5",
           "pubDate": "Mon, 25 May 2026 07:00:00 GMT"
+        },
+        {
+          "title": "A New Milestone in Singapore’s Energy Transition",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNjh4eG84T0VucjhxTW1Sc19fRVIwSzJTZTE4UmQxeHdpRFJHbFZsVlZENDd4M3ByQ1UzUTl0Wko1LUFmMXRZcG9EVnVFTDhMWWszclRjT2JRTjVuTm1uejcyd0htdXdfb3IyNW13VGFBWTFhZk1EV2NiV3A5alV6Mm5GSzBZUGdBVVIzbHREYTQtMnF5SzlmNjlPdm5sandCM2VrZWppWXdyQ0hrRldKalQ0VFRTZTlsNkdFejFWd25wam1YMmlHbw?oc=5",
+          "pubDate": "Fri, 24 Apr 2026 07:00:00 GMT"
         }
       ]
     },
@@ -690,6 +690,12 @@
           "pubDate": "Thu, 17 Dec 2026 19:16:39 GMT"
         },
         {
+          "title": "Associate/AVP, Investment Analytics and Business Solutions",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzEwc0VzWmtKUDliRTd2RFB2MWZLOGRyZnVWYnZkbGV3RzhQQk9ycFlTbE05Sm1zWUhEcU5PTEdTakVRRVlBWFMzMFdnTXpnQ2dSQ2c4OHc4T3VwemkwWHNERnNmb0RCWWdVRXo1VEw5bFM1bklVTmNBanBOMkwya19oOWRWVGZLa0s4TnR1UTFULTFDNV9iMWV4MTZJS2R5ZUNNd0plT09FOFZFQ3lHME9R?oc=5",
+          "pubDate": "Wed, 02 Dec 2026 04:30:09 GMT"
+        },
+        {
           "title": "Monzo announces $500m funding round at $9.4bn valuation to turbocharge growth across the UK and Europe",
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMXpuUnlsRHRIeUgwZE05Z0NGeGoxZzZHUnpvc2xBc1FtX0lTbV9YUElHa3pDbDVESjMzU3RRSktHNXBBMmVGZVpaOE9XVDEzOVFUN3BGcmJKWl8xUjZURTJhUXNwSGtUOXNhbFZfZE9Yc1NVRDVGUVd4R2JvYWUzaXNnU25zWXVpZFNnX2lPc2EtR0IwVWdNR0ZHWndhM3poYnR5bXZvZEhPcldpTndWQWxkYnpWOVRhREVDajg3bDFHMzRHYnBvRUFiQXZjd3QtMndz?oc=5",
@@ -699,19 +705,13 @@
           "title": "GIC Announces New Partnership with TRIAL Holdings, Inc. for Further Business Growth in Japan",
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1RqNlVuR3UxLXVGUEpUd2wzRFdHajl3bkEwTXhCUkxzZWRqWHBiOU1ZcXFDdEFKNHA2YUNKTnhzUlFDOGlHVGoyRVFnX2pOMmJkVGxnWWs0UjBWZXc0QjBGNlRvYWVEQXYtOThtNkRHS3AxOEFaMDk0NFdNdU9iRnVWWGpFSlpmTVN4RnpZemlobFpfbTdMQWJVUDBJWjdLSGNiVmhOZ3N1THNTZkF6LTY3bWVUQXBLVHV4V3I1TkFhTnhIV3c?oc=5",
-          "pubDate": "Tue, 01 Dec 2026 07:31:36 GMT"
+          "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "Boom, Bubble, or Build-out? How Investors Are Navigating the AI Investment Cycle",
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0pjV3lfM2Jid3JiME9BZ192OTRfMFJKa1cyMkUwZXJjYWZPRWtacFZQOE9Xd0l5SGVCNFlESXVsVWxrMTFvaHI5cUlYQlFOUXRGT0c1a3Y2bW1zNUlIMHRPUnE2ODJGNllLdjdiN2tCNGJTYjFGRjFqam9zS2ZadGs3Wjhjc3NQaDBHTVh2OEl0TzNhZGNDRWc2WnhtSk4tbzFJ?oc=5",
           "pubDate": "Tue, 15 Dec 2026 08:57:38 GMT"
-        },
-        {
-          "title": "AVP, Data & Process Assurance - Investment Services Management, PE",
-          "source": "gic.careers",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRk9QZDBzdWx5MW9rZGlWYmt5eGdUZUNTRGduMjFRdG5IblpYSVc1d290RlVLMktPbjZYX3hoeWFFbHNObF82blJiRFRaU3VXcmc3NGVTUXFkYlMwdG5aU1hDWjhOSnFYWmo5cjB2N3g5SEJNMnR0c0lyWi1FaVhsdVMxN2dYdjZwd3F2LTVTd1VXYkR2NUVqOE1rX1Y5VGNmalNubF96MmRjaTNUbDVXd0tzSGw5LWJwSDlNUWlR?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 01:32:52 GMT"
         }
       ]
     },
@@ -768,12 +768,6 @@
         {
           "title": "China Investment Corporation",
           "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE0xYThXWFIyQ0dxWEJtNDlwU3BxTUl0bXF3SFNSbFpWZ2RpdWFIYmpGd2t6dWZIR2JvMTI0TS1yMlpuOGQtUTBrUFJPb0Q3c3FGb0lKU0Z2cExNeXkwU29ENTZEa0tna3lLUElQNlkyTDlNc2VmOTFz?oc=5",
-          "pubDate": "Sun, 24 Feb 2019 10:25:37 GMT"
-        },
-        {
-          "title": "China Investment Corporation",
-          "source": "中国投资有限责任公司",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41U2ZBamZ6aUd0YWZJMUEyU1FUOERGZzAtR0RBWEg0R2RDWVQyNWZUQ3plNmZtd21GaTRwMGVyRDM0VlJjMEZJZDctM0ZSMHRyeWRtZjdvM2hHVlFIc0prNjFWa3VueUlTellWRUxMUk0?oc=5",
           "pubDate": "Tue, 09 Dec 2025 08:00:00 GMT"
         },
@@ -782,6 +776,12 @@
           "source": "中国投资有限责任公司",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBmZGRBLW9ONF9yTEZkT3BKbFRKamZyZV9nRDVQVEZtYk43R0lBUFQ0Z2pkRlNxWE5DQTdYTzFRTkNqYUFEU0J6cVIwREExVEpZQjRFYlRWZFlqdlNOT0J5akVEQjlXUVgwUmM2cUhoamNjaVNpclBtYnZjSXpDZw?oc=5",
           "pubDate": "Sun, 24 Feb 2019 10:27:37 GMT"
+        },
+        {
+          "title": "China Investment Corporation",
+          "source": "中国投资有限责任公司",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTE1wWndjRnhqenAxam8yWGJQUkVMUmNJZDRJZy1aUC0yLXB1aDJCcGxQZ3lxTUJzMnFocElyYmdVTFFhNUhkcTNXeFdPR2NUeWd5LTduUnN6dWFsU2pWWmpZQ2VBV2lQX1kwOHRJUlNB?oc=5",
+          "pubDate": "Sun, 24 Feb 2019 10:29:46 GMT"
         }
       ]
     },
@@ -934,12 +934,6 @@
       },
       "items": [
         {
-          "title": "Home",
-          "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE1rSGNxRlptSDJteDRtcmIzLWZ1aklHZ2RydVlyRE51UUN0VEtBZGM4MWNiMjNQZ3VLTGI1QjhqcFluUQ?oc=5",
-          "pubDate": "Wed, 17 Nov 2021 00:46:41 GMT"
-        },
-        {
           "title": "IMPORTANT UPDATE ABOUT YOUR HOSTPLUS ACCOUNT",
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQQzM0RU55SUtwamZXT0JoMVhLWjRlMlRLZVNXS05ZU1psWjE3NS0wY2hEVnlNRzhkMlMtZmdsMWVtZjNaQmpySklaRUFCT3laQXJLUFVzLVRwLWZXckVTNU43dFAySEVTekR3cWlVcDhLTlBydHFiYmdwZmxjVDVPWjVmQUVveDJycGxYaTJsV2tPQ2ZyUzd1aW5JVm1HeWVfUGdIVnhIc3dXYmNEd1VZMg?oc=5",
@@ -992,6 +986,12 @@
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUFJQZmVISHhSWHNhR2k1STVBcGF2Qm91dXNta0Z0UHc0a0c1dUsxWWRudEYxQVFONFB5cTk3elhHdmZJNjJjMnlFNG5lUml5Slhoc0dvYmJwWXFIVGFrTzJMa3d2cG9VVWtqeHdQeHlSVXdicUw1RHdHSkV6a3NMTkF1Q2lfamxtSF9HWEVPeWpxYklNa0xjYlpwTVBsNmhrLXNKMm1NZVJaWGlhalVTSW56aE15U0tYMUIweTl1Z0xYNXFxcTExdWZab2puejAzUExpcDZlajFSQ1ZhaEE?oc=5",
           "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Understanding market declines",
+          "source": "Hostplus",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhWNFVTbmZqanMtaVpnOWJzWGxzX0d4V0xXY0UxbjRZekRFeFhQTGRVQ3JlMV90a1FCN3hOZTlLRmhncG5DZlZyRUkzWW9tQ3VOWlJ2ZURtbzN2bUZFQ2VxODl2S09meEVfZGRxdlByaTAtZjNPWTByRU1zeDk1VmNGc1MtLWhQTE52ei1hZHlEZkk?oc=5",
+          "pubDate": "Fri, 29 May 2026 19:06:18 GMT"
         }
       ]
     },
