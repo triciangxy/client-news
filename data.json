@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T05:55:55Z",
+  "generated_at": "2026-12-22T13:43:06Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,9 +250,9 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 71.8,
-      "change": 1.75,
-      "changePct": 2.4982155603140614,
+      "price": 71.65,
+      "change": 1.6000000000000085,
+      "changePct": 2.2840827980014398,
       "currency": "HKD",
       "prevClose": 70.05,
       "dayHigh": 72.15,
@@ -261,9 +261,9 @@
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 83700.0,
-      "change": 100.0,
-      "changePct": 0.11961722488038277,
+      "price": 83900.0,
+      "change": 300.0,
+      "changePct": 0.3588516746411483,
       "currency": "KRW",
       "prevClose": 83600.0,
       "dayHigh": 85300.0,
@@ -272,9 +272,9 @@
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1619.5,
-      "change": -5.0,
-      "changePct": -0.3077870113881194,
+      "price": 1620.0,
+      "change": -4.5,
+      "changePct": -0.2770083102493075,
       "currency": "JPY",
       "prevClose": 1624.5,
       "dayHigh": 1631.0,
@@ -422,16 +422,16 @@
           "pubDate": "Wed, 24 Jul 2024 01:23:56 GMT"
         },
         {
-          "title": "Ethics at Shinhan",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtNE9rNUVmUDJya2syOVFadHR5ZEVOb3JkeUFhZlFDQ3Y3U1Z1Y05EY2V3a3pqTGtNQmFWeTJ6UG9fa1BEMjRWRGtxcXNiXzhON3o4MU45SDcyM0czeXZ3?oc=5",
-          "pubDate": "Tue, 23 Jul 2024 08:35:10 GMT"
-        },
-        {
           "title": "PowerPoint 프레젠테이션",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1dFdmZKUDBDbDJ6cjBjdnk0OWVtY21nREZPUDBzb01SbXVZTTZUb2NKTkp0YktGeEV4dkxLLVBhXzRUc2tEdmY3TlpIRzJ3OVlYbnN5ckRjYXhaaUdkblFrU1NpcFktQ2NPcUZfMlZBWko4MFRFSXVmYWlqWi1IQ2pTY2ZVQUF0X1Q0akFTYzBCSUNPNUJr?oc=5",
           "pubDate": "Wed, 26 Mar 2025 07:00:00 GMT"
+        },
+        {
+          "title": "Shinhan Financial Group",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRTJNd0gzU1NTNGxscklZbDdVdzJya2U3S2Q1YVBGV0NObUsyZjJGNUMzaG04d0RrVmFkQTJrcGYxQWtmUEg3Uy1jamQzUXRMVzlYX2xjWlY?oc=5",
+          "pubDate": "Wed, 24 Jul 2024 03:08:20 GMT"
         }
       ]
     },
@@ -587,7 +587,7 @@
           "title": "In appreciation of Mr Miguel Ko's Chairmanship of CapitaLand Investment Limited",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbmI1Y0RRbnJjUzVnYVZXQ3dfX0hoczR6Y0huUzBCdEpDb1ltVE44ZmZtWnhBMUNoM3NZb05ZcUx1dldUU3Z2V2pOSnRRWDhGYmd4azFEaEUydU00RUNBWVUxa3FRdFNPUFg4YWY3OURYS21EWXJOaEp5U3VMUW5yaXRxT3F4emR2VkZVdmkyZ29wckYtRkxMWUx0WEVKZEw0RG9UYnFvaGU3c2NjOXlQZE9teDBGd2taNzRGMjdrN2NEMGdKZGFUNXpHZ05VZE4yX2NuT3FUX2ZHNzZ5Sm1XRHlWbWx0X00?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 00:14:01 GMT"
+          "pubDate": "Tue, 22 Dec 2026 00:18:26 GMT"
         },
         {
           "title": "The Dollar, Debt and the US Economy: Pierre Yared",
@@ -654,16 +654,16 @@
       },
       "items": [
         {
-          "title": "AVP/VP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Equities",
-          "source": "gic.careers",
-          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeG1XMkQtNnpHQmM2UXI4LWhGZ3Z5VTgzdXlhcGZPZ1ZxWU5xdWE0OC1yc0c0YllONDFvN280a3NJRHhkczltdTBXY212VkxUaG85Y28wSlE0NEN6VWRyU1NuWThZWEZrQ3hTNzhrRmFOWE1qYS1pS2tXMFJCcXc2dl9mTnE3djJoVldnRWJuWVBvd0xielJvb2t5akVQdmtSMS1EVGtkZDRUcC00cElDRWxnZEltcC1GMUpWem1ob014VlpjMm9EU1NVR2dMVTdpQkFhcQ?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 11:10:23 GMT"
-        },
-        {
           "title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done",
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWVgyblpTb2JxaDc2OE9yV3NfWWk4SmJUa21XRUtoZ3NCNGlyZk1mUmJuNkNhVWRXNy0xZVFTTm91ZlNNQTluUnRtTk91eGdxdzUzMXBXZUMydXY4RUJvbTUyelVjTGI5WERHbnFMNFVucDliamdwWnN4cFA1eG5RaFc2bURzb2FKcEczTENhdHV5X1MtdlVzR1JxV1EwaDg1ZzVlVy1jOUFGQzlvb2N2YnJLelZMRmQzMDBvcUJ4MF9acXV0b3VUN3Rfay04ellK?oc=5",
           "pubDate": "Thu, 17 Dec 2026 00:37:04 GMT"
+        },
+        {
+          "title": "AVP/VP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Equities",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeG1XMkQtNnpHQmM2UXI4LWhGZ3Z5VTgzdXlhcGZPZ1ZxWU5xdWE0OC1yc0c0YllONDFvN280a3NJRHhkczltdTBXY212VkxUaG85Y28wSlE0NEN6VWRyU1NuWThZWEZrQ3hTNzhrRmFOWE1qYS1pS2tXMFJCcXc2dl9mTnE3djJoVldnRWJuWVBvd0xielJvb2t5akVQdmtSMS1EVGtkZDRUcC00cElDRWxnZEltcC1GMUpWem1ob014VlpjMm9EU1NVR2dMVTdpQkFhcQ?oc=5",
+          "pubDate": "Sat, 05 Dec 2026 11:10:23 GMT"
         },
         {
           "title": "AVP, Portfolio Investment Finance",
@@ -675,13 +675,7 @@
           "title": "Monzo announces $500m funding round at $9.4bn valuation to turbocharge growth across the UK and Europe",
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxNMXpuUnlsRHRIeUgwZE05Z0NGeGoxZzZHUnpvc2xBc1FtX0lTbV9YUElHa3pDbDVESjMzU3RRSktHNXBBMmVGZVpaOE9XVDEzOVFUN3BGcmJKWl8xUjZURTJhUXNwSGtUOXNhbFZfZE9Yc1NVRDVGUVd4R2JvYWUzaXNnU25zWXVpZFNnX2lPc2EtR0IwVWdNR0ZHWndhM3poYnR5bXZvZEhPcldpTndWQWxkYnpWOVRhREVDajg3bDFHMzRHYnBvRUFiQXZjd3QtMndz?oc=5",
-          "pubDate": "Mon, 14 Dec 2026 13:41:31 GMT"
-        },
-        {
-          "title": "Associate/AVP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Fixed Income",
-          "source": "gic.careers",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYTNickFnWHJuVkVISWpHS1l3alVqRDZ6dGJodzZBTlozb3AtbFM3alBKVE43ZzNLQXZpcV9QQ3QzX3FleU9BUU0zaVB0NUdfV1JCdldoa0ZsallXLW5kelpwMTllX3lxaTdnV3F6bGRFSXNzU0NOaDBscjItYzNlU3BBZkxrWjduMGtuN1lwT3lBZW5md3QtTElxQW42NHNyc1FkMjJCd3dzQTQtd0d3QlJqQ0lSSVJWbnY5aVNBd3lMeVR3OVp4U0ZFVGRzdWJET0xfTVZkMUc2Y3pMd0pBSTlxMWtkb00?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 22:00:13 GMT"
+          "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "Boom, Bubble, or Build-out? How Investors Are Navigating the AI Investment Cycle",
@@ -712,6 +706,12 @@
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HRGRXMlFIZGpyMEVUck5XaVBQM3JlbkY2YjN6ZjRiS1NkOWx2Q2JOWjlCRW5Tbk00T1pUd0RWVEJCU3M2UmVkSG1xMHY3RUV6eW5NNUZjalNweG1qVjh1ZmV3QjhZOHNqa1owd1NwVWVDTm8?oc=5",
           "pubDate": "Sun, 29 Nov 2026 21:37:56 GMT"
+        },
+        {
+          "title": "Associate/AVP, Investment Analytics and Business Solutions",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzEwc0VzWmtKUDliRTd2RFB2MWZLOGRyZnVWYnZkbGV3RzhQQk9ycFlTbE05Sm1zWUhEcU5PTEdTakVRRVlBWFMzMFdnTXpnQ2dSQ2c4OHc4T3VwemkwWHNERnNmb0RCWWdVRXo1VEw5bFM1bklVTmNBanBOMkwya19oOWRWVGZLa0s4TnR1UTFULTFDNV9iMWV4MTZJS2R5ZUNNd0plT09FOFZFQ3lHME9R?oc=5",
+          "pubDate": "Wed, 02 Dec 2026 04:30:09 GMT"
         }
       ]
     },
@@ -940,6 +940,12 @@
           "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
         },
         {
+          "title": "IMPORTANT UPDATE ABOUT YOUR HOSTPLUS ACCOUNT",
+          "source": "Hostplus",
+          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeFFCRXotbE50T1h6Tmx2enRuQzVQNy16OEgySGVaajhlSnMtcXlDTklnVU90OXExbzdXYlhueTlZU3BjLU16YlNmRVE0ZkRkdWMyMUh5QS11NmlBOHc0NHpTX2ZQTjdmUjlCTDF2MkxVNDZZdU5aZUxlYmw3cE01cVJqSUV2bXFLc1Bzb2hxUzcyRG03MVF2WUwzbFhvb1JEU2ZjR1dyVWtSS2steDZXWTZ4V3U3U1ItUUpmRVh4UGhmenM?oc=5",
+          "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+        },
+        {
           "title": "What is a ServicePlus Centre?",
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44RmhEWnFDekpHZExMTDRPQmVraW5LcWdOTjF2alktWHJaT255V2VMVDlxOENCTlcyOVl5T1c5cGs4aGd5Y1Zub3NndTdVQWk4YkJndzB1WjdTV2dZaVNpMmdwNVNXOUk?oc=5",
@@ -986,12 +992,6 @@
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUFJQZmVISHhSWHNhR2k1STVBcGF2Qm91dXNta0Z0UHc0a0c1dUsxWWRudEYxQVFONFB5cTk3elhHdmZJNjJjMnlFNG5lUml5Slhoc0dvYmJwWXFIVGFrTzJMa3d2cG9VVWtqeHdQeHlSVXdicUw1RHdHSkV6a3NMTkF1Q2lfamxtSF9HWEVPeWpxYklNa0xjYlpwTVBsNmhrLXNKMm1NZVJaWGlhalVTSW56aE15U0tYMUIweTl1Z0xYNXFxcTExdWZab2puejAzUExpcDZlajFSQ1ZhaEE?oc=5",
           "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Understanding market declines",
-          "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhWNFVTbmZqanMtaVpnOWJzWGxzX0d4V0xXY0UxbjRZekRFeFhQTGRVQ3JlMV90a1FCN3hOZTlLRmhncG5DZlZyRUkzWW9tQ3VOWlJ2ZURtbzN2bUZFQ2VxODl2S09meEVfZGRxdlByaTAtZjNPWTByRU1zeDk1VmNGc1MtLWhQTE52ei1hZHlEZkk?oc=5",
-          "pubDate": "Fri, 29 May 2026 19:06:18 GMT"
         }
       ]
     },
@@ -1014,6 +1014,12 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNbGdyT2pGVzlUMlFvYlUyX3VnSVZLVmFFLWJEOXc3X01RSENsSzJoWGh0SWJWQWNIOWNGRDB5RUwwaFZpZ1J3bnE5alo4dHNzWThqTFg4UTJGUEVwMmNpZUw3cWRiVFdiWjRWZnFrRE1Pb2ViOVppcVJpZEpVZw?oc=5",
           "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Weekly bonds outstanding - 18 December 2026 - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE40WFZydEM2eUdkN0hSNzBPRnYxUHVFNzNWR05vS1JtbzgxbmQtOHVPQmRkQXJrampUdlFSYU5mTGJkWXhoVWdIa3dfRlVhVzJDeUo4QjhpX3laNzF2VGVNZkJYQlV6aFFFOXBoT1RaWVZGb3BHZndGRGJFdkR2Zw?oc=5",
+          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "TCorp prices a A$2.5 billion 5.75% 20 October 2038 Benchmark Sustainability Bond new issue - TCorp",
@@ -1056,12 +1062,6 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE85RDZRSU9kYl9OLVc4WTVDallGYmVjYjRRRHdnbWU1N0lYZGxyWmxCckdSZlpKQzFmaTdoeXMtUzk1YktVWW1WVG8yV1BHOTJlRXNPZXlLSndPbm1oRGFGQzdoajc2MThpRFJjTlJMVQ?oc=5",
           "pubDate": "Thu, 29 Oct 2026 05:35:32 GMT"
-        },
-        {
-          "title": "NSW Sustainability Bond Framework 2024 - TCorp",
-          "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Fa1VodlA4aktpX3ZkT0hoNnBYLTJvR3BIYVQxSldiaS1OTlUyWW0yUU5sVGJoczNWdUhBR2hvaWdxYmhCbHA4NGZ3MWRPRms2ZENfams1YTJDMk9BSkh6dENqTENkTGdsUlZBZkNRdktxRjVhclZQN3JkVVhWUQ?oc=5",
-          "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT"
         }
       ]
     },
