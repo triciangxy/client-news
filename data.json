@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T12:43:21Z",
+  "generated_at": "2026-12-22T05:55:55Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,46 +250,46 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 70.05,
-      "change": 0.3499999999999943,
-      "changePct": 0.5021520803443247,
+      "price": 71.8,
+      "change": 1.75,
+      "changePct": 2.4982155603140614,
       "currency": "HKD",
-      "prevClose": 69.7,
-      "dayHigh": 70.55,
-      "dayLow": 69.0,
+      "prevClose": 70.05,
+      "dayHigh": 72.15,
+      "dayLow": 70.4,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 83600.0,
-      "change": 1000.0,
-      "changePct": 1.2106537530266344,
+      "price": 83700.0,
+      "change": 100.0,
+      "changePct": 0.11961722488038277,
       "currency": "KRW",
-      "prevClose": 82600.0,
-      "dayHigh": 85100.0,
-      "dayLow": 82900.0,
+      "prevClose": 83600.0,
+      "dayHigh": 85300.0,
+      "dayLow": 83400.0,
       "marketState": "",
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1624.5,
-      "change": 10.0,
-      "changePct": 0.6193868070610096,
+      "price": 1619.5,
+      "change": -5.0,
+      "changePct": -0.3077870113881194,
       "currency": "JPY",
-      "prevClose": 1614.5,
-      "dayHigh": 1635.0,
-      "dayLow": 1609.5,
+      "prevClose": 1624.5,
+      "dayHigh": 1631.0,
+      "dayLow": 1612.0,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2813.0,
-      "change": 46.5,
-      "changePct": 1.6808241460328937,
+      "price": 2802.5,
+      "change": -10.5,
+      "changePct": -0.37326697476004267,
       "currency": "JPY",
-      "prevClose": 2766.5,
-      "dayHigh": 2813.5,
-      "dayLow": 2771.0,
+      "prevClose": 2813.0,
+      "dayHigh": 2820.0,
+      "dayLow": 2787.0,
       "marketState": "",
       "exchange": "Tokyo"
     }
@@ -310,6 +310,12 @@
           "pubDate": "Sun, 20 Dec 2026 14:53:26 GMT"
         },
         {
+          "title": "Sleep for success",
+          "source": "AIA Group Limited",
+          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9QaUxYMGl5d2doRXlTVUhZak1XTmZLUE9NZXV3cHFvZmI0TEhLLVZESnBlRUlNeUJwVHZIanR0VFp5bTR5VUlqdU5laWpNWG9QdVVqX1k1SFB6eGdrX242N3VQTUQ?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 08:15:09 GMT"
+        },
+        {
           "title": "AIA Healthiest Schools",
           "source": "AIA Group Limited",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ2h6TlEtV3ZSVG1TdHBfSkQ2STVSbloxczRFN0szd25ES19xR25vZkRYY2htSmZUZnNmZ1dGSmU3aEJoQVBtZ3R4V3hOOFhGMkduY1BIci1SUDJoeTRXRzhfRFJhZw?oc=5",
@@ -324,14 +330,8 @@
         {
           "title": "AIA Healthiest Schools",
           "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE1sTjRNNkVkNzc4Z1NqY0ppLUxoRDJBZGJwb0xBSjdDS1Z0cnhrU2hQWXRZZFRpYkxBU2o1aFpZSURXSi1YbTdIRnJjX3Qwak9zRHlEUFYtYlNmU0ZYNlRrOTF0RWEtdy1yNlpR?oc=5",
-          "pubDate": "Sat, 05 Dec 2026 03:43:16 GMT"
-        },
-        {
-          "title": "AIA Healthiest Schools",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1FNU05NWJpMTlnNVRrdTFhX05LVEt6ZElQTzQtcEQ0MVJjcE55LXk2c2oydHd3Q1FjajZQdHdISVY3R1JmeEJNeWREdVNMM241UVI5WkNremxXdktiTjg0ZHdGNlA?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 15:55:21 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9QWlg3NmE2QWVEcG8yc200MUsza0pMOWNLU01vWXJ2ZEFNVWxkcHdRR2xpWGxDN3VxeEpmOFp4YTAwaGVMWWJUSzItMDJ1V0JTa1JKZVBYalY5SkV2d1ZwZQ?oc=5",
+          "pubDate": "Sun, 20 Dec 2026 23:45:47 GMT"
         },
         {
           "title": "How to recognise social anxiety disorder: Causes, symptoms and treatments",
@@ -374,12 +374,6 @@
       },
       "items": [
         {
-          "title": "Shinhan Bank",
-          "source": "신한은행",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QaVFCQi1OUkY4YzR2R1FlY2J3eFVZS1UxNXljM0dQX1VXSi15TDBDR254NVhxVGs3ZFFkTlRoQ2JJQVBMdU1BMFhab1U?oc=5",
-          "pubDate": "Fri, 18 Dec 2026 08:00:00 GMT"
-        },
-        {
           "title": "Shinhan Financial Group-ESG Reporting | ESG Report",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiXkFVX3lxTFB0WUtKSWlnMklxUGtNUENZZnA3M09NcDJDNnJLak5hY1Q4SEJkWURmVWVLVGViTUFRbzJGRVllc2hWNFZPMUNxZ1NGQnE2OEdjcU9PeXZ0aUJnbVd5Z1E?oc=5",
@@ -400,12 +394,6 @@
         {
           "title": "Shinhan Financial Group",
           "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE00ODN6eTd4b3RMVklKYW5jd3dWMERJUEdMQjRReW9XcHNqN0VxZUlkU19nTVM0Y1dWc0Jfem5VYUZHNk91LVE?oc=5",
-          "pubDate": "Thu, 19 Sep 2024 14:29:18 GMT"
-        },
-        {
-          "title": "Shinhan Financial Group",
-          "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE9tVHAzWW5EdmVYdE1nd2lRZi1fTW9RaTFjb0ZQeEc0YWFVeFQtUlVhcWlHelVlWVhJZWJGdFViNHlqMHBad2xuMUJVNkM4TTdLMG9JY2dtd1dWRzhiY3FwYi1GNzZmbnlmSDhTZnp0V2JkZw?oc=5",
           "pubDate": "Mon, 22 Jul 2024 02:29:29 GMT"
         },
@@ -422,16 +410,28 @@
           "pubDate": "Mon, 29 Jul 2024 11:19:17 GMT"
         },
         {
-          "title": "Shinhan Financial Plus",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBZRmxCcTdXQ1dPZ3VvaEZINm9NcTBVUnpROGprdDNQZ3ZBQmpzcDNJc0lMUUcyOVdvNmlXaFdybnlGS2s2T3JPYTUxaHd0b3g5bUk0cVBEWUY5YVk?oc=5",
-          "pubDate": "Tue, 23 Jul 2024 10:50:35 GMT"
-        },
-        {
           "title": "Shinhan Financial Group",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TXJiS1BrZ01IUGwyUVRwRjBiUXVRUW5vaXlJZ2xKZW8teTFZSzBOejkxOHIyVWJWcUpiY2p5dTVlTU9la1dQMnNtYVBRNkxLYWpaMmVZY1U?oc=5",
           "pubDate": "Wed, 24 Jul 2024 16:09:20 GMT"
+        },
+        {
+          "title": "Shinhan Financial Group-ESG Evaluation",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE4zREN1cTNSOFRCUHpSMFpscWtRdDlSX2N5V2tCU1RPZDlJRndlRkc5LXRZa0ZLaHFYOVpzbU9JZUNTR0VsX3FLZnZJMnVoTEJaQ3czYWs0M28tbXluTHlENDhyNU1rdw?oc=5",
+          "pubDate": "Wed, 24 Jul 2024 01:23:56 GMT"
+        },
+        {
+          "title": "Ethics at Shinhan",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFAtNE9rNUVmUDJya2syOVFadHR5ZEVOb3JkeUFhZlFDQ3Y3U1Z1Y05EY2V3a3pqTGtNQmFWeTJ6UG9fa1BEMjRWRGtxcXNiXzhON3o4MU45SDcyM0czeXZ3?oc=5",
+          "pubDate": "Tue, 23 Jul 2024 08:35:10 GMT"
+        },
+        {
+          "title": "PowerPoint 프레젠테이션",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1dFdmZKUDBDbDJ6cjBjdnk0OWVtY21nREZPUDBzb01SbXVZTTZUb2NKTkp0YktGeEV4dkxLLVBhXzRUc2tEdmY3TlpIRzJ3OVlYbnN5ckRjYXhaaUdkblFrU1NpcFktQ2NPcUZfMlZBWko4MFRFSXVmYWlqWi1IQ2pTY2ZVQUF0X1Q0akFTYzBCSUNPNUJr?oc=5",
+          "pubDate": "Wed, 26 Mar 2025 07:00:00 GMT"
         }
       ]
     },
@@ -584,10 +584,22 @@
       },
       "items": [
         {
+          "title": "In appreciation of Mr Miguel Ko's Chairmanship of CapitaLand Investment Limited",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbmI1Y0RRbnJjUzVnYVZXQ3dfX0hoczR6Y0huUzBCdEpDb1ltVE44ZmZtWnhBMUNoM3NZb05ZcUx1dldUU3Z2V2pOSnRRWDhGYmd4azFEaEUydU00RUNBWVUxa3FRdFNPUFg4YWY3OURYS21EWXJOaEp5U3VMUW5yaXRxT3F4emR2VkZVdmkyZ29wckYtRkxMWUx0WEVKZEw0RG9UYnFvaGU3c2NjOXlQZE9teDBGd2taNzRGMjdrN2NEMGdKZGFUNXpHZ05VZE4yX2NuT3FUX2ZHNzZ5Sm1XRHlWbWx0X00?oc=5",
+          "pubDate": "Tue, 22 Dec 2026 00:14:01 GMT"
+        },
+        {
           "title": "The Dollar, Debt and the US Economy: Pierre Yared",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONk1aTFV1NGh3ZGlpcWxESk9SamhxejdQOFhJX0pmYTNSZU5kRnFQLTV5aENueUtiSTc2MXExQ241bi1OQzFjd3dvN3ZkdmxpX0RqSmp5a2tMOWJfcUN6ODlIYUFuNzJ5VUptbVRzMmM0dnZwTmdaTmNlZm90SkFnalBETDFldndnUWdtM1RmSk55MGFCeU5oSGh4cDJiM1BIVVIxM2lnNDZGa1RLdFlhVGpoSVBQbEhzT0RBTk9NVnJmVFI1b1Bn?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 09:12:49 GMT"
+          "pubDate": "Mon, 21 Dec 2026 09:12:50 GMT"
+        },
+        {
+          "title": "Powering the Next Phase of Energy Resilience",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWROWGI5X2N0Vnhld01XR3hxNi1zaHNCY2ppZ1pOeHE3UWVjQ0UyRkJjUGNpLVpjSElTLXo5c1NDelh0NmxxNFRmS3FSWlNqOHpEdkdhMVE2UnVVNzVfSWF6dkdCUmJieWRObGpLV0xWS3JJeGEzVmV5UWUxZUtINnVwbFRjZnF1SWpiZnNkYUp6WnNpLUJXaEtSelN3QVN4QUhWRXRBVENwSU55Q25Va25kbDB0MkE?oc=5",
+          "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "Home",
@@ -629,19 +641,7 @@
           "title": "Universal Music Group and Temasek to Establish Joint Venture",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkQ2U0wtVjNZMUhDN19hRVI5ZWFWY3Ria29sWE1tanBXZ2NCb0tuZWVqbnNTbGtDQ21QYzdQZGxqR29mY3R1dVdxOUUweDVmSVlld3MzUFFYeTJ5WElDUDc3bjI2TzlCWVR4dmVVWGpQTWotcU9JdlFITVZQenotQWZVWGljWU5PMHd2NHV6U1NHNlpVTnBOaV9uLUdtTXZMQ1Z5U0RTbzFUdVAxMGxjc3dMb0oxTlVJTnowQy1fWldGRG5oRk1tNQ?oc=5",
-          "pubDate": "Fri, 11 Dec 2026 06:03:24 GMT"
-        },
-        {
-          "title": "Powering AI in a Resource-Constrained World: Dr. Ilham Kadri",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUmlCWHo5Z3FMZzVRazJmN2k3Ry1qc2JQWFgtNW5sQ1lSZHpQVXhkZVByZi1pWUxvMnB3czZjQ3R1WHdPdlZ3b1RPd0lpUzZ2LXQtVFN6ejRPWDdGRktBbVNXcFhTOE9kOFcwdC1jeUFCbkxWQUVaMmptNXBEZkFaQWM3S0M3ekROY3NfQTAwdDIzSUc1NWxkWHdxaS1JQzIxek1ScEg0Q01aVzJmMzNla2NDb2hIVERsc3I1MU9yamVTOWVWNTB3SmNYMnlfWDF1UGc?oc=5",
-          "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Temasek redeems S$500 million 1.8% Temasek Bond due 2026",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTHFGVDF3cG9mbDhXTUNwX0RWOFBvWU1pQURJc09kUHFTMW4wWFo2RkF1SGZtbWVKYzdPNkVyaTRxQ0dwZHJJa3BoeEkyS1pFSDhraGNpSnE1dmx1WkxsRmI5d0JJTlJjc1E3ZWtKVkNhS2drZW9aTlBEMlJfZTRVMEF4cnc1c1FYcW5MSEhwdGVmcDROTHRmUXVUUEkwN1U1RVFHajhMQTdMTGZTYmVTU0UtdWl6eDh3eklwdXE0aUpvb1E?oc=5",
-          "pubDate": "Tue, 24 Nov 2026 08:00:00 GMT"
+          "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT"
         }
       ]
     },
@@ -654,22 +654,10 @@
       },
       "items": [
         {
-          "title": "Who We Are",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9nUnRlazljZkZ6bWZ2Z1ZxOGtnMkhrazY4Vy0tOFlNU1V3clliNWt0YTFHRlNaUW9yWnFQeXlrbW9JVlAzVk1qRmxn?oc=5",
-          "pubDate": "Fri, 21 May 2021 16:21:27 GMT"
-        },
-        {
           "title": "AVP/VP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Equities",
           "source": "gic.careers",
           "url": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPeG1XMkQtNnpHQmM2UXI4LWhGZ3Z5VTgzdXlhcGZPZ1ZxWU5xdWE0OC1yc0c0YllONDFvN280a3NJRHhkczltdTBXY212VkxUaG85Y28wSlE0NEN6VWRyU1NuWThZWEZrQ3hTNzhrRmFOWE1qYS1pS2tXMFJCcXc2dl9mTnE3djJoVldnRWJuWVBvd0xielJvb2t5akVQdmtSMS1EVGtkZDRUcC00cElDRWxnZEltcC1GMUpWem1ob014VlpjMm9EU1NVR2dMVTdpQkFhcQ?oc=5",
           "pubDate": "Sat, 05 Dec 2026 11:10:23 GMT"
-        },
-        {
-          "title": "Executive Assistant, External Managers Department",
-          "source": "gic.careers",
-          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmExYUpaZ25DN2pIM082NjdUMDdSdFpmT2tnQ2pjd0tONkd5a0pmQVp5Q0h6bE1wd05TSnY4RlAyZDNDMXdXbWZDYkFJclpvWkZENjc1RFczcDktZEF2U1BxT0ZLVUg4WFdqeEJhdkZ2Q3ByM2JPY0lfLTlWakFpSlVOVkhIc2p2MElzS2dFT01CdFNvQmdZenJmbE4zaVZCZUFVTldB?oc=5",
-          "pubDate": "Thu, 03 Dec 2026 22:31:33 GMT"
         },
         {
           "title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done",
@@ -678,22 +666,10 @@
           "pubDate": "Thu, 17 Dec 2026 00:37:04 GMT"
         },
         {
-          "title": "VP/SVP, Solution Architect, Technology Group",
-          "source": "gic.careers",
-          "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxNWGJrclY0Z3J1SmdtejBra1pqTGZvV1ZCMVFfZGVpVENGcFlkU0IwQWhySWM0bUlIb20wNFNBMmpzOXgwd0lPcjVGbTF4ZWhaaDU4dGlkemV2Y2ZsMGJSZGZwY0EweDFrQnpqRGJRMlhVS2NxenZRdGMwX0Y5T0IzeXZhakk3TWJaZzU1b3BYbjhlRmZCUFdKZ1kwVDZST3pNbWc?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 07:33:52 GMT"
-        },
-        {
           "title": "AVP, Portfolio Investment Finance",
           "source": "gic.careers",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb044alNVUWxGclhnQlFKYXBDWnpjWHB5VVZNaTg2VVpYZjhzT3loMjR5VEFSQUpPSU9sTmpSTHBCQzA5b3ZJR0NPcEcyTEZWNjBfd3hhYklJZzVfSURQbm5hRUxmLWVMQ1A2YXBJcFFELWVjakpqNklydW9DSlRBelpWVFNXbElybHlETFJB?oc=5",
           "pubDate": "Tue, 08 Dec 2026 14:07:55 GMT"
-        },
-        {
-          "title": "Associate, Investment Finance, Americas",
-          "source": "gic.careers",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPVVBoN24zRjI3dnB1MDFheWJWU21ZZWVFM216Z3BIR0xCc3ZNdUpXVkx5RGVmTTZxLS1rSFoyZUpGaG5Lc290dHlWRUJWWkJUWkVIeGVQR1l6YzFiOUNLU1B3WHpvNjg1VG9HQ3VJUXRUWGZGVFdMTWF3Wjl6d2NpV3FhMkRWMVR2cEVJSG1yalU2SEpETVB1Y01MZw?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 19:16:39 GMT"
         },
         {
           "title": "Monzo announces $500m funding round at $9.4bn valuation to turbocharge growth across the UK and Europe",
@@ -702,16 +678,40 @@
           "pubDate": "Mon, 14 Dec 2026 13:41:31 GMT"
         },
         {
+          "title": "Associate/AVP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Fixed Income",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYTNickFnWHJuVkVISWpHS1l3alVqRDZ6dGJodzZBTlozb3AtbFM3alBKVE43ZzNLQXZpcV9QQ3QzX3FleU9BUU0zaVB0NUdfV1JCdldoa0ZsallXLW5kelpwMTllX3lxaTdnV3F6bGRFSXNzU0NOaDBscjItYzNlU3BBZkxrWjduMGtuN1lwT3lBZW5md3QtTElxQW42NHNyc1FkMjJCd3dzQTQtd0d3QlJqQ0lSSVJWbnY5aVNBd3lMeVR3OVp4U0ZFVGRzdWJET0xfTVZkMUc2Y3pMd0pBSTlxMWtkb00?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 22:00:13 GMT"
+        },
+        {
           "title": "Boom, Bubble, or Build-out? How Investors Are Navigating the AI Investment Cycle",
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0pjV3lfM2Jid3JiME9BZ192OTRfMFJKa1cyMkUwZXJjYWZPRWtacFZQOE9Xd0l5SGVCNFlESXVsVWxrMTFvaHI5cUlYQlFOUXRGT0c1a3Y2bW1zNUlIMHRPUnE2ODJGNllLdjdiN2tCNGJTYjFGRjFqam9zS2ZadGs3Wjhjc3NQaDBHTVh2OEl0TzNhZGNDRWc2WnhtSk4tbzFJ?oc=5",
           "pubDate": "Tue, 15 Dec 2026 08:57:38 GMT"
         },
         {
-          "title": "Associate - VP, External Managers, Macro/Fixed Income - Portfolio Manager",
+          "title": "VP/SVP, Software Engineer (Data Products), Technology Group",
           "source": "gic.careers",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQR3NRaERiNnZZakQ3RjRWNWFFRzd2MElZWHo3azIzZ21vLXZpRWJCV3dCWVZLMGxHWGpJVjJFZXNpVmFHWUg0d0VOcXU4THA1cEJtcnBTa0JOV1UtYW9vcjYtWS1HX3ZPWEpucEVINVpEQjQzdFpZQlIzTmJNTjJ5aTlhbWZ1VGIzbTNwSXFRWnhDVFJPSTFMVV9Ud1h0dk9wb1NoQk9vV2dJaW5jSUt3OE8xWnVsM2hiemJJV1VUWEtha00?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 14:49:36 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdm51WEcyR1FDOUVGRmdLdWV3Y1pkTGZJRFRmTGdZR0dvZHpSNTBGcGZwb080X29aeG16eFB3NDNaY1JERGdEUU9TY0Y2dE96YjBWU0tSRjJlUHYzU0Z3RHd1cWVRXzFmYUxlbGVTRWowTkNZamIwTldMR1BmcHQ0RktrRmxyMEpqN0pCRGh0YXRub2kxWmIyMUpQS1lGdk1rbVY4T1B0VXlKMFlxZmtKeTY5SWFpS1ZfWDdR?oc=5",
+          "pubDate": "Mon, 21 Dec 2026 11:41:33 GMT"
+        },
+        {
+          "title": "Executive Assistant, External Managers Department",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQdmExYUpaZ25DN2pIM082NjdUMDdSdFpmT2tnQ2pjd0tONkd5a0pmQVp5Q0h6bE1wd05TSnY4RlAyZDNDMXdXbWZDYkFJclpvWkZENjc1RFczcDktZEF2U1BxT0ZLVUg4WFdqeEJhdkZ2Q3ByM2JPY0lfLTlWakFpSlVOVkhIc2p2MElzS2dFT01CdFNvQmdZenJmbE4zaVZCZUFVTldB?oc=5",
+          "pubDate": "Thu, 03 Dec 2026 22:31:33 GMT"
+        },
+        {
+          "title": "AVP, Data & Process Assurance - Investment Services Management, PE",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRk9QZDBzdWx5MW9rZGlWYmt5eGdUZUNTRGduMjFRdG5IblpYSVc1d290RlVLMktPbjZYX3hoeWFFbHNObF82blJiRFRaU3VXcmc3NGVTUXFkYlMwdG5aU1hDWjhOSnFYWmo5cjB2N3g5SEJNMnR0c0lyWi1FaVhsdVMxN2dYdjZwd3F2LTVTd1VXYkR2NUVqOE1rX1Y5VGNmalNubF96MmRjaTNUbDVXd0tzSGw5LWJwSDlNUWlR?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 01:32:52 GMT"
+        },
+        {
+          "title": "GIC",
+          "source": "GIC",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HRGRXMlFIZGpyMEVUck5XaVBQM3JlbkY2YjN6ZjRiS1NkOWx2Q2JOWjlCRW5Tbk00T1pUd0RWVEJCU3M2UmVkSG1xMHY3RUV6eW5NNUZjalNweG1qVjh1ZmV3QjhZOHNqa1owd1NwVWVDTm8?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 21:37:56 GMT"
         }
       ]
     },
@@ -1010,12 +1010,6 @@
           "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "TCorp secondary market turnover data hub – November 2026 - TCorp",
-          "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQWlFUcE9nZTAtR2dqbGRoZ2hRUXVUcnNxMVJqV0hZdm9oV0NRLU9ZcGxlc2xZYVhxX3VncHJ1UFA2bXdITTNmUHNfNGxvNjQweVUxN0xxdl9KSlVPanpIbUdHMmNnc2xBVG9oODY5cUxOMjVlSVhEeVRvZWk2T3ZydjluWmRtbHBDdExGTzdn?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 07:12:00 GMT"
-        },
-        {
           "title": "Weekly bonds outstanding - 11 December 2026 - TCorp",
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBNbGdyT2pGVzlUMlFvYlUyX3VnSVZLVmFFLWJEOXc3X01RSENsSzJoWGh0SWJWQWNIOWNGRDB5RUwwaFZpZ1J3bnE5alo4dHNzWThqTFg4UTJGUEVwMmNpZUw3cWRiVFdiWjRWZnFrRE1Pb2ViOVppcVJpZEpVZw?oc=5",
@@ -1026,6 +1020,18 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNcWpfSUxlQ2ZjSURSc3Q1cm5qSnNOSVpYUkdwV0R4Y091MDZodV9WaEM2amM5NUJkOF9kTWNSaFlPSnA0RUFXVzNNLTF2X2tiT0VmVE5Fb3RvY3dic24wdS02WlRlOS05eDRhYUVZWUdoQVdzV3liblpYWWgwWkZ6QVNDUHZqdVhtbW04SG9uTW5yV3lWM19VRWcwNXBuelB3NzN1OE9taTI5OWhITVdpTHI4TEhUT2ZYVGhn?oc=5",
           "pubDate": "Wed, 09 Dec 2026 10:24:32 GMT"
+        },
+        {
+          "title": "NSW Sustainability Bond Framework 2026 - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3lacjNXOWU1dzZkS3ozMXRLWUdvbWhVcFR0RXYzNGVCQ3ZLTlFZV2xKT2VLcE1LMnFEbkdwV2t6bVpUUVM5UjVHY3NUYzZPY1NLQUpRd3NjVnpnbDUtVU9lR3RINWF1SlhqTWpoZkJqS28xTThWcmN4dTgwU0V1NXBWa1A0amEwMWRjNE53?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 03:08:42 GMT"
+        },
+        {
+          "title": "Monthly economic report - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5FS25VQXlZMjBMT3Etc3dyYlZTcE1TTDQ0WjI4VHNBVm12SDJwdFo0UFNUMVRGS3d0RWplendEU3RlTHdwcXFWUVB2VjlfcTEtemMwWExRQXphWnpoQUdGeUg4RTktVDE2b2pwYnViQ2dCVENXcm52Skp6bG8?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 17:28:45 GMT"
         },
         {
           "title": "TCorp announces results from the increase of its 2.00% 20 March 2031 Benchmark bond and 5.50% 22 October 2036 Benchmark bond via - TCorp",
@@ -1056,12 +1062,6 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Fa1VodlA4aktpX3ZkT0hoNnBYLTJvR3BIYVQxSldiaS1OTlUyWW0yUU5sVGJoczNWdUhBR2hvaWdxYmhCbHA4NGZ3MWRPRms2ZENfams1YTJDMk9BSkh6dENqTENkTGdsUlZBZkNRdktxRjVhclZQN3JkVVhWUQ?oc=5",
           "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Article by TCorp Head of Investment Research and Strategy, Ali Parker - TCorp",
-          "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRG40UmJWS3Z1OFR3b0Q3N0NYbW5QUUlXUjhPY3RDNGdDYlZvcFNkU2pWZk1NOVYycmpCeWdZVWtrZTlEM0JOc0Q3cHU1WlBMbVJLU2tsdnIwOTNVX2FKY2dHQ1JUWE5haUVXREZZdWdSY1JsNVhWcm14NkF4clJnUXZlNndxSEh5Wmk1YjJneDE4ZTkwZUk2cVY5WHJwR1hJOVJkUWhlc3M3QjM2ZzlSYnF4cHFPdw?oc=5",
-          "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT"
         }
       ]
     },
@@ -1090,12 +1090,6 @@
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJSjFuODQ1RTc2bkF0UXdBTXFVQjZNTnhoT05mTEJUcVhfSmNUTGMtOWZ1clQ1TnZxRHI0c1NWLUxzc1NIRVgzQ2NlSE0yT1k?oc=5",
           "pubDate": "Thu, 29 Jun 2023 10:17:31 GMT"
-        },
-        {
-          "title": "Investment in the European Infrastructure Debt Fund Managed by DWS | Newsroom | Nippon Life Insurance Company",
-          "source": "日本生命保険相互会社",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuSmtFTDlkQzItMkxmMGZtNkFHbHl2Z0FzU1pvcTA0Z0drQ1pLVS1zanNHZUZqa09fenZDQnZHLVNYSUZtVGVoY01La2FTZUJUSVN4SzFwanRXNHpOUUJj?oc=5",
-          "pubDate": "Tue, 04 Nov 2025 08:00:00 GMT"
         },
         {
           "title": "Global Subsidiaries, Affiliates, and Representative Offices | Nippon Life Insurance Company",
@@ -1132,6 +1126,12 @@
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vTEVXSVdwM3ZrUmJtdHdhSVU3TF9EcmMyR2JNQ05icEhSOTA1cG5mRVRLX0pPdkFKZDhyY1VUTjM1QmVLV2hQdkk0dEpiSG05YzB3S2VWaU14bEVZVktiMEhsaw?oc=5",
           "pubDate": "Thu, 29 Jun 2023 13:15:42 GMT"
+        },
+        {
+          "title": "Reports and Publications | Nippon Life Insurance Company",
+          "source": "日本生命保険相互会社",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fYVVuUXQwanZJaDh5cGIwQzcyaEdqeGNxTmYyeEFiTGl4TThhQnczMnRuTDlIMnZtazdKTU81ZnJGeXFRR01rdFRpN2JHZVE5?oc=5",
+          "pubDate": "Mon, 16 Mar 2026 01:21:57 GMT"
         }
       ]
     },
@@ -1159,7 +1159,7 @@
           "title": "FWD Group appoints Jeffrey Woo as President Director of FWD Indonesia",
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNUWlMZUdFaWZxb1N1T1l2ZnpJYnBLaG4tcEVQVUNmYWlwRDZrUFZmVER5aFBtTFU2V3hDQlFBU0gxSS1jc041RjJqNmNhOGloSW9sT2J5R19LdXI1a0dJX1Fzd20yeEtqeEtaZXhsbGowVkRGaGd4NjhZN24xUTRQS3Etb2hpOFlzTjNFb2Q2NlBsZUNVVVVFWjJ4aU8wUWVrU1VONU1NUzZyR1NHc2tzenFsQi1HSEVz?oc=5",
-          "pubDate": "Tue, 02 Jun 2026 04:18:21 GMT"
+          "pubDate": "Tue, 02 Jun 2026 07:00:00 GMT"
         },
         {
           "title": "Code of Ethics and Business Conduct v3",
@@ -1268,10 +1268,10 @@
           "pubDate": "Sat, 31 Oct 2026 07:50:59 GMT"
         },
         {
-          "title": "Corporate Overview｜The Norinchukin Bank",
+          "title": "Investment Business｜The Norinchukin Bank",
           "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4NWJyVTRmR280eGo4amlsR3QzQ0JWZ2I1clR6RTYtQXBONHdBVUdEWl96a2sxdDhNQ3Z5Qi1rcmNsM25xZ3FpOUZnR2tSUVJ0QWlXc1F4WUs?oc=5",
-          "pubDate": "Tue, 27 Oct 2026 23:49:57 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1Qd2h3WmVfajlUWk5XbEg1RVg5RDlEQm45eWZiX3pwb1pIZ2F1ZVZoOFpfV1JzQnJZLVY0d0FfTnVfNnNuWkdkQWJ3ekM1YTg3bEdkQ0lmcjF2ZXVBVWtLTQ?oc=5",
+          "pubDate": "Tue, 27 Oct 2026 23:49:54 GMT"
         }
       ]
     }
