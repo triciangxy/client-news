@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T13:43:06Z",
+  "generated_at": "2026-12-23T05:15:11Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,46 +250,46 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 71.65,
-      "change": 1.6000000000000085,
-      "changePct": 2.2840827980014398,
+      "price": 72.95,
+      "change": 1.2999999999999972,
+      "changePct": 1.8143754361479372,
       "currency": "HKD",
-      "prevClose": 70.05,
-      "dayHigh": 72.15,
-      "dayLow": 70.4,
+      "prevClose": 71.65,
+      "dayHigh": 73.3,
+      "dayLow": 72.2,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 83900.0,
-      "change": 300.0,
-      "changePct": 0.3588516746411483,
+      "price": 85800.0,
+      "change": 1900.0,
+      "changePct": 2.264600715137068,
       "currency": "KRW",
-      "prevClose": 83600.0,
-      "dayHigh": 85300.0,
-      "dayLow": 83400.0,
+      "prevClose": 83900.0,
+      "dayHigh": 86700.0,
+      "dayLow": 83600.0,
       "marketState": "",
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1620.0,
-      "change": -4.5,
-      "changePct": -0.2770083102493075,
+      "price": 1610.5,
+      "change": -9.5,
+      "changePct": -0.5864197530864198,
       "currency": "JPY",
-      "prevClose": 1624.5,
-      "dayHigh": 1631.0,
-      "dayLow": 1612.0,
+      "prevClose": 1620.0,
+      "dayHigh": 1627.5,
+      "dayLow": 1607.0,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2802.5,
-      "change": -10.5,
-      "changePct": -0.37326697476004267,
+      "price": 2791.0,
+      "change": -11.5,
+      "changePct": -0.41034790365744866,
       "currency": "JPY",
-      "prevClose": 2813.0,
-      "dayHigh": 2820.0,
-      "dayLow": 2787.0,
+      "prevClose": 2802.5,
+      "dayHigh": 2818.0,
+      "dayLow": 2786.5,
       "marketState": "",
       "exchange": "Tokyo"
     }
@@ -325,7 +325,7 @@
           "title": "What Tokyo’s healthiest seniors taught me about ageing well",
           "source": "AIA Group Limited",
           "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOeFYzZGN2TlQwZk1tSDFxWjNXeTBHVGM5di1hc29vWUNabEU2ekVNLU5JRVFfalhCcEl3YkZFb3Z2dXlKYTlwQm81QXh5MUtqUmNlM1E2WGlUMnN5bExvaFY4OElONHN3V05KSzRGSUE4WGhubEJaUg?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 07:33:00 GMT"
+          "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "AIA Healthiest Schools",
@@ -398,12 +398,6 @@
           "pubDate": "Mon, 22 Jul 2024 02:29:29 GMT"
         },
         {
-          "title": "Shinhan Financial Group-Members",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE84Ymw4c0hMYjdaYVVkMlgtdmpTSjNIQ2VYazQ0Ul9hZ3gzNVUwcS1mVWYwWTBjVmpRUVcxR3Ezb2tybXVBMmhMZWV3ZFZPNjUxb1o5eFpralZBc2Ixck9iQkw3cUs?oc=5",
-          "pubDate": "Wed, 24 Jul 2024 02:36:04 GMT"
-        },
-        {
           "title": "Shinhan the Financial Leader (Present-2017)",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zVzROSlN4Q0FPWmctX0tMeEZCYXB1bld5bTN5VkxQMWZ3QXJBYTY0a043YU9WVUxDX0xBU0JsTkFIWGx5eWhicnlmcUlWWV82QzZTV1RjdW0zcWpX?oc=5",
@@ -432,6 +426,12 @@
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1NRTJNd0gzU1NTNGxscklZbDdVdzJya2U3S2Q1YVBGV0NObUsyZjJGNUMzaG04d0RrVmFkQTJrcGYxQWtmUEg3Uy1jamQzUXRMVzlYX2xjWlY?oc=5",
           "pubDate": "Wed, 24 Jul 2024 03:08:20 GMT"
+        },
+        {
+          "title": "Shinhan the Financial Leader (Present-2017)",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE1xSzNjdHVoYnJDWEJLdGE1UnZZRkJ1WS1iMTIwazl0QS1vQUxzMGVKa3ZhNGt4ei1WX1NqY3hmSTlxTGQ2SWNtTzJyb2lWTmljQjJPc1ZnczV2Q29s?oc=5",
+          "pubDate": "Mon, 29 Jul 2024 02:43:19 GMT"
         }
       ]
     },
@@ -678,12 +678,6 @@
           "pubDate": "Mon, 14 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "Boom, Bubble, or Build-out? How Investors Are Navigating the AI Investment Cycle",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPZ0pjV3lfM2Jid3JiME9BZ192OTRfMFJKa1cyMkUwZXJjYWZPRWtacFZQOE9Xd0l5SGVCNFlESXVsVWxrMTFvaHI5cUlYQlFOUXRGT0c1a3Y2bW1zNUlIMHRPUnE2ODJGNllLdjdiN2tCNGJTYjFGRjFqam9zS2ZadGs3Wjhjc3NQaDBHTVh2OEl0TzNhZGNDRWc2WnhtSk4tbzFJ?oc=5",
-          "pubDate": "Tue, 15 Dec 2026 08:57:38 GMT"
-        },
-        {
           "title": "VP/SVP, Software Engineer (Data Products), Technology Group",
           "source": "gic.careers",
           "url": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQdm51WEcyR1FDOUVGRmdLdWV3Y1pkTGZJRFRmTGdZR0dvZHpSNTBGcGZwb080X29aeG16eFB3NDNaY1JERGdEUU9TY0Y2dE96YjBWU0tSRjJlUHYzU0Z3RHd1cWVRXzFmYUxlbGVTRWowTkNZamIwTldMR1BmcHQ0RktrRmxyMEpqN0pCRGh0YXRub2kxWmIyMUpQS1lGdk1rbVY4T1B0VXlKMFlxZmtKeTY5SWFpS1ZfWDdR?oc=5",
@@ -712,6 +706,12 @@
           "source": "gic.careers",
           "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNdzEwc0VzWmtKUDliRTd2RFB2MWZLOGRyZnVWYnZkbGV3RzhQQk9ycFlTbE05Sm1zWUhEcU5PTEdTakVRRVlBWFMzMFdnTXpnQ2dSQ2c4OHc4T3VwemkwWHNERnNmb0RCWWdVRXo1VEw5bFM1bklVTmNBanBOMkwya19oOWRWVGZLa0s4TnR1UTFULTFDNV9iMWV4MTZJS2R5ZUNNd0plT09FOFZFQ3lHME9R?oc=5",
           "pubDate": "Wed, 02 Dec 2026 04:30:09 GMT"
+        },
+        {
+          "title": "Associate/AVP, Trader, Global Trading Unit, Portfolio Execution & Solutions Group - Fixed Income",
+          "source": "gic.careers",
+          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxQYTNickFnWHJuVkVISWpHS1l3alVqRDZ6dGJodzZBTlozb3AtbFM3alBKVE43ZzNLQXZpcV9QQ3QzX3FleU9BUU0zaVB0NUdfV1JCdldoa0ZsallXLW5kelpwMTllX3lxaTdnV3F6bGRFSXNzU0NOaDBscjItYzNlU3BBZkxrWjduMGtuN1lwT3lBZW5md3QtTElxQW42NHNyc1FkMjJCd3dzQTQtd0d3QlJqQ0lSSVJWbnY5aVNBd3lMeVR3OVp4U0ZFVGRzdWJET0xfTVZkMUc2Y3pMd0pBSTlxMWtkb00?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 22:00:13 GMT"
         }
       ]
     },
@@ -794,6 +794,12 @@
       },
       "items": [
         {
+          "title": "Press Releases",
+          "source": "한국투자공사",
+          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DV09KdGZHelZYY25QVGV1cVhaQkNUYkE1dWhiQ21RbEh0SXNadHYtU2pfMkVZZ19wZnFiY19iYVBZRU9maURVU3dhYld2RXpNNEJRbEQ0bGNRaHc?oc=5",
+          "pubDate": "Wed, 10 Feb 2021 08:00:00 GMT"
+        },
+        {
           "title": "Press Releases 리스트 │ Latest Stories │ Newsroom │ Korea Investment Corporation",
           "source": "한국투자공사/KIC",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DOGxwRUFkcG9xVnpxaG1yZG1ZSkhwOXp4aUpuSnktQVI3VGxtWTRkYjEzdTlIVXBtRGtqR1dsdkhQdm1fS0pYcXZVWl9LOGJRSHZ4Q05uY2U?oc=5",
@@ -846,12 +852,6 @@
           "source": "한국투자공사/KIC",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BamFXQkxEMWRLS3RnODhuNzJjemw5Vjc3T3piWGtIM05TNUVQclRWVmYxOVQxOWtSVVpDU3U4SkhRc3BvWndka0ZldWpva1B1ZkZ4QjFWV1dMZW9qRGFqNGpILVE?oc=5",
           "pubDate": "Wed, 16 Jul 2025 22:49:08 GMT"
-        },
-        {
-          "title": "About Us │ About Us │ About Us │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTFBhc3ktUTd3ZUtrM0dyc3owX3QyUU81SWc4bEdZRmk5WEE2QkNpc05jd2d1amlhaFJXUzBaX1JuTG40amE4NE9BYmtsQldKTWhzaXp0SG41VQ?oc=5",
-          "pubDate": "Sun, 06 Jul 2025 20:32:42 GMT"
         }
       ]
     },
@@ -946,12 +946,6 @@
           "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
         },
         {
-          "title": "What is a ServicePlus Centre?",
-          "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE44RmhEWnFDekpHZExMTDRPQmVraW5LcWdOTjF2alktWHJaT255V2VMVDlxOENCTlcyOVl5T1c5cGs4aGd5Y1Zub3NndTdVQWk4YkJndzB1WjdTV2dZaVNpMmdwNVNXOUk?oc=5",
-          "pubDate": "Mon, 23 Nov 2026 00:02:56 GMT"
-        },
-        {
           "title": "GOVERNMENT SUPER CO-CONTRIBUTION",
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbXJCQWZMSXd2VE5DSDFxVTlZZklFVERtYXdGa1MwNFVHRmJPRkl2U3QxTnFtV2Q0OTg5UzhOUndLcFhhaHpSa0VuQlJkUS13eHJ3OWhsT056NW1sLWpXSmlIbEZwVDBZYzhseWt5R3NhNnpkaWdwNUl0QVNFOHhIbkZmbDZvLUdzNVoxdXQtQWl4NDRZRUZrSHB4b1B0WHRkWTdEMmZ4X1V3YmZkVUJ1WW1rNzRCQ2U5cmZralBvX2dNUUgyWi1xZlBxQzZiRVFRSHJxUWZ1TGY4RzA?oc=5",
@@ -992,6 +986,12 @@
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUFJQZmVISHhSWHNhR2k1STVBcGF2Qm91dXNta0Z0UHc0a0c1dUsxWWRudEYxQVFONFB5cTk3elhHdmZJNjJjMnlFNG5lUml5Slhoc0dvYmJwWXFIVGFrTzJMa3d2cG9VVWtqeHdQeHlSVXdicUw1RHdHSkV6a3NMTkF1Q2lfamxtSF9HWEVPeWpxYklNa0xjYlpwTVBsNmhrLXNKMm1NZVJaWGlhalVTSW56aE15U0tYMUIweTl1Z0xYNXFxcTExdWZab2puejAzUExpcDZlajFSQ1ZhaEE?oc=5",
           "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Understanding market declines",
+          "source": "Hostplus",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhWNFVTbmZqanMtaVpnOWJzWGxzX0d4V0xXY0UxbjRZekRFeFhQTGRVQ3JlMV90a1FCN3hOZTlLRmhncG5DZlZyRUkzWW9tQ3VOWlJ2ZURtbzN2bUZFQ2VxODl2S09meEVfZGRxdlByaTAtZjNPWTByRU1zeDk1VmNGc1MtLWhQTE52ei1hZHlEZkk?oc=5",
+          "pubDate": "Fri, 29 May 2026 19:06:18 GMT"
         }
       ]
     },
@@ -1003,12 +1003,6 @@
         "query": "site:tcorp.nsw.gov.au"
       },
       "items": [
-        {
-          "title": "Weekly bonds outstanding - 4 December 2026 - TCorp",
-          "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xVDhOOE1HQnVlRGdqN3Ffc0hJZGwzZFdCV2hUckZlMHN3WHJnVzBTa1RRZzRnei1UQUJ6MW1CcjhrN3VDblpKZGx6cHFObFk5VzNGTE5fOE9kTjVBU0FjWEtHS1BvWTV0Z3Y1X0psWWFVWkg4cncwTFlLLU4?oc=5",
-          "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
-        },
         {
           "title": "Weekly bonds outstanding - 11 December 2026 - TCorp",
           "source": "NSW Government",
@@ -1032,6 +1026,12 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3lacjNXOWU1dzZkS3ozMXRLWUdvbWhVcFR0RXYzNGVCQ3ZLTlFZV2xKT2VLcE1LMnFEbkdwV2t6bVpUUVM5UjVHY3NUYzZPY1NLQUpRd3NjVnpnbDUtVU9lR3RINWF1SlhqTWpoZkJqS28xTThWcmN4dTgwU0V1NXBWa1A0amEwMWRjNE53?oc=5",
           "pubDate": "Sun, 29 Nov 2026 03:08:42 GMT"
+        },
+        {
+          "title": "Weekly bonds outstanding - 4 December 2026 - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xVDhOOE1HQnVlRGdqN3Ffc0hJZGwzZFdCV2hUckZlMHN3WHJnVzBTa1RRZzRnei1UQUJ6MW1CcjhrN3VDblpKZGx6cHFObFk5VzNGTE5fOE9kTjVBU0FjWEtHS1BvWTV0Z3Y1X0psWWFVWkg4cncwTFlLLU4?oc=5",
+          "pubDate": "Fri, 04 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "Monthly economic report - TCorp",
