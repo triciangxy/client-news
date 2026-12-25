@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-25T05:03:46Z",
+  "generated_at": "2026-12-25T12:30:13Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -272,9 +272,9 @@
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1617.5,
-      "change": -21.0,
-      "changePct": -1.2816600549282882,
+      "price": 1615.5,
+      "change": -23.0,
+      "changePct": -1.4037229173024106,
       "currency": "JPY",
       "prevClose": 1638.5,
       "dayHigh": 1630.0,
@@ -283,9 +283,9 @@
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2807.5,
-      "change": -24.0,
-      "changePct": -0.8476072752957796,
+      "price": 2808.0,
+      "change": -23.5,
+      "changePct": -0.8299487903937842,
       "currency": "JPY",
       "prevClose": 2831.5,
       "dayHigh": 2828.0,
@@ -422,16 +422,16 @@
           "pubDate": "Mon, 29 Jul 2024 02:02:04 GMT"
         },
         {
+          "title": "SHINHAN - Reporting and Self-Assessment",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczZXd0Jwc1ZjVDdtRWFqbVp3OTJnQ1pObVkySU1aMG9BakRaZWtNem1Zd1dJa3RlRVJIcndIOWtRMzE2UW5jWVRhckJ4bjNjMEJ6NnlRbEdEVWsxaS1sOEQ0TlhmV1hwTTV5SUc1QUtpZS1rRnUxMVBBaHJQX2d1UlE3Z0JnY3ptV29iN19MWFFUai0wVFNr?oc=5",
+          "pubDate": "Fri, 23 May 2025 12:32:43 GMT"
+        },
+        {
           "title": "Ethics at Shinhan",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFA2bV9odE1sLXp5QmYtaGVXcWRvWVpRMkxyZG9IQlg1UTJ1SnRaRTg2Nno5enI3S004NGtVTjlKSmZUTzVrOUs3QzlvMmVVSjgtLUU0dWRMaEU?oc=5",
           "pubDate": "Tue, 23 Jul 2024 15:01:49 GMT"
-        },
-        {
-          "title": "PowerPoint 프레젠테이션",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQOHE3WlFPVlJmOGVZNWRHT243bVgwSUJDck0yLVFjNXZjaFQwVS1YLTRHcUlBV1VEMS1nN0haOTdzdEVIR1phTW1nTnJNa0FZYUI2dnZxWTBMZ25rVjZudWVSVEZBVWZuSGRDWjQza29fTkU5LWlUWllCMUtvamhNM3kzUDBTdzl4bFBCNTg3OThnLTcyWXdpLVpiclY?oc=5",
-          "pubDate": "Sat, 07 Mar 2026 15:24:38 GMT"
         }
       ]
     },
@@ -456,28 +456,10 @@
           "pubDate": "Sun, 23 Feb 2025 22:36:20 GMT"
         },
         {
-          "title": "Contact Us | SUMITOMO MITSUI TRUST GROUP",
-          "source": "三井住友トラストグループ",
-          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11Nm5US2U3ZWgzVlAwZ29NZTRSMEtoT1VwU2ZyTDd1M0E4VmlZcTRiblpFWVhDNmUzNU9DZk9QQlZCd09pTXVWWmVVdw?oc=5",
-          "pubDate": "Mon, 24 Feb 2025 01:51:23 GMT"
-        },
-        {
-          "title": "CEO Message (Integrated Report 2026 -Annual Report-)",
-          "source": "三井住友トラストグループ",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3OHUwb0VLZTNxUlNBQVd3N2t2c0pnR2g3TzljZHpRWDE4V1VtYVRENTd0VVVUUG02X3ZNUk9OdXFEd0gxaW9pZTUtYjgyWGF0NzBkNk41VllPNU9sb0hoUFFEc1kxZzU4NXZ3Rzl2aEZCbzdQ?oc=5",
-          "pubDate": "Mon, 24 Feb 2025 00:14:53 GMT"
-        },
-        {
           "title": "SUMITOMO MITSUI TRUST GROUP | SUMITOMO MITSUI TRUST GROUP",
           "source": "三井住友トラストグループ",
           "url": "https://news.google.com/rss/articles/CBMiQEFVX3lxTE1LQm02YUFLaDR6bUZHRnJOQVR1dnJFTTZTU0YteDlUUzZ6X0lMZTFXZFpCOHRwODdJWmRBUmJwSHk?oc=5",
           "pubDate": "Sun, 23 Feb 2025 18:14:49 GMT"
-        },
-        {
-          "title": "Notice regarding Change of Directors and Executive Officers in Sumitomo Mitsui Trust Group and Sumitomo Mitsui Trust Bank",
-          "source": "三井住友トラストグループ",
-          "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE1QcDJsU0tINWRKb09oUjF5WjlOaXdQbTZMREYzdElxVWlnU0R5WE1tX05aM2lVQU9PWkZ2YkRXSTBhbnp6bl9uRFJ2TXBlUjh0SnBHaUY3VkRYMVpzQ1VkdkpESy1jVXY5enItVmVjT2tOM2MzZ1dfd1d2QQ?oc=5",
-          "pubDate": "Thu, 26 Feb 2026 08:00:00 GMT"
         },
         {
           "title": "Management Strategy | Company information | SUMITOMO MITSUI TRUST GROUP",
@@ -498,10 +480,28 @@
           "pubDate": "Mon, 24 Feb 2025 01:55:44 GMT"
         },
         {
-          "title": "Financial Data | Reports | Investor Relations | SUMITOMO MITSUI TRUST GROUP",
+          "title": "Integrated Reports / Annual Reports | Reports | Investor Relations | SUMITOMO MITSUI TRUST GROUP",
           "source": "三井住友トラストグループ",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE12WlRZRVNPenhUQUpuUnBMRjRQOGdxMGw0cmw1UVY3UXlvLVNkV2VybGY5dWZ4UUxnbklPdVVtNUdvWWhja2Y0LW5BUEtfaTlQM0FRV3NYWFdwX1U?oc=5",
-          "pubDate": "Mon, 24 Feb 2025 07:47:31 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5qWklWZHhFaGQyM21fTUhGV2JEeXhGVDZibUhTSFo5Z0NrSTFWQVk2U3NCbEY3SG1yRWZCZnhpaXBYZTdaWk1DdkxqMlJQSmt1dFh2V2tjWE1sMlZUVUlVN0hBZVJ2UQ?oc=5",
+          "pubDate": "Mon, 24 Feb 2025 00:06:08 GMT"
+        },
+        {
+          "title": "Investor Relations | SUMITOMO MITSUI TRUST GROUP",
+          "source": "三井住友トラストグループ",
+          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9TQ2VydlZHQWZZNXc4bzFRVDB4aGdpWEw5djl0NE56WHIzaUdyZlNmQld6LXF5dUd4dHZKTjc5N2JHdUY3ejltY1NCY1RyZw?oc=5",
+          "pubDate": "Mon, 24 Feb 2025 00:02:27 GMT"
+        },
+        {
+          "title": "Contact Us | SUMITOMO MITSUI TRUST GROUP",
+          "source": "三井住友トラストグループ",
+          "url": "https://news.google.com/rss/articles/CBMiS0FVX3lxTE11Nm5US2U3ZWgzVlAwZ29NZTRSMEtoT1VwU2ZyTDd1M0E4VmlZcTRiblpFWVhDNmUzNU9DZk9QQlZCd09pTXVWWmVVdw?oc=5",
+          "pubDate": "Mon, 24 Feb 2025 01:51:23 GMT"
+        },
+        {
+          "title": "CEO Message (Integrated Report 2026 -Annual Report-)",
+          "source": "三井住友トラストグループ",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFA3OHUwb0VLZTNxUlNBQVd3N2t2c0pnR2g3TzljZHpRWDE4V1VtYVRENTd0VVVUUG02X3ZNUk9OdXFEd0gxaW9pZTUtYjgyWGF0NzBkNk41VllPNU9sb0hoUFFEc1kxZzU4NXZ3Rzl2aEZCbzdQ?oc=5",
+          "pubDate": "Mon, 24 Feb 2025 00:14:53 GMT"
         }
       ]
     },
@@ -654,12 +654,6 @@
       },
       "items": [
         {
-          "title": "Ramp raises $3 billion at $78 billion valuation to help businesses save more money and get more done",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNWVgyblpTb2JxaDc2OE9yV3NfWWk4SmJUa21XRUtoZ3NCNGlyZk1mUmJuNkNhVWRXNy0xZVFTTm91ZlNNQTluUnRtTk91eGdxdzUzMXBXZUMydXY4RUJvbTUyelVjTGI5WERHbnFMNFVucDliamdwWnN4cFA1eG5RaFc2bURzb2FKcEczTENhdHV5X1MtdlVzR1JxV1EwaDg1ZzVlVy1jOUFGQzlvb2N2YnJLelZMRmQzMDBvcUJ4MF9acXV0b3VUN3Rfay04ellK?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 00:37:04 GMT"
-        },
-        {
           "title": "AVP, Portfolio Investment Finance",
           "source": "gic.careers",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb044alNVUWxGclhnQlFKYXBDWnpjWHB5VVZNaTg2VVpYZjhzT3loMjR5VEFSQUpPSU9sTmpSTHBCQzA5b3ZJR0NPcEcyTEZWNjBfd3hhYklJZzVfSURQbm5hRUxmLWVMQ1A2YXBJcFFELWVjakpqNklydW9DSlRBelpWVFNXbElybHlETFJB?oc=5",
@@ -712,6 +706,12 @@
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1RqNlVuR3UxLXVGUEpUd2wzRFdHajl3bkEwTXhCUkxzZWRqWHBiOU1ZcXFDdEFKNHA2YUNKTnhzUlFDOGlHVGoyRVFnX2pOMmJkVGxnWWs0UjBWZXc0QjBGNlRvYWVEQXYtOThtNkRHS3AxOEFaMDk0NFdNdU9iRnVWWGpFSlpmTVN4RnpZemlobFpfbTdMQWJVUDBJWjdLSGNiVmhOZ3N1THNTZkF6LTY3bWVUQXBLVHV4V3I1TkFhTnhIV3c?oc=5",
           "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "GIC acquires 25.1% stake in Lendlease International Towers Sydney Trust",
+          "source": "GIC",
+          "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1lHa294cC1FUWxicnhnSzVWV1h0T3B0Tzk5U0RYREIxS01JNEFzN0hEanJMUnN2U09nQkF1TGtqNTlYQ0wyTmtoVC1wZng5VTdJOW93TkNIamt3MWRSRkRWaWx0UHFrLXVmRmV2QURadnprMkJHaUlNU1hURFE1NEdueHNFbjI1NklwUnVGZ3lpOGRfS2lrOUVWZUVoUmlma2VNSl92MHF0RHNM?oc=5",
+          "pubDate": "Mon, 19 Aug 2019 07:00:00 GMT"
         }
       ]
     },
@@ -786,74 +786,8 @@
       ]
     },
     "KIC": {
-      "source": {
-        "type": "domain-news",
-        "label": "kic.kr",
-        "kind": "google-news",
-        "query": "site:kic.kr"
-      },
-      "items": [
-        {
-          "title": "Press Releases",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9DV09KdGZHelZYY25QVGV1cVhaQkNUYkE1dWhiQ21RbEh0SXNadHYtU2pfMkVZZ19wZnFiY19iYVBZRU9maURVU3dhYld2RXpNNEJRbEQ0bGNRaHc?oc=5",
-          "pubDate": "Wed, 10 Feb 2021 08:00:00 GMT"
-        },
-        {
-          "title": "Press Releases",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LOGtzQzVFdG5Lb1JxX01hV3FtYTlIeTRoYS1LMTI0Rnd1azhaTm5vcEFtU3F3bnFzcmNzOThJZ2lkclFseDJhX1VSSjJMWTVpQXltR29rcEM5WEU?oc=5",
-          "pubDate": "Tue, 18 May 2021 07:00:00 GMT"
-        },
-        {
-          "title": "Press Releases 리스트 │ Latest Stories │ Newsroom │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DOGxwRUFkcG9xVnpxaG1yZG1ZSkhwOXp4aUpuSnktQVI3VGxtWTRkYjEzdTlIVXBtRGtqR1dsdkhQdm1fS0pYcXZVWl9LOGJRSHZ4Q05uY2U?oc=5",
-          "pubDate": "Mon, 07 Jul 2025 05:21:28 GMT"
-        },
-        {
-          "title": "Benchmark │ Our Portfolio │ Investments │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4MzNRUTdUS3luTkxmZWVTc1JnaTdTMERod01JTGIzWmhtN3MySThvUkhPeXl3OV96c21XLXgyM0o5aUJzek5QOVI1NDIwaXZ2Sm16SmtQY05BcU5zNG9nZHp3?oc=5",
-          "pubDate": "Fri, 27 Jun 2025 04:39:25 GMT"
-        },
-        {
-          "title": "Untitled",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaaUhlZ3dfWmRnMXh3enJaV0tnaW9QYlduSGFlangtbmhuZ3d1WFZVYmEyd1BMZjFBenUxNEZ1MkxnTnUwRFFvRXhZdFlzbDNsbW9YVHl0VEJSSVJjQ2I5V2pGQVFZRXE0eWtyaXFyXy1UUGJSV2R5TU9B?oc=5",
-          "pubDate": "Fri, 12 Sep 2025 17:18:18 GMT"
-        },
-        {
-          "title": "2023 년 5 월 5 일",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxeW96eGJSUnZJQkFxbW5OcENfdDYtS2luOGZ4SjJLdGQtWk9WN0tLNkNZNkRIWWFWMm5xQTdnR1hhREg3S05UclZEZTRzYVJueENCUWg5NVc2dFpEV1l0NU15cERhLTlZYVdfakxjTlh6a0J6NXpJREtLYXhFZHc?oc=5",
-          "pubDate": "Tue, 06 Jan 2026 06:15:15 GMT"
-        },
-        {
-          "title": "Press Releases 리스트 │ Latest Stories │ Newsroom │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xX2ZKSS0xWFJ0VUNBbndqMV92M1NBTzNGbWVDYmtGaUtIdUJCeUlyVkJWZm9HOVNBa3dNVHRQd0wtOUg4Y3IzLTMySkFtbG1WXy1DaTZfZw?oc=5",
-          "pubDate": "Mon, 07 Jul 2025 05:27:18 GMT"
-        },
-        {
-          "title": "문서뷰어",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPT0VGNmFoazlxRmxJRkZmdllsRGo2eTJIOUc3Zmhhdzl4R0dXTzAxWV9QYlFVdlVZelpMUDRZOE93anVldGVvT1VNYzFmZlNEWE1HTWRIa3dwcnR1bHRlV3pYeHJoNUxfMGx2ZFBybmhwbjlnQk1GMFNCSkdXbkVwYUJHVVJONDg?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:00:45 GMT"
-        },
-        {
-          "title": "Mumbai Office │ Our Offices │ About Us │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SenRuRlJXYTN0aUtoVGN0VzJielZpRk9nNFEwLXR1a01TQmNlZ203X0V4eWFzanMyeHA2TXZETWdnRy1qSXZ6UTY1a0d5b3duMFVkMDZNSlpEVkM0bjRTTzRMMXo?oc=5",
-          "pubDate": "Sun, 16 Nov 2025 17:05:31 GMT"
-        },
-        {
-          "title": "Client Privacy Notice│ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Ca2pUOElDNW9yX1ZLeE5KM1VyU3FoQktBUmszNHhiNzZQS19lcExYRU9qekozcE9tUllaQ1pIa3NGNlVfTTNQTkxTaUM?oc=5",
-          "pubDate": "Sun, 22 Jun 2025 09:03:18 GMT"
-        }
-      ]
+      "source": null,
+      "items": []
     },
     "NPS": {
       "source": {
@@ -952,6 +886,12 @@
           "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
         },
         {
+          "title": "Important Information",
+          "source": "Hostplus",
+          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5HOGM5dGp1LV9ua0FicExWa3Rza01hem15NHJsSVlLT1pPdExrOW50bW5CYm5EejFkMnVnREFMSVI4QlNOSzhQZHVXY1ZPZmhQ?oc=5",
+          "pubDate": "Wed, 23 Dec 2026 03:57:47 GMT"
+        },
+        {
           "title": "GOVERNMENT SUPER CO-CONTRIBUTION",
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNbXJCQWZMSXd2VE5DSDFxVTlZZklFVERtYXdGa1MwNFVHRmJPRkl2U3QxTnFtV2Q0OTg5UzhOUndLcFhhaHpSa0VuQlJkUS13eHJ3OWhsT056NW1sLWpXSmlIbEZwVDBZYzhseWt5R3NhNnpkaWdwNUl0QVNFOHhIbkZmbDZvLUdzNVoxdXQtQWl4NDRZRUZrSHB4b1B0WHRkWTdEMmZ4X1V3YmZkVUJ1WW1rNzRCQ2U5cmZralBvX2dNUUgyWi1xZlBxQzZiRVFRSHJxUWZ1TGY4RzA?oc=5",
@@ -986,12 +926,6 @@
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS29LZERadjljejlKYnRvY0FQNlJDNVdaR3NWZy1tVUZLVjFrMXFHT3YzOGNwUUtlVWNNQzk3TThDVUdpRmZFdkdESkgtbnRxTDBoMGgyY25TY254SW1EcVczRDY4VzBzUWhtNlJUS2YwbnpyMDZEN09ZQXhQZkgteEU2OWFTVjJtRDg3c0xjd09OVHZjSEt4Z3Z0dXBMVHpMdkdpRFgxWQ?oc=5",
           "pubDate": "Sat, 07 Mar 2026 12:29:40 GMT"
-        },
-        {
-          "title": "HOSTPLUS SUPERANNUATION FUND FINANCIAL STATEMENTS FOR THE YEAR ENDED 30 JUNE 2020 Registered Address of the trustee is Host-Plus",
-          "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPYUlsakIyUUNqcHJKcHRhQlo5M3ZBTEVXVzZyRkpseVVFQTh0X2J1N1c3MmFURGQ5OVV4Ym9tYm9MLWoxLUVLUTlEZlh5VEZtb2VDeE8zVlltZ1IxRE1BcGk1dW9lbUl4a1JIM2F0UmRHNHpsTzAyZlZvblJrUFYxSFl6TEJsVkNoMTNCUG1zY09MaW5LUzg1LWRVZmNqYklRMTRrMktPYk5UcFJ6TkxtbEJqZkFPS3dEcy1kUHNxTHRLZGhDSXV3NUpmWThoMTU3clkzZjRmUWZiNVdXMmxEUEplbDBKUzJkdlhGMmVUU3FkcWRsSm83VnN6X3ZVTldPWGtzbEVVdzBUd1hIRnltYUJvOWRfUFpRcjBsZ2JmWE93dUQ1c20xV1BLaXV0Sl9qVXZmRm82TFU2a2ZHX21tNnRUZC11X0E?oc=5",
-          "pubDate": "Fri, 18 Sep 2020 07:00:00 GMT"
         }
       ]
     },
@@ -1031,7 +965,7 @@
           "title": "Weekly economic report - TCorp",
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OeDd4aGhNeG82NVN3NmN3OVY0Nm9tcnljemptcTFkMnBsajg3dkZ4ZHlUZVNsVHlBU2pUSlM5MVJicjBubi16dHlIbUYtZG8xM3UyQVI2dGdGSzlMQ0FybFo2djZ0cFotQ0xOU3NMSQ?oc=5",
-          "pubDate": "Mon, 30 Nov 2026 18:54:33 GMT"
+          "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "Market announcement - TCorp",
@@ -1128,10 +1062,10 @@
           "pubDate": "Thu, 29 Jun 2023 13:15:42 GMT"
         },
         {
-          "title": "Reports and Publications | Nippon Life Insurance Company",
+          "title": "Newsroom | Nippon Life Insurance Company",
           "source": "日本生命保険相互会社",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE1fYVVuUXQwanZJaDh5cGIwQzcyaEdqeGNxTmYyeEFiTGl4TThhQnczMnRuTDlIMnZtazdKTU81ZnJGeXFRR01rdFRpN2JHZVE5?oc=5",
-          "pubDate": "Mon, 16 Mar 2026 01:21:57 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE50cWJ4QTNyclZwcks2dGRidnhMZHROdXplYXZYZkpWNVZ6aU5sWXl1Wmd2X1J6YWswTU5PMlR2MWJMMUZ1Sm4ydExVVEhlc19vSFoxd2g0a3hFQQ?oc=5",
+          "pubDate": "Fri, 30 Jun 2023 10:28:05 GMT"
         }
       ]
     },
@@ -1177,13 +1111,19 @@
           "title": "FWD Group collaborates with Yale School of Management to offer exclusive bespoke learning programme for Bancassurance and IFA partners",
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxON3lPUngxa2owYnVVS3dZVUxGOXhpOTVuamQ3azJOLWtPdWVPVkN4OC1DZHhiUUtaZlRWMFJqOVNzTE9QamROQkhFc1RCdW95bmlOZ1NFdFotVi1wVk1MdEMtN01QWUZzWTNOVzFBRUN1YXYwdzFEWV9JUjVIOXF5MGI1UWRoa0E?oc=5",
-          "pubDate": "Sat, 25 Mar 2023 15:46:19 GMT"
+          "pubDate": "Fri, 25 Jun 2021 07:00:00 GMT"
         },
         {
           "title": "FWD and Junior Achievement inspire over 60,000 students in Asia to dream big with financial literacy",
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxNUGNsR0ZBUGNsN3NFcGhqdVJ5Zk8tV1Y0SjRNcVdlN2tWQXptSUhodElHVUVjOVRzVDJDa2hPd3VJdHhULUI3UHBjOUtMa29GVVlEeXdGbld2cTIzSklYTVZaSnZESWJxU2wtSlJQSEpMVHgxZFItekJ5UWViYXFseWdpMnFxRVFZYkU4Z1dBMFJOVTE0WXRnR2JtTHF4VV9ZVG9CYXF1WVJ2cmNyQ2wtbEd6TW03czZVTmFIQ3ZjM3QtQ1FESkwtZGFPZlFBbkRadWM4RUxpeXE5N2taQlZwTQ?oc=5",
           "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "Craig Tunstall appointed Interim Group Chief Risk Officer",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUMtZFFfclNpSHR6NmVLRXh5d21nb2l4ZmE0cGxkMUVWSkFJc1ZTcE9WTnhBZmFFcHVjcHplbllEOTdJbVlqeUNhblljZnFxUnFneDlUQjVwZTJLZnhUZE52SndjLW9Gd045S2FFbHNJejNYVVRvVUV2NHZfNjdjd1MwOUtNU1V2b2VfaFk3X1paUURzeU1jSTg4d0FjbmJwc3N6SmRIaHA?oc=5",
+          "pubDate": "Fri, 10 Oct 2025 07:00:00 GMT"
         },
         {
           "title": "David Junius",
@@ -1196,12 +1136,6 @@
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHZkSFNnMDdRQTFxMHlMdk4wSnlHaG5JR1Z0TjBFZnd1RTd5RHJQc3cxSTZ0dTdMTklIeEloaWxUeWhSTFlpeE1KSlJTYjQxZ2VBRWc5dzkwbmt1cDB6NU1VVHMtRWtDWkMtdTI5ZzZrbmh5ZGZCem5sMHlhVnhvYjdDUnIyYjRxTDJFbDN0T19ZQ3BkcTVFY09FNlk1VERBWmVYVFZ5ZjU4Q3dmVk5wQVJ4Mk9Cd2FRN3IyczZpMkRodVpYWExvWmF6R29jUDctdzVEX1ljVVZrcHdlUkVIeWgwRjdlcWhLYVFGVXlUSEdvUmREQ1lpSw?oc=5",
           "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Our fact sheet",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JYTMzRTl3aURIUkhOTUUzZkMxdTNCT3NTMHpmeElocnZrRDRzb2FNem8xb2JMWnAxV3pGWklXLVhLOTAyREtZQjU4RnRIVFU?oc=5",
-          "pubDate": "Wed, 13 May 2026 05:04:26 GMT"
         }
       ]
     },
