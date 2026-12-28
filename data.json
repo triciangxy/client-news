@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T05:18:21Z",
+  "generated_at": "2026-12-28T14:43:35Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,20 +250,20 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 72.95,
-      "change": -0.25,
-      "changePct": -0.34153005464480873,
+      "price": 72.9,
+      "change": -0.29999999999999716,
+      "changePct": -0.4098360655737666,
       "currency": "HKD",
       "prevClose": 73.2,
       "dayHigh": 73.65,
-      "dayLow": 72.8,
+      "dayLow": 72.65,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 86400.0,
-      "change": 400.0,
-      "changePct": 0.46511627906976744,
+      "price": 86100.0,
+      "change": 100.0,
+      "changePct": 0.11627906976744186,
       "currency": "KRW",
       "prevClose": 86000.0,
       "dayHigh": 87400.0,
@@ -272,23 +272,23 @@
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1630.0,
-      "change": 14.5,
-      "changePct": 0.897554936552151,
+      "price": 1635.0,
+      "change": 19.5,
+      "changePct": 1.2070566388115136,
       "currency": "JPY",
       "prevClose": 1615.5,
-      "dayHigh": 1634.0,
+      "dayHigh": 1635.0,
       "dayLow": 1617.5,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2832.0,
-      "change": 24.0,
-      "changePct": 0.8547008547008548,
+      "price": 2850.0,
+      "change": 42.0,
+      "changePct": 1.4957264957264957,
       "currency": "JPY",
       "prevClose": 2808.0,
-      "dayHigh": 2844.0,
+      "dayHigh": 2850.0,
       "dayLow": 2813.0,
       "marketState": "",
       "exchange": "Tokyo"
@@ -386,6 +386,12 @@
           "pubDate": "Mon, 29 Jul 2024 11:19:17 GMT"
         },
         {
+          "title": "ESG DATA PACK",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcE9vZG1Gb3JUT0hwUGRXYURMVnJTRDdvUkkzREtjTFVFaEo5V2MwVG1jRGxIODFoWDlYckJnTFFTQWt0V1MxYzNYZUI2S1dydDZkZ3pRa09relN0c0hhNFU2SE83Zks4LU1JZTdIQUZZeHh2Z0N2WEJJNGttY1hYYlgzaHJKTjREcTBicTQzam9ZQmM0Umk2eXZIS2JrakY1bWFVazRBRk43andoTlE?oc=5",
+          "pubDate": "Wed, 03 Sep 2025 19:13:28 GMT"
+        },
+        {
           "title": "Shinhan Financial Group",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TXJiS1BrZ01IUGwyUVRwRjBiUXVRUW5vaXlJZ2xKZW8teTFZSzBOejkxOHIyVWJWcUpiY2p5dTVlTU9la1dQMnNtYVBRNkxLYWpaMmVZY1U?oc=5",
@@ -426,12 +432,6 @@
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRVlDcE9SaktJUlZsdi04MnlLVXV2WVlPaEo1LTB4NEx1TG5KdlhEN0ZGMFZsenp5aHUwVk5aLVFTS0xXY1V4aUFtUWYwbjcxcFBESl95OVBaY0ExeWJpMVBONHBFcnZFT0JsS2twc2QtNzR6MHhaWnNWejZxbGk0OTlsUzRPcVIxcW9j?oc=5",
           "pubDate": "Wed, 05 Feb 2025 08:00:00 GMT"
-        },
-        {
-          "title": "Shinhan Financial Group-Related Regulations | Articles of Incorporation",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56MVdWNXA5SDlsQkpDZHByZjhQX1NfeklqUXVsTExWQXU4TTF1VW5tbWg5QVRzZGgxbkctVmlQLXNhbnl0M0hyWEtFeWJfUkp1eDN3Y3laMFE2Y1UwRjh3OGRoWlVjdW92cGRaTUNMOU0?oc=5",
-          "pubDate": "Tue, 23 Jul 2024 03:29:59 GMT"
         }
       ]
     },
@@ -526,18 +526,6 @@
           "pubDate": "Thu, 20 Nov 2025 08:00:00 GMT"
         },
         {
-          "title": "ゆうちょ銀行口座へのお振込方法",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9jMG5OMnh4a0dicVNvLVhFbjBoMnd0N2JEYWNzdVkzR1hjdGFwX3ZRVWxFZXZKMFdJekRwTU1IQ3ktNUNWeVVNdmU1eVpSZmxiVHlrV0c5cENKdmxuVWdBVHJUN1NicXFzOF9YWW1FTE5oQmdQQmdENk9JWTlGT1VWbVRvVFE?oc=5",
-          "pubDate": "Mon, 26 Feb 2018 09:21:27 GMT"
-        },
-        {
-          "title": "委 任 状",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
-          "pubDate": "Sun, 25 Feb 2018 20:59:50 GMT"
-        },
-        {
           "title": "Investor Relations-JAPAN POST BANK",
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83eVBSbVBKT0NwMmQxaGxJV3ZYWDRDaFgtRFBCZGl6SUdscFNtZE1tLVQ3YzEyQTlZOVAwX1NTQ0RzU3R2bFVoXzNnT3U2SVdIV1JHdHZNU3c1UzVPVGM1V0pLMjZEZw?oc=5",
@@ -550,10 +538,22 @@
           "pubDate": "Mon, 04 Mar 2024 05:10:51 GMT"
         },
         {
+          "title": "ゆうちょ銀行口座へのお振込方法",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9jMG5OMnh4a0dicVNvLVhFbjBoMnd0N2JEYWNzdVkzR1hjdGFwX3ZRVWxFZXZKMFdJekRwTU1IQ3ktNUNWeVVNdmU1eVpSZmxiVHlrV0c5cENKdmxuVWdBVHJUN1NicXFzOF9YWW1FTE5oQmdQQmdENk9JWTlGT1VWbVRvVFE?oc=5",
+          "pubDate": "Mon, 26 Feb 2018 09:21:27 GMT"
+        },
+        {
           "title": "To Valued Customers who encounter a message at our bank ATM regarding an information update on your residence card/ period of stay-JAPAN POST BANK",
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByUHo5QlpWNmdpQWhfNS1UdmJWNGoyV3ZzWEZBT3FfNzMyTm5VZjV0ci1GLVhHTU5kYnkwNFAwdGM0N3ZZUndxbEdHRGFabU5tRjJjcGdhNHlVeHRPOE1YeDNRVFUySEpNVHNsRGhLOA?oc=5",
           "pubDate": "Tue, 04 Jan 2022 08:00:00 GMT"
+        },
+        {
+          "title": "委 任 状",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
+          "pubDate": "Sun, 25 Feb 2018 20:59:50 GMT"
         },
         {
           "title": "Our apps cannot be used with some residence cards",
@@ -626,12 +626,6 @@
           "pubDate": "Tue, 08 Dec 2026 07:12:23 GMT"
         },
         {
-          "title": "Associate, Financial Management Job Details",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPNW1XVVVVRXd2TGN1RkpYV2lscTlBZ1p1S1BpQm9pdVFOTjhoYmVOWXhUZm8tLUxvQjMzb0JCLWEyYl9fVnJKMi1SQ190NUtHVEhKMXpydERhb212N2NJaUFUUE9GUDh3YmpMYWtTd0V4WjNHSldheWNtc2xTSUFsS3U0OVg4OS00U0NqMmgtdExXdVZLbUJBRkVaYkhQTTJsNllBd0daSS13Z21ZT1pDM3o0WnNwQmtXNEVQX3NiLUREUzVXOGc?oc=5",
-          "pubDate": "Fri, 11 Dec 2026 06:51:03 GMT"
-        },
-        {
           "title": "Vice President / Director, Portfolio Development Job Details",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkg2RFZOZEE5NVZ0dnR1LVMxamh6U3IxSUlfaGFUeElnT1FVTmFPbG9YSWN3Ry14eGJaVzFtcVJybDZEcXFoSHBJbHBqLWE4a19BYjhZRll0YXJfRUxxd1lfRUd0QkdYTlZLX2JzUk54bm4zRUJlclhOaUNSREdtNFdudERwTnI4VlR5V19TWk1wRWYwcmhtUWhpR1FWamVM?oc=5",
@@ -642,6 +636,12 @@
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNXzNZNnJJTk8zajNncW5RSEZXbTlVZmE1ZF90dmFDQzlyUWNIRDhEZWNqSEtweXZ1YUo4eVBnZU1ac0JSYzktX21nVDVaV1BwRmJkX2ZGZl85THRvdE1yMzQ2THdhZGRpZXVLcXktYnRWVkQzalpYNFpFZWw5dHdOYjdwb3I1ZnBUcTlxeGRWczhmM3NfNVhObTBXRHo3ZmFULXpDYWpvZHRackpXNmVvel9vSDZNNnRCZTZTSUN6anliVEtj?oc=5",
           "pubDate": "Wed, 09 Dec 2026 00:28:28 GMT"
+        },
+        {
+          "title": "Powering AI in a Resource-Constrained World: Dr. Ilham Kadri",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUmlCWHo5Z3FMZzVRazJmN2k3Ry1qc2JQWFgtNW5sQ1lSZHpQVXhkZVByZi1pWUxvMnB3czZjQ3R1WHdPdlZ3b1RPd0lpUzZ2LXQtVFN6ejRPWDdGRktBbVNXcFhTOE9kOFcwdC1jeUFCbkxWQUVaMmptNXBEZkFaQWM3S0M3ekROY3NfQTAwdDIzSUc1NWxkWHdxaS1JQzIxek1ScEg0Q01aVzJmMzNla2NDb2hIVERsc3I1MU9yamVTOWVWNTB3SmNYMnlfWDF1UGc?oc=5",
+          "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
         }
       ]
     },
@@ -1186,6 +1186,12 @@
           "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
         },
         {
+          "title": "Craig Tunstall appointed Interim Group Chief Risk Officer",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUMtZFFfclNpSHR6NmVLRXh5d21nb2l4ZmE0cGxkMUVWSkFJc1ZTcE9WTnhBZmFFcHVjcHplbllEOTdJbVlqeUNhblljZnFxUnFneDlUQjVwZTJLZnhUZE52SndjLW9Gd045S2FFbHNJejNYVVRvVUV2NHZfNjdjd1MwOUtNU1V2b2VfaFk3X1paUURzeU1jSTg4d0FjbmJwc3N6SmRIaHA?oc=5",
+          "pubDate": "Fri, 10 Oct 2025 07:00:00 GMT"
+        },
+        {
           "title": "David Junius",
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNFhjUnpVaTJqMXdadUVQX0x6VF9lY1VINjFlQm9DYlp0TWNJX1JTdlRKbFBHeUdFU3VuVVdUZ1FEcnRLeDhWOWpqM0FlbG9qU2hVdEg2ZmpCa0lOdFRwTzRSb0g?oc=5",
@@ -1196,12 +1202,6 @@
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHZkSFNnMDdRQTFxMHlMdk4wSnlHaG5JR1Z0TjBFZnd1RTd5RHJQc3cxSTZ0dTdMTklIeEloaWxUeWhSTFlpeE1KSlJTYjQxZ2VBRWc5dzkwbmt1cDB6NU1VVHMtRWtDWkMtdTI5ZzZrbmh5ZGZCem5sMHlhVnhvYjdDUnIyYjRxTDJFbDN0T19ZQ3BkcTVFY09FNlk1VERBWmVYVFZ5ZjU4Q3dmVk5wQVJ4Mk9Cd2FRN3IyczZpMkRodVpYWExvWmF6R29jUDctdzVEX1ljVVZrcHdlUkVIeWgwRjdlcWhLYVFGVXlUSEdvUmREQ1lpSw?oc=5",
           "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Our fact sheet",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JYTMzRTl3aURIUkhOTUUzZkMxdTNCT3NTMHpmeElocnZrRDRzb2FNem8xb2JMWnAxV3pGWklXLVhLOTAyREtZQjU4RnRIVFU?oc=5",
-          "pubDate": "Wed, 13 May 2026 05:04:26 GMT"
         }
       ]
     },
