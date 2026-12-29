@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T14:43:35Z",
+  "generated_at": "2026-12-29T06:23:00Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,46 +250,46 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 72.9,
-      "change": -0.29999999999999716,
-      "changePct": -0.4098360655737666,
+      "price": 73.7,
+      "change": 0.7999999999999972,
+      "changePct": 1.0973936899862786,
       "currency": "HKD",
-      "prevClose": 73.2,
-      "dayHigh": 73.65,
-      "dayLow": 72.65,
+      "prevClose": 72.9,
+      "dayHigh": 74.0,
+      "dayLow": 73.3,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 86100.0,
-      "change": 100.0,
-      "changePct": 0.11627906976744186,
+      "price": 87800.0,
+      "change": 1700.0,
+      "changePct": 1.9744483159117305,
       "currency": "KRW",
-      "prevClose": 86000.0,
-      "dayHigh": 87400.0,
-      "dayLow": 85700.0,
+      "prevClose": 86100.0,
+      "dayHigh": 87800.0,
+      "dayLow": 85100.0,
       "marketState": "",
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1635.0,
-      "change": 19.5,
-      "changePct": 1.2070566388115136,
+      "price": 1646.5,
+      "change": 11.5,
+      "changePct": 0.7033639143730887,
       "currency": "JPY",
-      "prevClose": 1615.5,
-      "dayHigh": 1635.0,
-      "dayLow": 1617.5,
+      "prevClose": 1635.0,
+      "dayHigh": 1647.5,
+      "dayLow": 1632.0,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2850.0,
-      "change": 42.0,
-      "changePct": 1.4957264957264957,
+      "price": 2863.5,
+      "change": 13.5,
+      "changePct": 0.4736842105263158,
       "currency": "JPY",
-      "prevClose": 2808.0,
-      "dayHigh": 2850.0,
-      "dayLow": 2813.0,
+      "prevClose": 2850.0,
+      "dayHigh": 2864.0,
+      "dayLow": 2832.0,
       "marketState": "",
       "exchange": "Tokyo"
     }
@@ -386,18 +386,6 @@
           "pubDate": "Mon, 29 Jul 2024 11:19:17 GMT"
         },
         {
-          "title": "ESG DATA PACK",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcE9vZG1Gb3JUT0hwUGRXYURMVnJTRDdvUkkzREtjTFVFaEo5V2MwVG1jRGxIODFoWDlYckJnTFFTQWt0V1MxYzNYZUI2S1dydDZkZ3pRa09relN0c0hhNFU2SE83Zks4LU1JZTdIQUZZeHh2Z0N2WEJJNGttY1hYYlgzaHJKTjREcTBicTQzam9ZQmM0Umk2eXZIS2JrakY1bWFVazRBRk43andoTlE?oc=5",
-          "pubDate": "Wed, 03 Sep 2025 19:13:28 GMT"
-        },
-        {
-          "title": "Shinhan Financial Group",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00TXJiS1BrZ01IUGwyUVRwRjBiUXVRUW5vaXlJZ2xKZW8teTFZSzBOejkxOHIyVWJWcUpiY2p5dTVlTU9la1dQMnNtYVBRNkxLYWpaMmVZY1U?oc=5",
-          "pubDate": "Wed, 24 Jul 2024 16:09:20 GMT"
-        },
-        {
           "title": "PowerPoint 프레젠테이션",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1dFdmZKUDBDbDJ6cjBjdnk0OWVtY21nREZPUDBzb01SbXVZTTZUb2NKTkp0YktGeEV4dkxLLVBhXzRUc2tEdmY3TlpIRzJ3OVlYbnN5ckRjYXhaaUdkblFrU1NpcFktQ2NPcUZfMlZBWko4MFRFSXVmYWlqWi1IQ2pTY2ZVQUF0X1Q0akFTYzBCSUNPNUJr?oc=5",
@@ -432,6 +420,18 @@
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRVlDcE9SaktJUlZsdi04MnlLVXV2WVlPaEo1LTB4NEx1TG5KdlhEN0ZGMFZsenp5aHUwVk5aLVFTS0xXY1V4aUFtUWYwbjcxcFBESl95OVBaY0ExeWJpMVBONHBFcnZFT0JsS2twc2QtNzR6MHhaWnNWejZxbGk0OTlsUzRPcVIxcW9j?oc=5",
           "pubDate": "Wed, 05 Feb 2025 08:00:00 GMT"
+        },
+        {
+          "title": "The level of Complaint Review in Shinhan Financial Group",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVC1xZUM0NUwyWjNXMFpVaUlJdDgxU0dvTl96bWtFMTlEbGVDZ3dSR19pVmF5MW9aOUhIZ3ZrNnBPVGVfNG5xOFBFRE1OWDZxczBnblJvZUg5dlJwdUJNWkxNaHdTZkc4bTU5SVFYVTh2Zy1xOGU3Rm82ZUt6eTdJYjVR?oc=5",
+          "pubDate": "Thu, 15 Aug 2024 09:24:02 GMT"
+        },
+        {
+          "title": "Shinhan Bank",
+          "source": "신한은행",
+          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QaVFCQi1OUkY4YzR2R1FlY2J3eFVZS1UxNXljM0dQX1VXSi15TDBDR254NVhxVGs3ZFFkTlRoQ2JJQVBMdU1BMFhab1U?oc=5",
+          "pubDate": "Thu, 11 May 2017 20:23:44 GMT"
         }
       ]
     },
@@ -526,6 +526,18 @@
           "pubDate": "Thu, 20 Nov 2025 08:00:00 GMT"
         },
         {
+          "title": "ゆうちょ銀行口座へのお振込方法",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9jMG5OMnh4a0dicVNvLVhFbjBoMnd0N2JEYWNzdVkzR1hjdGFwX3ZRVWxFZXZKMFdJekRwTU1IQ3ktNUNWeVVNdmU1eVpSZmxiVHlrV0c5cENKdmxuVWdBVHJUN1NicXFzOF9YWW1FTE5oQmdQQmdENk9JWTlGT1VWbVRvVFE?oc=5",
+          "pubDate": "Mon, 26 Feb 2018 09:21:27 GMT"
+        },
+        {
+          "title": "委 任 状",
+          "source": "ゆうちょ銀行",
+          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
+          "pubDate": "Sun, 25 Feb 2018 20:59:50 GMT"
+        },
+        {
           "title": "Investor Relations-JAPAN POST BANK",
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83eVBSbVBKT0NwMmQxaGxJV3ZYWDRDaFgtRFBCZGl6SUdscFNtZE1tLVQ3YzEyQTlZOVAwX1NTQ0RzU3R2bFVoXzNnT3U2SVdIV1JHdHZNU3c1UzVPVGM1V0pLMjZEZw?oc=5",
@@ -538,22 +550,10 @@
           "pubDate": "Mon, 04 Mar 2024 05:10:51 GMT"
         },
         {
-          "title": "ゆうちょ銀行口座へのお振込方法",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9jMG5OMnh4a0dicVNvLVhFbjBoMnd0N2JEYWNzdVkzR1hjdGFwX3ZRVWxFZXZKMFdJekRwTU1IQ3ktNUNWeVVNdmU1eVpSZmxiVHlrV0c5cENKdmxuVWdBVHJUN1NicXFzOF9YWW1FTE5oQmdQQmdENk9JWTlGT1VWbVRvVFE?oc=5",
-          "pubDate": "Mon, 26 Feb 2018 09:21:27 GMT"
-        },
-        {
           "title": "To Valued Customers who encounter a message at our bank ATM regarding an information update on your residence card/ period of stay-JAPAN POST BANK",
           "source": "ゆうちょ銀行",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByUHo5QlpWNmdpQWhfNS1UdmJWNGoyV3ZzWEZBT3FfNzMyTm5VZjV0ci1GLVhHTU5kYnkwNFAwdGM0N3ZZUndxbEdHRGFabU5tRjJjcGdhNHlVeHRPOE1YeDNRVFUySEpNVHNsRGhLOA?oc=5",
           "pubDate": "Tue, 04 Jan 2022 08:00:00 GMT"
-        },
-        {
-          "title": "委 任 状",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
-          "pubDate": "Sun, 25 Feb 2018 20:59:50 GMT"
         },
         {
           "title": "Our apps cannot be used with some residence cards",
@@ -596,16 +596,16 @@
           "pubDate": "Mon, 21 Dec 2026 09:12:50 GMT"
         },
         {
+          "title": "Home",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWRE5aODVRdXZ2eGNLT1cyd1llY3A5SEd1LUVVQnFtS3pVc08xc051TFJUTGVmVHBiWkwta1R4V0Qyb1dFWmV0MThkbko3c1VYalZZdDBxQkRQVEgzRDd1T1dZOA?oc=5",
+          "pubDate": "Wed, 16 Dec 2026 18:13:42 GMT"
+        },
+        {
           "title": "Universal Music Group and Temasek to Establish Joint Venture",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkQ2U0wtVjNZMUhDN19hRVI5ZWFWY3Ria29sWE1tanBXZ2NCb0tuZWVqbnNTbGtDQ21QYzdQZGxqR29mY3R1dVdxOUUweDVmSVlld3MzUFFYeTJ5WElDUDc3bjI2TzlCWVR4dmVVWGpQTWotcU9JdlFITVZQenotQWZVWGljWU5PMHd2NHV6U1NHNlpVTnBOaV9uLUdtTXZMQ1Z5U0RTbzFUdVAxMGxjc3dMb0oxTlVJTnowQy1fWldGRG5oRk1tNQ?oc=5",
           "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Home",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFB3YW5rRmJzVE9qQzhST2lqQXJZazgyczV1VVc2X21YeTU4X1JXdENuOGZ6QmhOMHFMZ3FiMEVDY25NOXJwWFNhMlVQT0stdUROOHZ4RHJ1REdlUXhsX1VJX3kwMVpMdw?oc=5",
-          "pubDate": "Thu, 17 Dec 2026 04:50:14 GMT"
         },
         {
           "title": "Investing for Long-Term Growth and Resilience in the US",
@@ -672,12 +672,6 @@
           "pubDate": "Thu, 03 Dec 2026 22:31:33 GMT"
         },
         {
-          "title": "AVP, Data & Process Assurance - Investment Services Management, PE",
-          "source": "gic.careers",
-          "url": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPRk9QZDBzdWx5MW9rZGlWYmt5eGdUZUNTRGduMjFRdG5IblpYSVc1d290RlVLMktPbjZYX3hoeWFFbHNObF82blJiRFRaU3VXcmc3NGVTUXFkYlMwdG5aU1hDWjhOSnFYWmo5cjB2N3g5SEJNMnR0c0lyWi1FaVhsdVMxN2dYdjZwd3F2LTVTd1VXYkR2NUVqOE1rX1Y5VGNmalNubF96MmRjaTNUbDVXd0tzSGw5LWJwSDlNUWlR?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 01:32:52 GMT"
-        },
-        {
           "title": "GIC",
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HRGRXMlFIZGpyMEVUck5XaVBQM3JlbkY2YjN6ZjRiS1NkOWx2Q2JOWjlCRW5Tbk00T1pUd0RWVEJCU3M2UmVkSG1xMHY3RUV6eW5NNUZjalNweG1qVjh1ZmV3QjhZOHNqa1owd1NwVWVDTm8?oc=5",
@@ -712,6 +706,12 @@
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1lHa294cC1FUWxicnhnSzVWV1h0T3B0Tzk5U0RYREIxS01JNEFzN0hEanJMUnN2U09nQkF1TGtqNTlYQ0wyTmtoVC1wZng5VTdJOW93TkNIamt3MWRSRkRWaWx0UHFrLXVmRmV2QURadnprMkJHaUlNU1hURFE1NEdueHNFbjI1NklwUnVGZ3lpOGRfS2lrOUVWZUVoUmlma2VNSl92MHF0RHNM?oc=5",
           "pubDate": "Sat, 22 May 2021 16:11:18 GMT"
+        },
+        {
+          "title": "Mark Lee",
+          "source": "GIC",
+          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2bTNoX0ltaUcyQmxsZEdYOTZYMGpEZk1kZFdEblhFQzIwd3BlajBUU2JQZ3hfQXIzRmFKTTlkZElpMXlsN2Vla2cwUk4ybkZzQWVxQ05wajlmel9VS3hmdWZybHE1Q0tqYnc?oc=5",
+          "pubDate": "Sun, 19 Jun 2022 07:20:23 GMT"
         }
       ]
     },
@@ -1010,12 +1010,6 @@
           "pubDate": "Wed, 09 Dec 2026 10:24:32 GMT"
         },
         {
-          "title": "NSW Sustainability Bond Framework 2026 - TCorp",
-          "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3lacjNXOWU1dzZkS3ozMXRLWUdvbWhVcFR0RXYzNGVCQ3ZLTlFZV2xKT2VLcE1LMnFEbkdwV2t6bVpUUVM5UjVHY3NUYzZPY1NLQUpRd3NjVnpnbDUtVU9lR3RINWF1SlhqTWpoZkJqS28xTThWcmN4dTgwU0V1NXBWa1A0amEwMWRjNE53?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 03:08:42 GMT"
-        },
-        {
           "title": "Weekly bonds outstanding - 4 December 2026 - TCorp",
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE1xVDhOOE1HQnVlRGdqN3Ffc0hJZGwzZFdCV2hUckZlMHN3WHJnVzBTa1RRZzRnei1UQUJ6MW1CcjhrN3VDblpKZGx6cHFObFk5VzNGTE5fOE9kTjVBU0FjWEtHS1BvWTV0Z3Y1X0psWWFVWkg4cncwTFlLLU4?oc=5",
@@ -1038,6 +1032,12 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OeDd4aGhNeG82NVN3NmN3OVY0Nm9tcnljemptcTFkMnBsajg3dkZ4ZHlUZVNsVHlBU2pUSlM5MVJicjBubi16dHlIbUYtZG8xM3UyQVI2dGdGSzlMQ0FybFo2djZ0cFotQ0xOU3NMSQ?oc=5",
           "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
+        },
+        {
+          "title": "NSW Sustainability Bond Framework 2026 - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxOX3lacjNXOWU1dzZkS3ozMXRLWUdvbWhVcFR0RXYzNGVCQ3ZLTlFZV2xKT2VLcE1LMnFEbkdwV2t6bVpUUVM5UjVHY3NUYzZPY1NLQUpRd3NjVnpnbDUtVU9lR3RINWF1SlhqTWpoZkJqS28xTThWcmN4dTgwU0V1NXBWa1A0amEwMWRjNE53?oc=5",
+          "pubDate": "Sun, 29 Nov 2026 03:08:42 GMT"
         },
         {
           "title": "Annual Report 2026 - TCorp",
@@ -1074,6 +1074,12 @@
       },
       "items": [
         {
+          "title": "Nippon Life Provides Its First Loan under the Nippon Life Nature Finance Approach to Asaka Riken Co., Ltd.",
+          "source": "日本生命保険相互会社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11Y1Fhckhlc0NMRzdLMnYzTWtOOW1oTm54UnZ2eTB2anowTjRJMHVRUWRYaGljTWRmdDctMTdveXRMa1lvQzhoYVFxaFVEUHptdElwRjBhQl9DenJUckRv?oc=5",
+          "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
+        },
+        {
           "title": "Major Responsible Investment Examples | Sustainability | Nippon Life Insurance Company",
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PRUQ4ejI2UVlBWDQ0X0EzUkswMzlVcnZhZUVvS2hyajNoRGwxRzh2VF9KLVczRHp5ZktNV3VPUm0zNl9FaG95SXJ2azVpVzRBN3c2aXhwVFRZNnRaTmNMcHhXMWtTTEZ4Zi1zTnU5QTA?oc=5",
@@ -1090,12 +1096,6 @@
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTFBJSjFuODQ1RTc2bkF0UXdBTXFVQjZNTnhoT05mTEJUcVhfSmNUTGMtOWZ1clQ1TnZxRHI0c1NWLUxzc1NIRVgzQ2NlSE0yT1k?oc=5",
           "pubDate": "Thu, 29 Jun 2023 10:17:31 GMT"
-        },
-        {
-          "title": "Investment in the European Infrastructure Debt Fund Managed by DWS | Newsroom | Nippon Life Insurance Company",
-          "source": "日本生命保険相互会社",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuSmtFTDlkQzItMkxmMGZtNkFHbHl2Z0FzU1pvcTA0Z0drQ1pLVS1zanNHZUZqa09fenZDQnZHLVNYSUZtVGVoY01La2FTZUJUSVN4SzFwanRXNHpOUUJj?oc=5",
-          "pubDate": "Tue, 04 Nov 2025 08:00:00 GMT"
         },
         {
           "title": "Global Subsidiaries, Affiliates, and Representative Offices | Nippon Life Insurance Company",
