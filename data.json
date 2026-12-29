@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T06:23:00Z",
+  "generated_at": "2026-12-29T15:20:05Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,45 +250,45 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 73.7,
-      "change": 0.7999999999999972,
-      "changePct": 1.0973936899862786,
+      "price": 73.15,
+      "change": 0.25,
+      "changePct": 0.3429355281207133,
       "currency": "HKD",
       "prevClose": 72.9,
       "dayHigh": 74.0,
-      "dayLow": 73.3,
+      "dayLow": 73.05,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 87800.0,
-      "change": 1700.0,
-      "changePct": 1.9744483159117305,
+      "price": 87700.0,
+      "change": 1600.0,
+      "changePct": 1.8583042973286876,
       "currency": "KRW",
       "prevClose": 86100.0,
-      "dayHigh": 87800.0,
+      "dayHigh": 87900.0,
       "dayLow": 85100.0,
       "marketState": "",
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1646.5,
-      "change": 11.5,
-      "changePct": 0.7033639143730887,
+      "price": 1652.0,
+      "change": 17.0,
+      "changePct": 1.039755351681957,
       "currency": "JPY",
       "prevClose": 1635.0,
-      "dayHigh": 1647.5,
+      "dayHigh": 1652.0,
       "dayLow": 1632.0,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2863.5,
-      "change": 13.5,
-      "changePct": 0.4736842105263158,
+      "price": 2874.0,
+      "change": 24.0,
+      "changePct": 0.8421052631578947,
       "currency": "JPY",
       "prevClose": 2850.0,
-      "dayHigh": 2864.0,
+      "dayHigh": 2874.0,
       "dayLow": 2832.0,
       "marketState": "",
       "exchange": "Tokyo"
@@ -303,12 +303,6 @@
         "query": "site:aia.com"
       },
       "items": [
-        {
-          "title": "AIA Healthiest Schools",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE8xZ2h6TlEtV3ZSVG1TdHBfSkQ2STVSbloxczRFN0szd25ES19xR25vZkRYY2htSmZUZnNmZ1dGSmU3aEJoQVBtZ3R4V3hOOFhGMkduY1BIci1SUDJoeTRXRzhfRFJhZw?oc=5",
-          "pubDate": "Sun, 20 Dec 2026 06:58:58 GMT"
-        },
         {
           "title": "What Tokyo’s healthiest seniors taught me about ageing well",
           "source": "AIA Group Limited",
@@ -362,6 +356,12 @@
           "source": "AIA Group Limited",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFpBRUotNWtsc2RMbFNDWDFqbl80Y3ZGR21GUUpDdmQzZ0VZVGJKZXg2WkFCVWNXTExSUWJiX1BzVDluUHJRTHFBVEhxLXNGRElQbnZPQTh4SUdMc3JfUWZpbkdnV1VoYzdZbk5VVGlVRWxWTkNONVNhSG1KZ1dvQkNDZGZXaGRET3FLaGp1YjJDbnpOaUFkWEdTSGxFQVg1Ull0MzlsOGRnZ1pJZUJpc2pEUlF4TmFFNkoydVRLZGlLUHlHOHBSeXpsTlpEY0k?oc=5",
           "pubDate": "Tue, 18 Dec 2012 08:00:00 GMT"
+        },
+        {
+          "title": "Breadcrumb Component | AIA Qi Design System for Navigation Context",
+          "source": "AIA Design",
+          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vLVNLb1U1TDJkdE9ySWlnOVF2VGlYUmpIeDAzUkhfMGtyTVVJemU3NE9ycUk1RUdUWW45V2FpaG5SV1F0ejBGYnRVNUszVFk3QkVfc0d3?oc=5",
+          "pubDate": "Fri, 14 Mar 2025 03:44:03 GMT"
         }
       ]
     },
@@ -386,6 +386,12 @@
           "pubDate": "Mon, 29 Jul 2024 11:19:17 GMT"
         },
         {
+          "title": "ESG DATA PACK",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcE9vZG1Gb3JUT0hwUGRXYURMVnJTRDdvUkkzREtjTFVFaEo5V2MwVG1jRGxIODFoWDlYckJnTFFTQWt0V1MxYzNYZUI2S1dydDZkZ3pRa09relN0c0hhNFU2SE83Zks4LU1JZTdIQUZZeHh2Z0N2WEJJNGttY1hYYlgzaHJKTjREcTBicTQzam9ZQmM0Umk2eXZIS2JrakY1bWFVazRBRk43andoTlE?oc=5",
+          "pubDate": "Wed, 03 Sep 2025 19:13:28 GMT"
+        },
+        {
           "title": "PowerPoint 프레젠테이션",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1dFdmZKUDBDbDJ6cjBjdnk0OWVtY21nREZPUDBzb01SbXVZTTZUb2NKTkp0YktGeEV4dkxLLVBhXzRUc2tEdmY3TlpIRzJ3OVlYbnN5ckRjYXhaaUdkblFrU1NpcFktQ2NPcUZfMlZBWko4MFRFSXVmYWlqWi1IQ2pTY2ZVQUF0X1Q0akFTYzBCSUNPNUJr?oc=5",
@@ -408,12 +414,6 @@
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OaS1OOC01V1pJVUs3WDN1ZmxycUhVMk9CLTZkcjRTZGdQcnJaSzlzN3h3allWTjJkOFEtSTZMZlVJUTVST3FKalRUUjQtdkZHeEs2VnVRT2I?oc=5",
           "pubDate": "Wed, 24 Jul 2024 04:48:43 GMT"
-        },
-        {
-          "title": "Governance | ESG Management | ESG | SHINHAN FINANCIAL GROUP",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oWnNkQXljNW5MdzJTUWVOYk5uczBaS19MMHRRc3hWb0pWaFEyOG5UOXZYNVRsTE9kckt4dTcwR3V3R2J6SFBUVGxxS0Y1VXgzSk1heldVTkFpeXJKeFdBV3FoekdiaE12XzR1Y1Jnd21sZk0?oc=5",
-          "pubDate": "Wed, 21 May 2025 01:17:17 GMT"
         },
         {
           "title": "PowerPoint 프레젠테이션",
@@ -672,12 +672,6 @@
           "pubDate": "Thu, 03 Dec 2026 22:31:33 GMT"
         },
         {
-          "title": "GIC",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1HRGRXMlFIZGpyMEVUck5XaVBQM3JlbkY2YjN6ZjRiS1NkOWx2Q2JOWjlCRW5Tbk00T1pUd0RWVEJCU3M2UmVkSG1xMHY3RUV6eW5NNUZjalNweG1qVjh1ZmV3QjhZOHNqa1owd1NwVWVDTm8?oc=5",
-          "pubDate": "Sun, 29 Nov 2026 21:37:56 GMT"
-        },
-        {
           "title": "AVP, Portfolio Investment Finance",
           "source": "gic.careers",
           "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPb044alNVUWxGclhnQlFKYXBDWnpjWHB5VVZNaTg2VVpYZjhzT3loMjR5VEFSQUpPSU9sTmpSTHBCQzA5b3ZJR0NPcEcyTEZWNjBfd3hhYklJZzVfSURQbm5hRUxmLWVMQ1A2YXBJcFFELWVjakpqNklydW9DSlRBelpWVFNXbElybHlETFJB?oc=5",
@@ -712,6 +706,12 @@
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2bTNoX0ltaUcyQmxsZEdYOTZYMGpEZk1kZFdEblhFQzIwd3BlajBUU2JQZ3hfQXIzRmFKTTlkZElpMXlsN2Vla2cwUk4ybkZzQWVxQ05wajlmel9VS3hmdWZybHE1Q0tqYnc?oc=5",
           "pubDate": "Sun, 19 Jun 2022 07:20:23 GMT"
+        },
+        {
+          "title": "Blackstone, GIC & MassMutual to acquire Goldman Sachs’ shareholding in Rothesay Life",
+          "source": "GIC",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHdDeUdxdzJkWVEyUWRVbTFHRzU1alc3dVNFZFp1dmN4X3dBMmpBZkFlVzU1SmZEVXdONDBCbW5yV0dmdV91T1pyckZiTkdBYTl1ZjJSaW4zQjB0OUNyTVNMZnZRUHhmTXAwZ1FSUl9GSkJDLXJiNFlxWVVPbnpKNjNtdFVDTzRETXpIVEg5a2doZnYxM3lEb04yNENNYlVBSklZcTItRjZ4cXNEb3hieGZBbGJTdUNsRUE?oc=5",
+          "pubDate": "Wed, 09 Aug 2017 07:00:00 GMT"
         }
       ]
     },
@@ -812,6 +812,12 @@
           "pubDate": "Fri, 27 Jun 2025 04:39:25 GMT"
         },
         {
+          "title": "Untitled",
+          "source": "한국투자공사/KIC",
+          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaaUhlZ3dfWmRnMXh3enJaV0tnaW9QYlduSGFlangtbmhuZ3d1WFZVYmEyd1BMZjFBenUxNEZ1MkxnTnUwRFFvRXhZdFlzbDNsbW9YVHl0VEJSSVJjQ2I5V2pGQVFZRXE0eWtyaXFyXy1UUGJSV2R5TU9B?oc=5",
+          "pubDate": "Fri, 12 Sep 2025 17:18:18 GMT"
+        },
+        {
           "title": "2023 년 5 월 5 일",
           "source": "한국투자공사/KIC",
           "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxeW96eGJSUnZJQkFxbW5OcENfdDYtS2luOGZ4SjJLdGQtWk9WN0tLNkNZNkRIWWFWMm5xQTdnR1hhREg3S05UclZEZTRzYVJueENCUWg5NVc2dFpEV1l0NU15cERhLTlZYVdfakxjTlh6a0J6NXpJREtLYXhFZHc?oc=5",
@@ -846,12 +852,6 @@
           "source": "한국투자공사/KIC",
           "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpV3h3bExBM3BmT0NKTXRuZUZ2YlZqMnJHRTNHalN6cnF4TlV6T3NYU3ZrYnp6el9TN3Rocl9iTWRyQXM1dXZwT1V4Q055d1c5VWo0bDZ6aTZTUEFlaEMzeW9zaVQwZw?oc=5",
           "pubDate": "Mon, 14 Jul 2025 04:48:54 GMT"
-        },
-        {
-          "title": "Organization │ Governance │ About Us │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE9BamFXQkxEMWRLS3RnODhuNzJjemw5Vjc3T3piWGtIM05TNUVQclRWVmYxOVQxOWtSVVpDU3U4SkhRc3BvWndka0ZldWpva1B1ZkZ4QjFWV1dMZW9qRGFqNGpILVE?oc=5",
-          "pubDate": "Wed, 16 Jul 2025 22:49:08 GMT"
         }
       ]
     },
@@ -906,12 +906,6 @@
           "pubDate": "Fri, 15 May 2026 12:48:43 GMT"
         },
         {
-          "title": "National Pension Service",
-          "source": "국민연금공단",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNbmI1UXU3cVUzRjlOeEdLNjZsN19velN6WktSaE9TOFhqNDFlVzQ1N2hsQ2phMnc3WEI0U3JLYk1NdzVWdWxDdS1LNVg5MkxxQjJ5UV96dXduLXRzWFNpcVhDTkFYX1FocUNoZGRkTlFsOHUzcXVNQ3h1aWxWVXBOMDZJQ0k2VWxEX3lpME40WU9aUQ?oc=5",
-          "pubDate": "Wed, 07 May 2025 04:17:22 GMT"
-        },
-        {
           "title": "수탁자 책임 활동 보고서 영문 09.13(표지 앞뒤).indd",
           "source": "기금운용본부",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNWGxnVlBySng2YnFUOWV1OFo0U1NpbHdzZVlhRmcwTTNoell2MmVsUGFGME9iWlY5QTh3VGdudkpSQWlIQWxyM2lDMzhZM0xuREszbEJuaW9MNEVUU2M5REdWX1pDNURWU3ZxMmJ1cjRVc1N5aDcycHNUQW05OU0tWm9SRjJTakpGeUhfVzVJMU9ldHBRWV9JZUhkQkwyckZRTDB2YUZjaDREdkNNVUE?oc=5",
@@ -922,6 +916,12 @@
           "source": "기금운용본부",
           "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5YVXFRR2NmTEFvdlpiSU9aMUFpTGtndzc4NHZ6Z3FtdVBYaENuSkFnQWJUdWdOM0U1VDBYWGYyTmRSVmxMcTUwVGdHWXVZdzR0NHBOb2NZbFVNc0dmZzY1S1FWem1sOVE?oc=5",
           "pubDate": "Wed, 07 May 2025 03:20:45 GMT"
+        },
+        {
+          "title": "National Pension Service Investment Management",
+          "source": "기금운용본부",
+          "url": "https://news.google.com/rss/articles/CBMiSkFVX3lxTE9Pa0dlNzRXeGtqN3NyRWpZS285UWg3MnhqaTVsSm1qSXJ6cjNPeTE1WC1HN2lTRkRCcGdvWkZnRHFSVE0wOW02TDZB?oc=5",
+          "pubDate": "Tue, 06 May 2025 23:22:09 GMT"
         }
       ]
     },
@@ -933,6 +933,12 @@
         "query": "site:hostplus.com.au"
       },
       "items": [
+        {
+          "title": "Hostplus takes out top industry award (again)",
+          "source": "Hostplus",
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYzFTd05XdEtONi1IVExvOFVxeE1RUlBlTlZKUHkzRU9KVXA2MDRwdFVRbFRWUUJFdlpKN1NmSDJ2T0w4Vjd5ZzF5ODYxM0ppaU9LRVRTUE5OVmVJMXpLTFVkZkRuNUktN1hGMTZmdVJkaHlVc3psTTdHcHdBUVJ3ZTVSN1VnX2Fo?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:02:54 GMT"
+        },
         {
           "title": "IMPORTANT UPDATE ABOUT YOUR HOSTPLUS ACCOUNT",
           "source": "Hostplus",
@@ -986,12 +992,6 @@
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOS29LZERadjljejlKYnRvY0FQNlJDNVdaR3NWZy1tVUZLVjFrMXFHT3YzOGNwUUtlVWNNQzk3TThDVUdpRmZFdkdESkgtbnRxTDBoMGgyY25TY254SW1EcVczRDY4VzBzUWhtNlJUS2YwbnpyMDZEN09ZQXhQZkgteEU2OWFTVjJtRDg3c0xjd09OVHZjSEt4Z3Z0dXBMVHpMdkdpRFgxWQ?oc=5",
           "pubDate": "Sat, 07 Mar 2026 12:29:40 GMT"
-        },
-        {
-          "title": "HOSTPLUS SUPERANNUATION FUND FINANCIAL STATEMENTS FOR THE YEAR ENDED 30 JUNE 2020 Registered Address of the trustee is Host-Plus",
-          "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMixwJBVV95cUxPYUlsakIyUUNqcHJKcHRhQlo5M3ZBTEVXVzZyRkpseVVFQTh0X2J1N1c3MmFURGQ5OVV4Ym9tYm9MLWoxLUVLUTlEZlh5VEZtb2VDeE8zVlltZ1IxRE1BcGk1dW9lbUl4a1JIM2F0UmRHNHpsTzAyZlZvblJrUFYxSFl6TEJsVkNoMTNCUG1zY09MaW5LUzg1LWRVZmNqYklRMTRrMktPYk5UcFJ6TkxtbEJqZkFPS3dEcy1kUHNxTHRLZGhDSXV3NUpmWThoMTU3clkzZjRmUWZiNVdXMmxEUEplbDBKUzJkdlhGMmVUU3FkcWRsSm83VnN6X3ZVTldPWGtzbEVVdzBUd1hIRnltYUJvOWRfUFpRcjBsZ2JmWE93dUQ1c20xV1BLaXV0Sl9qVXZmRm82TFU2a2ZHX21tNnRUZC11X0E?oc=5",
-          "pubDate": "Fri, 18 Sep 2020 07:00:00 GMT"
         }
       ]
     },
@@ -1022,12 +1022,6 @@
           "pubDate": "Fri, 04 Dec 2026 17:28:45 GMT"
         },
         {
-          "title": "New South Wales Treasury Corporation - TCorp",
-          "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNNWtYQkNhTjB3Z0RHTTBKRlpsX1NUVEVVbWZzZTg1UDJ5Nk9pZEFqQTZqaFlPMlNhaXREdHUwNGNtcVNUdmZXTEh1OENMMm5RbFlvQkY3eGxjTU9kSU5PWFFGUkxwUmpHSHNPcmdEeEUzZEJEZDExODlMNUQxNWx1ZUM3SV9NdUVzeW1uS3JENA?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
-        },
-        {
           "title": "Weekly economic report - TCorp",
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OeDd4aGhNeG82NVN3NmN3OVY0Nm9tcnljemptcTFkMnBsajg3dkZ4ZHlUZVNsVHlBU2pUSlM5MVJicjBubi16dHlIbUYtZG8xM3UyQVI2dGdGSzlMQ0FybFo2djZ0cFotQ0xOU3NMSQ?oc=5",
@@ -1056,6 +1050,12 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90OURyeDh3bnVDY0ZBOWRtbmdnaG41ZTFLdmhHWUN2TE4yV010a283UjNGRm1LeXBmRV9XaXFpenFFazJZWHREbEJablJYdzByd2dQalV1ck1pSnRUbXlTYzE2bkY2ekFxekRXN0RtZ3o1cldzRUNwa3FR?oc=5",
           "pubDate": "Fri, 13 Nov 2026 03:47:02 GMT"
+        },
+        {
+          "title": "Market announcement - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPaVctdHQ5aVc1NUxENTJ0c2dDV3MtVFR1ZldMVFZXeVN0NkRRYUlTUXZ3RTBGWnhUanMzTmpGblFtVm1kNWNheFFOdnRiS2NVZlQ2YXR1cVpsQ011WnNySThsWFBENmNvUTF2V29QUmc4ekFva1dzaGd3SkhsRG83aW1hdWtueWU5WGlUblhQOGc4S3FqOEZqSW5GVTgtNnB2eW82Z2NSTUlQb0FJRmNUY0tEN2ZjOGlKNkdER1A0VEJ5SEdwMXA4ME9Mb1B0TGZ0UDJka0dYV01laWR3eFFjeUhfaFNyS0FndmVLSzg4SjVOSVBvcUpHaVZuVVN5dC1yMVNjUnh1VUU4N191WGxCNFBXSXFETm9y?oc=5",
+          "pubDate": "Tue, 26 May 2026 07:00:00 GMT"
         },
         {
           "title": "Article by TCorp Head of Investment Research and Strategy, Ali Parker - TCorp",
@@ -1186,12 +1186,6 @@
           "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
         },
         {
-          "title": "Craig Tunstall appointed Interim Group Chief Risk Officer",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUMtZFFfclNpSHR6NmVLRXh5d21nb2l4ZmE0cGxkMUVWSkFJc1ZTcE9WTnhBZmFFcHVjcHplbllEOTdJbVlqeUNhblljZnFxUnFneDlUQjVwZTJLZnhUZE52SndjLW9Gd045S2FFbHNJejNYVVRvVUV2NHZfNjdjd1MwOUtNU1V2b2VfaFk3X1paUURzeU1jSTg4d0FjbmJwc3N6SmRIaHA?oc=5",
-          "pubDate": "Fri, 10 Oct 2025 07:00:00 GMT"
-        },
-        {
           "title": "David Junius",
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNFhjUnpVaTJqMXdadUVQX0x6VF9lY1VINjFlQm9DYlp0TWNJX1JTdlRKbFBHeUdFU3VuVVdUZ1FEcnRLeDhWOWpqM0FlbG9qU2hVdEg2ZmpCa0lOdFRwTzRSb0g?oc=5",
@@ -1202,6 +1196,12 @@
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHZkSFNnMDdRQTFxMHlMdk4wSnlHaG5JR1Z0TjBFZnd1RTd5RHJQc3cxSTZ0dTdMTklIeEloaWxUeWhSTFlpeE1KSlJTYjQxZ2VBRWc5dzkwbmt1cDB6NU1VVHMtRWtDWkMtdTI5ZzZrbmh5ZGZCem5sMHlhVnhvYjdDUnIyYjRxTDJFbDN0T19ZQ3BkcTVFY09FNlk1VERBWmVYVFZ5ZjU4Q3dmVk5wQVJ4Mk9Cd2FRN3IyczZpMkRodVpYWExvWmF6R29jUDctdzVEX1ljVVZrcHdlUkVIeWgwRjdlcWhLYVFGVXlUSEdvUmREQ1lpSw?oc=5",
           "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Our fact sheet",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JYTMzRTl3aURIUkhOTUUzZkMxdTNCT3NTMHpmeElocnZrRDRzb2FNem8xb2JMWnAxV3pGWklXLVhLOTAyREtZQjU4RnRIVFU?oc=5",
+          "pubDate": "Wed, 13 May 2026 05:04:26 GMT"
         }
       ]
     },
@@ -1271,7 +1271,7 @@
           "title": "Warning about scam websites and counterfeit e-mails｜The Norinchukin Bank",
           "source": "農林中央金庫",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IRUNTVHBPUEprTU9qRlNSdmNQUHZ4QzQ5eFVyZmJmc2pBblZXMk5JMGdRTjhURGM3WXZnMUlzUE5uTVYwR1I4UDR0bGxaRkgzUXV1YTJEcEtJTEUxTk1mcEllOURUMk92OU5QOG1DWTA?oc=5",
-          "pubDate": "Fri, 06 Jun 2025 07:00:00 GMT"
+          "pubDate": "Sat, 31 Oct 2026 07:50:59 GMT"
         }
       ]
     }
