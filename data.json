@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T15:20:05Z",
+  "generated_at": "2026-12-30T05:29:32Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,46 +250,46 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 73.15,
-      "change": 0.25,
-      "changePct": 0.3429355281207133,
+      "price": 74.1,
+      "change": 0.9499999999999886,
+      "changePct": 1.298701298701283,
       "currency": "HKD",
-      "prevClose": 72.9,
-      "dayHigh": 74.0,
-      "dayLow": 73.05,
+      "prevClose": 73.15,
+      "dayHigh": 74.4,
+      "dayLow": 72.45,
       "marketState": "",
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 87700.0,
-      "change": 1600.0,
-      "changePct": 1.8583042973286876,
+      "price": 86300.0,
+      "change": -1400.0,
+      "changePct": -1.596351197263398,
       "currency": "KRW",
-      "prevClose": 86100.0,
-      "dayHigh": 87900.0,
-      "dayLow": 85100.0,
+      "prevClose": 87700.0,
+      "dayHigh": 88200.0,
+      "dayLow": 85700.0,
       "marketState": "",
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1652.0,
-      "change": 17.0,
-      "changePct": 1.039755351681957,
+      "price": 1650.5,
+      "change": -1.5,
+      "changePct": -0.09079903147699758,
       "currency": "JPY",
-      "prevClose": 1635.0,
-      "dayHigh": 1652.0,
-      "dayLow": 1632.0,
+      "prevClose": 1652.0,
+      "dayHigh": 1660.5,
+      "dayLow": 1644.5,
       "marketState": "",
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2874.0,
-      "change": 24.0,
-      "changePct": 0.8421052631578947,
+      "price": 2860.0,
+      "change": -14.0,
+      "changePct": -0.4871259568545582,
       "currency": "JPY",
-      "prevClose": 2850.0,
-      "dayHigh": 2874.0,
-      "dayLow": 2832.0,
+      "prevClose": 2874.0,
+      "dayHigh": 2898.0,
+      "dayLow": 2856.5,
       "marketState": "",
       "exchange": "Tokyo"
     }
@@ -398,22 +398,16 @@
           "pubDate": "Wed, 26 Mar 2025 07:00:00 GMT"
         },
         {
-          "title": "Diversity Report",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNdEpoTVRVZ3E4YWQ0ZjhISU53Tml2Y1pjb1Jna1gtT1E5S3ZMWHFRRzFFcUlIQ29heXpybEc3OHUyYkl5TEFHZDRBaUZQSjRHcGx6TS1YbWRURWRrM2tlOG9pUzlFOV9lSmZYeXFyaXVuMzlVSS1OWVF5V1JaQWxxellJeER5UHFxLUJfOGpwa3p3SkNWbzVn?oc=5",
-          "pubDate": "Mon, 29 Jul 2024 02:02:04 GMT"
-        },
-        {
-          "title": "SHINHAN - Reporting and Self-Assessment",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNczZXd0Jwc1ZjVDdtRWFqbVp3OTJnQ1pObVkySU1aMG9BakRaZWtNem1Zd1dJa3RlRVJIcndIOWtRMzE2UW5jWVRhckJ4bjNjMEJ6NnlRbEdEVWsxaS1sOEQ0TlhmV1hwTTV5SUc1QUtpZS1rRnUxMVBBaHJQX2d1UlE3Z0JnY3ptV29iN19MWFFUai0wVFNr?oc=5",
-          "pubDate": "Fri, 23 May 2025 12:32:43 GMT"
-        },
-        {
           "title": "CI - 신한금융그룹",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OaS1OOC01V1pJVUs3WDN1ZmxycUhVMk9CLTZkcjRTZGdQcnJaSzlzN3h3allWTjJkOFEtSTZMZlVJUTVST3FKalRUUjQtdkZHeEs2VnVRT2I?oc=5",
           "pubDate": "Wed, 24 Jul 2024 04:48:43 GMT"
+        },
+        {
+          "title": "Governance | ESG Management | ESG | SHINHAN FINANCIAL GROUP",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oWnNkQXljNW5MdzJTUWVOYk5uczBaS19MMHRRc3hWb0pWaFEyOG5UOXZYNVRsTE9kckt4dTcwR3V3R2J6SFBUVGxxS0Y1VXgzSk1heldVTkFpeXJKeFdBV3FoekdiaE12XzR1Y1Jnd21sZk0?oc=5",
+          "pubDate": "Wed, 21 May 2025 01:17:17 GMT"
         },
         {
           "title": "PowerPoint 프레젠테이션",
@@ -432,6 +426,12 @@
           "source": "신한은행",
           "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QaVFCQi1OUkY4YzR2R1FlY2J3eFVZS1UxNXljM0dQX1VXSi15TDBDR254NVhxVGs3ZFFkTlRoQ2JJQVBMdU1BMFhab1U?oc=5",
           "pubDate": "Thu, 11 May 2017 20:23:44 GMT"
+        },
+        {
+          "title": "Shinhan Financial Group-Related Regulations | Articles of Incorporation",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56MVdWNXA5SDlsQkpDZHByZjhQX1NfeklqUXVsTExWQXU4TTF1VW5tbWg5QVRzZGgxbkctVmlQLXNhbnl0M0hyWEtFeWJfUkp1eDN3Y3laMFE2Y1UwRjh3OGRoWlVjdW92cGRaTUNMOU0?oc=5",
+          "pubDate": "Tue, 23 Jul 2024 03:29:59 GMT"
         }
       ]
     },
@@ -602,12 +602,6 @@
           "pubDate": "Wed, 16 Dec 2026 18:13:42 GMT"
         },
         {
-          "title": "Universal Music Group and Temasek to Establish Joint Venture",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkQ2U0wtVjNZMUhDN19hRVI5ZWFWY3Ria29sWE1tanBXZ2NCb0tuZWVqbnNTbGtDQ21QYzdQZGxqR29mY3R1dVdxOUUweDVmSVlld3MzUFFYeTJ5WElDUDc3bjI2TzlCWVR4dmVVWGpQTWotcU9JdlFITVZQenotQWZVWGljWU5PMHd2NHV6U1NHNlpVTnBOaV9uLUdtTXZMQ1Z5U0RTbzFUdVAxMGxjc3dMb0oxTlVJTnowQy1fWldGRG5oRk1tNQ?oc=5",
-          "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT"
-        },
-        {
           "title": "Investing for Long-Term Growth and Resilience in the US",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORzRJcnZtSDVmd2xMWUtLdThFaXpYNC11LTQtNGJLWFlnV1YtSmRrUHdCdXJ5UHlCMXBTU0lIS3NjdWxWek1JY09zdWpRRy1Wb2N6b1lwcDdtNVNNWnc5WWU3YUtrdlNEcExOZFd0Q2YxUnpNRGFhUnpnTU94OVlrSVNIRU1FU1NQM2tISjg2U0RYYXN2cHp4Q2pUWUtkWDFMZVNDZVl6MTFpQTEzLTUwTE1sVnFxaHF0cEwxR0xXVUphRWhHNEdBREdOdTJWSlE?oc=5",
@@ -636,6 +630,12 @@
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNXzNZNnJJTk8zajNncW5RSEZXbTlVZmE1ZF90dmFDQzlyUWNIRDhEZWNqSEtweXZ1YUo4eVBnZU1ac0JSYzktX21nVDVaV1BwRmJkX2ZGZl85THRvdE1yMzQ2THdhZGRpZXVLcXktYnRWVkQzalpYNFpFZWw5dHdOYjdwb3I1ZnBUcTlxeGRWczhmM3NfNVhObTBXRHo3ZmFULXpDYWpvZHRackpXNmVvel9vSDZNNnRCZTZTSUN6anliVEtj?oc=5",
           "pubDate": "Wed, 09 Dec 2026 00:28:28 GMT"
+        },
+        {
+          "title": "Universal Music Group and Temasek to Establish Joint Venture",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkQ2U0wtVjNZMUhDN19hRVI5ZWFWY3Ria29sWE1tanBXZ2NCb0tuZWVqbnNTbGtDQ21QYzdQZGxqR29mY3R1dVdxOUUweDVmSVlld3MzUFFYeTJ5WElDUDc3bjI2TzlCWVR4dmVVWGpQTWotcU9JdlFITVZQenotQWZVWGljWU5PMHd2NHV6U1NHNlpVTnBOaV9uLUdtTXZMQ1Z5U0RTbzFUdVAxMGxjc3dMb0oxTlVJTnowQy1fWldGRG5oRk1tNQ?oc=5",
+          "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "Powering AI in a Resource-Constrained World: Dr. Ilham Kadri",
@@ -1186,6 +1186,12 @@
           "pubDate": "Fri, 13 Nov 2026 08:00:00 GMT"
         },
         {
+          "title": "Craig Tunstall appointed Interim Group Chief Risk Officer",
+          "source": "FWD Group",
+          "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQQUMtZFFfclNpSHR6NmVLRXh5d21nb2l4ZmE0cGxkMUVWSkFJc1ZTcE9WTnhBZmFFcHVjcHplbllEOTdJbVlqeUNhblljZnFxUnFneDlUQjVwZTJLZnhUZE52SndjLW9Gd045S2FFbHNJejNYVVRvVUV2NHZfNjdjd1MwOUtNU1V2b2VfaFk3X1paUURzeU1jSTg4d0FjbmJwc3N6SmRIaHA?oc=5",
+          "pubDate": "Fri, 10 Oct 2025 07:00:00 GMT"
+        },
+        {
           "title": "David Junius",
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5NNFhjUnpVaTJqMXdadUVQX0x6VF9lY1VINjFlQm9DYlp0TWNJX1JTdlRKbFBHeUdFU3VuVVdUZ1FEcnRLeDhWOWpqM0FlbG9qU2hVdEg2ZmpCa0lOdFRwTzRSb0g?oc=5",
@@ -1196,12 +1202,6 @@
           "source": "FWD Group",
           "url": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPcHZkSFNnMDdRQTFxMHlMdk4wSnlHaG5JR1Z0TjBFZnd1RTd5RHJQc3cxSTZ0dTdMTklIeEloaWxUeWhSTFlpeE1KSlJTYjQxZ2VBRWc5dzkwbmt1cDB6NU1VVHMtRWtDWkMtdTI5ZzZrbmh5ZGZCem5sMHlhVnhvYjdDUnIyYjRxTDJFbDN0T19ZQ3BkcTVFY09FNlk1VERBWmVYVFZ5ZjU4Q3dmVk5wQVJ4Mk9Cd2FRN3IyczZpMkRodVpYWExvWmF6R29jUDctdzVEX1ljVVZrcHdlUkVIeWgwRjdlcWhLYVFGVXlUSEdvUmREQ1lpSw?oc=5",
           "pubDate": "Wed, 26 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Our fact sheet",
-          "source": "FWD Group",
-          "url": "https://news.google.com/rss/articles/CBMiT0FVX3lxTE1JYTMzRTl3aURIUkhOTUUzZkMxdTNCT3NTMHpmeElocnZrRDRzb2FNem8xb2JMWnAxV3pGWklXLVhLOTAyREtZQjU4RnRIVFU?oc=5",
-          "pubDate": "Wed, 13 May 2026 05:04:26 GMT"
         }
       ]
     },
