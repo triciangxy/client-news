@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T05:29:32Z",
+  "generated_at": "2026-12-30T13:05:18Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -250,9 +250,9 @@
   ],
   "quotes": {
     "1299.HK": {
-      "price": 74.1,
-      "change": 0.9499999999999886,
-      "changePct": 1.298701298701283,
+      "price": 73.75,
+      "change": 0.5999999999999943,
+      "changePct": 0.8202323991797598,
       "currency": "HKD",
       "prevClose": 73.15,
       "dayHigh": 74.4,
@@ -261,9 +261,9 @@
       "exchange": "HKSE"
     },
     "055550.KS": {
-      "price": 86300.0,
-      "change": -1400.0,
-      "changePct": -1.596351197263398,
+      "price": 86500.0,
+      "change": -1200.0,
+      "changePct": -1.3683010262257698,
       "currency": "KRW",
       "prevClose": 87700.0,
       "dayHigh": 88200.0,
@@ -272,9 +272,9 @@
       "exchange": "KSE"
     },
     "8309.T": {
-      "price": 1650.5,
-      "change": -1.5,
-      "changePct": -0.09079903147699758,
+      "price": 1652.5,
+      "change": 0.5,
+      "changePct": 0.03026634382566586,
       "currency": "JPY",
       "prevClose": 1652.0,
       "dayHigh": 1660.5,
@@ -283,9 +283,9 @@
       "exchange": "Tokyo"
     },
     "7182.T": {
-      "price": 2860.0,
-      "change": -14.0,
-      "changePct": -0.4871259568545582,
+      "price": 2866.0,
+      "change": -8.0,
+      "changePct": -0.2783576896311761,
       "currency": "JPY",
       "prevClose": 2874.0,
       "dayHigh": 2898.0,
@@ -380,12 +380,6 @@
           "pubDate": "Tue, 29 Oct 2024 05:42:05 GMT"
         },
         {
-          "title": "Shinhan the Financial Leader (Present-2017)",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE8zVzROSlN4Q0FPWmctX0tMeEZCYXB1bld5bTN5VkxQMWZ3QXJBYTY0a043YU9WVUxDX0xBU0JsTkFIWGx5eWhicnlmcUlWWV82QzZTV1RjdW0zcWpX?oc=5",
-          "pubDate": "Mon, 29 Jul 2024 11:19:17 GMT"
-        },
-        {
           "title": "ESG DATA PACK",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcE9vZG1Gb3JUT0hwUGRXYURMVnJTRDdvUkkzREtjTFVFaEo5V2MwVG1jRGxIODFoWDlYckJnTFFTQWt0V1MxYzNYZUI2S1dydDZkZ3pRa09relN0c0hhNFU2SE83Zks4LU1JZTdIQUZZeHh2Z0N2WEJJNGttY1hYYlgzaHJKTjREcTBicTQzam9ZQmM0Umk2eXZIS2JrakY1bWFVazRBRk43andoTlE?oc=5",
@@ -395,19 +389,13 @@
           "title": "PowerPoint 프레젠테이션",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1dFdmZKUDBDbDJ6cjBjdnk0OWVtY21nREZPUDBzb01SbXVZTTZUb2NKTkp0YktGeEV4dkxLLVBhXzRUc2tEdmY3TlpIRzJ3OVlYbnN5ckRjYXhaaUdkblFrU1NpcFktQ2NPcUZfMlZBWko4MFRFSXVmYWlqWi1IQ2pTY2ZVQUF0X1Q0akFTYzBCSUNPNUJr?oc=5",
-          "pubDate": "Wed, 26 Mar 2025 07:00:00 GMT"
+          "pubDate": "Thu, 01 Jan 1970 00:00:00 GMT"
         },
         {
           "title": "CI - 신한금융그룹",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OaS1OOC01V1pJVUs3WDN1ZmxycUhVMk9CLTZkcjRTZGdQcnJaSzlzN3h3allWTjJkOFEtSTZMZlVJUTVST3FKalRUUjQtdkZHeEs2VnVRT2I?oc=5",
           "pubDate": "Wed, 24 Jul 2024 04:48:43 GMT"
-        },
-        {
-          "title": "Governance | ESG Management | ESG | SHINHAN FINANCIAL GROUP",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9oWnNkQXljNW5MdzJTUWVOYk5uczBaS19MMHRRc3hWb0pWaFEyOG5UOXZYNVRsTE9kckt4dTcwR3V3R2J6SFBUVGxxS0Y1VXgzSk1heldVTkFpeXJKeFdBV3FoekdiaE12XzR1Y1Jnd21sZk0?oc=5",
-          "pubDate": "Wed, 21 May 2025 01:17:17 GMT"
         },
         {
           "title": "PowerPoint 프레젠테이션",
@@ -428,10 +416,22 @@
           "pubDate": "Thu, 11 May 2017 20:23:44 GMT"
         },
         {
-          "title": "Shinhan Financial Group-Related Regulations | Articles of Incorporation",
+          "title": "SFG's Business Results for 1Q 2026 (Including Script)",
           "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE56MVdWNXA5SDlsQkpDZHByZjhQX1NfeklqUXVsTExWQXU4TTF1VW5tbWg5QVRzZGgxbkctVmlQLXNhbnl0M0hyWEtFeWJfUkp1eDN3Y3laMFE2Y1UwRjh3OGRoWlVjdW92cGRaTUNMOU0?oc=5",
-          "pubDate": "Tue, 23 Jul 2024 03:29:59 GMT"
+          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzRSdmhTcTg3eVJMazZsYlFJTVkwNmpnZ0loSDVYV05WY2VCZ0xVNUNPWXRvTXgzQmNIOWx1a1dGc1hBd3FkMEVOcl9NRXlLLVFBbHhLWENfLXR1aWQySHhULUxqTHU1eVdqcE4zSGdjYk5TNHdTYm1fUVRESDZ4a3VSTQ?oc=5",
+          "pubDate": "Thu, 23 Apr 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Shinhan Financial Group",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RMzlRTWNTUDg2bHdhRFhqR0tCa0ZDeWdablMxYmdPY2l0N1RaNlFHOGhzMjdIa2thQTdndW5PWGFndi1HM3pnSG94SFVnT3NLd0VNYmtnUVBPWTI3?oc=5",
+          "pubDate": "Tue, 23 Jul 2024 07:15:24 GMT"
+        },
+        {
+          "title": "Social Responsibility Management Questionnaire for Shinhan Financial Group Partners",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2QxcGlVaFpZTlY5aEpfeHlYSS1CZ0dSWVJwRHdyVWhwaXo0UGVYZGtKb2UycXJDalByUjBtLUt4T3dvMzd2SlNNSnpOakhpOUI1VDdYSjJjVHVLYlJwV3JUQzRSVWdTQ3NBcHFpTWFRY1A5SmZwV2xES2lEQUlsSlFkNlVqanBDV1J1N0g5YmZaZUdBRHB5U1J5ZXc?oc=5",
+          "pubDate": "Fri, 23 May 2025 02:20:35 GMT"
         }
       ]
     },
@@ -506,74 +506,8 @@
       ]
     },
     "JPB": {
-      "source": {
-        "type": "domain-news",
-        "label": "jp-bank.japanpost.jp",
-        "kind": "google-news",
-        "query": "site:jp-bank.japanpost.jp"
-      },
-      "items": [
-        {
-          "title": "JAP AN POST BANK Annual R eport JAP AN POST BANK Annual R eport",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE91X1R0MHBSbkp1NmdYVjNDN3F4S1FYX2JOTkZhZUZWMTJ5Qm5lS3l4Wnk1WTk5bmxnR1c2d0Y0VTlydFNjSEdjRTdvQmdfRWwzS0FYQXQ2RVpPTkRuaVUyR3BRQkxmRlJ4eWZvMldBWjQyb1BjQk5aUmI1c3M?oc=5",
-          "pubDate": "Tue, 01 Jul 2025 07:00:00 GMT"
-        },
-        {
-          "title": "FY2025 H1 IR Presentation",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE53VEV3VEJqcGpMMXV1NUVIUTV6b2RhZnNjbGFIRml0SmNkSHotdXdrTTJFQ0dXZUs2MUxXTHJTTDlzR0VnWUpKaXNnc0VVWWdVV2xJMmlKdGtPX1RaMG0ydmNSSkhkNnVTeFVVNWFDTm5odlNPWkdj?oc=5",
-          "pubDate": "Thu, 20 Nov 2025 08:00:00 GMT"
-        },
-        {
-          "title": "ゆうちょ銀行口座へのお振込方法",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMihwFBVV95cUxPSk9jMG5OMnh4a0dicVNvLVhFbjBoMnd0N2JEYWNzdVkzR1hjdGFwX3ZRVWxFZXZKMFdJekRwTU1IQ3ktNUNWeVVNdmU1eVpSZmxiVHlrV0c5cENKdmxuVWdBVHJUN1NicXFzOF9YWW1FTE5oQmdQQmdENk9JWTlGT1VWbVRvVFE?oc=5",
-          "pubDate": "Mon, 26 Feb 2018 09:21:27 GMT"
-        },
-        {
-          "title": "委 任 状",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBjZGNSYmsyU0NVX3doRjVKU1VjM28wS29wRFk5LXhYSFg4THVTdU01TUxTaHNva3lxVTFKSWUyRjlpcG9SUG1fcUE0YS1DQVczQ241a1k4TW9QaTU0azVzcjUzSC1YTW45ZnlBOVZqaEZ1dE5k?oc=5",
-          "pubDate": "Sun, 25 Feb 2018 20:59:50 GMT"
-        },
-        {
-          "title": "Investor Relations-JAPAN POST BANK",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE83eVBSbVBKT0NwMmQxaGxJV3ZYWDRDaFgtRFBCZGl6SUdscFNtZE1tLVQ3YzEyQTlZOVAwX1NTQ0RzU3R2bFVoXzNnT3U2SVdIV1JHdHZNU3c1UzVPVGM1V0pLMjZEZw?oc=5",
-          "pubDate": "Sun, 25 Feb 2018 19:58:30 GMT"
-        },
-        {
-          "title": "User Guide",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE1vejJMV2NWZ1l3TE53QVN3blFKRWRBLUNUY0FCcXRqSE02Q2htLUY0SGJZa05zRGs3NXdNVkw0ZWprT1pvYS00NlRlWW5KdUZvVUFnX2VyNW5ZdktRRXJ5OERKSHFqUll0b0V0YmZFeGFJY1dvXzg5NQ?oc=5",
-          "pubDate": "Mon, 04 Mar 2024 05:10:51 GMT"
-        },
-        {
-          "title": "To Valued Customers who encounter a message at our bank ATM regarding an information update on your residence card/ period of stay-JAPAN POST BANK",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFByUHo5QlpWNmdpQWhfNS1UdmJWNGoyV3ZzWEZBT3FfNzMyTm5VZjV0ci1GLVhHTU5kYnkwNFAwdGM0N3ZZUndxbEdHRGFabU5tRjJjcGdhNHlVeHRPOE1YeDNRVFUySEpNVHNsRGhLOA?oc=5",
-          "pubDate": "Tue, 04 Jan 2022 08:00:00 GMT"
-        },
-        {
-          "title": "Our apps cannot be used with some residence cards",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1jZEh0OWJtWTdNWHUtbVVYMFk4bk9VWDFXbHhrMFo0c1VFMm1TMVo0VmR3OEYyQTJlLVpKZzFSRnBBdjVSWTQydGZ0aXZvVU9lWmFVWmN4WEhuTFJIcWdocGpCaUFkUVJSZ0tRTFBLcw?oc=5",
-          "pubDate": "Mon, 25 May 2026 05:22:44 GMT"
-        },
-        {
-          "title": "About JAPAN POST BANK",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE5sTXhtX1JNQnRDeWc2bWR1b1ZhRTFQemNzc1pfZHpOX0RKeWVGS2pKYVVkSk9WWWtVenZpMjhaN2JMT05KTGltSHZaSnJGdExJdm1IUTd6Tnd4Ny1RQ19LRzZxZzluaTVXTDliWXRud1hSNHlMeHRF?oc=5",
-          "pubDate": "Sun, 25 Feb 2018 05:21:52 GMT"
-        },
-        {
-          "title": "Selected Financial Information For the Nine Months Ended December 31, 2025",
-          "source": "ゆうちょ銀行",
-          "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE9uaDd1TWNoZzdYOGVqdUNmVWhQZEJxak1CcFRYNmZqeXlfWGQzX2k0bGE4ZFBGZFYtSWpxcnRydW80NFZ3cFdZTXdlVjZRYWstT2xvcFpGUkRmMkU3V1Y3NVFwbm1ycFA2elFndWhOcWlsUzZhWUtz?oc=5",
-          "pubDate": "Fri, 13 Feb 2026 08:00:00 GMT"
-        }
-      ]
+      "source": null,
+      "items": []
     },
     "Temasek": {
       "source": {
@@ -587,7 +521,7 @@
           "title": "In appreciation of Mr Miguel Ko's Chairmanship of CapitaLand Investment Limited",
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbmI1Y0RRbnJjUzVnYVZXQ3dfX0hoczR6Y0huUzBCdEpDb1ltVE44ZmZtWnhBMUNoM3NZb05ZcUx1dldUU3Z2V2pOSnRRWDhGYmd4azFEaEUydU00RUNBWVUxa3FRdFNPUFg4YWY3OURYS21EWXJOaEp5U3VMUW5yaXRxT3F4emR2VkZVdmkyZ29wckYtRkxMWUx0WEVKZEw0RG9UYnFvaGU3c2NjOXlQZE9teDBGd2taNzRGMjdrN2NEMGdKZGFUNXpHZ05VZE4yX2NuT3FUX2ZHNzZ5Sm1XRHlWbWx0X00?oc=5",
-          "pubDate": "Tue, 22 Dec 2026 00:18:26 GMT"
+          "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
         },
         {
           "title": "The Dollar, Debt and the US Economy: Pierre Yared",
@@ -600,12 +534,6 @@
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWRE5aODVRdXZ2eGNLT1cyd1llY3A5SEd1LUVVQnFtS3pVc08xc051TFJUTGVmVHBiWkwta1R4V0Qyb1dFWmV0MThkbko3c1VYalZZdDBxQkRQVEgzRDd1T1dZOA?oc=5",
           "pubDate": "Wed, 16 Dec 2026 18:13:42 GMT"
-        },
-        {
-          "title": "Investing for Long-Term Growth and Resilience in the US",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxORzRJcnZtSDVmd2xMWUtLdThFaXpYNC11LTQtNGJLWFlnV1YtSmRrUHdCdXJ5UHlCMXBTU0lIS3NjdWxWek1JY09zdWpRRy1Wb2N6b1lwcDdtNVNNWnc5WWU3YUtrdlNEcExOZFd0Q2YxUnpNRGFhUnpnTU94OVlrSVNIRU1FU1NQM2tISjg2U0RYYXN2cHp4Q2pUWUtkWDFMZVNDZVl6MTFpQTEzLTUwTE1sVnFxaHF0cEwxR0xXVUphRWhHNEdBREdOdTJWSlE?oc=5",
-          "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
         },
         {
           "title": "Powering the Next Phase of Energy Resilience",
@@ -642,6 +570,12 @@
           "source": "Temasek",
           "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUmlCWHo5Z3FMZzVRazJmN2k3Ry1qc2JQWFgtNW5sQ1lSZHpQVXhkZVByZi1pWUxvMnB3czZjQ3R1WHdPdlZ3b1RPd0lpUzZ2LXQtVFN6ejRPWDdGRktBbVNXcFhTOE9kOFcwdC1jeUFCbkxWQUVaMmptNXBEZkFaQWM3S0M3ekROY3NfQTAwdDIzSUc1NWxkWHdxaS1JQzIxek1ScEg0Q01aVzJmMzNla2NDb2hIVERsc3I1MU9yamVTOWVWNTB3SmNYMnlfWDF1UGc?oc=5",
           "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
+        },
+        {
+          "title": "AI and the Energy Transition: Enabling Efficiency while Managing Trade-offs",
+          "source": "Temasek",
+          "url": "https://news.google.com/rss/articles/CBMiggJBVV95cUxOVEFMMnRmT2plWkdNcG5LdGxhTXlsVm1MUGt1MUE1d0xVbnpLVWdRanBnUUQzSjZEUkJiZ0k3YnlYWE9nSkdaYnpOQmZmdXJUS05nTjVkbGROWXlmemdJek1jYzY4MVV5LW1oVXI1eEEwSzRoUmF6WGlxbzhfVGJ0WWFiM0dtVWV5SmppN2F4RUp4YXlmbzFiLTlqMThGd2RtYXBNNlNYVllxeDFzalBMMllmVnh0eG5XU29ZSFREdzhVMWVzY19RRUFJSVUxelVxMWhDTVc4MUpjMUtvd3JER3YxUUtRbkc3ZU54M21fY3JwOGFDdUhjb0ljMUhiQm14dEE?oc=5",
+          "pubDate": "Mon, 25 May 2026 07:00:00 GMT"
         }
       ]
     },
@@ -1022,6 +956,12 @@
           "pubDate": "Fri, 04 Dec 2026 17:28:45 GMT"
         },
         {
+          "title": "TCorp announces results from the increase of its 2.00% 20 March 2031 Benchmark bond and 5.50% 22 October 2036 Benchmark bond via - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOMEFFRjg5QlhfVVQyS1pXMjhBZTVSdUR6Q1VxUGozT1ZvZ0lINGNJTFZUcjktZFpfb0JIOENGVTlsNFRQRzFuaEZYVzJiNVRFdkVqSF9RR1o0NG43NnE3WkpTWWJ2OVE3RzFxMlVpaUw0YWRxa0tDX3BoM3V4U0pDN2FqWWotU3dwbmg0RVZDSkRVRHl6NE1rTDZGd091UVRoZGF5R3ZMaEdsYzAya1dBLTFNYw?oc=5",
+          "pubDate": "Thu, 10 Dec 2026 08:00:00 GMT"
+        },
+        {
           "title": "Weekly economic report - TCorp",
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1OeDd4aGhNeG82NVN3NmN3OVY0Nm9tcnljemptcTFkMnBsajg3dkZ4ZHlUZVNsVHlBU2pUSlM5MVJicjBubi16dHlIbUYtZG8xM3UyQVI2dGdGSzlMQ0FybFo2djZ0cFotQ0xOU3NMSQ?oc=5",
@@ -1050,12 +990,6 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90OURyeDh3bnVDY0ZBOWRtbmdnaG41ZTFLdmhHWUN2TE4yV010a283UjNGRm1LeXBmRV9XaXFpenFFazJZWHREbEJablJYdzByd2dQalV1ck1pSnRUbXlTYzE2bkY2ekFxekRXN0RtZ3o1cldzRUNwa3FR?oc=5",
           "pubDate": "Fri, 13 Nov 2026 03:47:02 GMT"
-        },
-        {
-          "title": "Market announcement - TCorp",
-          "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPaVctdHQ5aVc1NUxENTJ0c2dDV3MtVFR1ZldMVFZXeVN0NkRRYUlTUXZ3RTBGWnhUanMzTmpGblFtVm1kNWNheFFOdnRiS2NVZlQ2YXR1cVpsQ011WnNySThsWFBENmNvUTF2V29QUmc4ekFva1dzaGd3SkhsRG83aW1hdWtueWU5WGlUblhQOGc4S3FqOEZqSW5GVTgtNnB2eW82Z2NSTUlQb0FJRmNUY0tEN2ZjOGlKNkdER1A0VEJ5SEdwMXA4ME9Mb1B0TGZ0UDJka0dYV01laWR3eFFjeUhfaFNyS0FndmVLSzg4SjVOSVBvcUpHaVZuVVN5dC1yMVNjUnh1VUU4N191WGxCNFBXSXFETm9y?oc=5",
-          "pubDate": "Tue, 26 May 2026 07:00:00 GMT"
         },
         {
           "title": "Article by TCorp Head of Investment Research and Strategy, Ali Parker - TCorp",
