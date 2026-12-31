@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-31T05:30:42Z",
+  "generated_at": "2026-12-31T14:01:22Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -296,144 +296,12 @@
   },
   "news": {
     "AIA": {
-      "source": {
-        "type": "domain-news",
-        "label": "aia.com",
-        "kind": "google-news",
-        "query": "site:aia.com"
-      },
-      "items": [
-        {
-          "title": "What Tokyo’s healthiest seniors taught me about ageing well",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBOeFYzZGN2TlQwZk1tSDFxWjNXeTBHVGM5di1hc29vWUNabEU2ekVNLU5JRVFfalhCcEl3YkZFb3Z2dXlKYTlwQm81QXh5MUtqUmNlM1E2WGlUMnN5bExvaFY4OElONHN3V05KSzRGSUE4WGhubEJaUg?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "AIA GenAI Fundamentals",
-          "source": "AIA Group",
-          "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTFBvOVFnbzV6cmlGMkphb1BsSU93SkVNTTd1VHUxU3MxbkR2NzhfU19QOE1QVDlsV2xIWDJQcTFGaG9seGp0bFFQOS1XWkFaTmNMVVE?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 02:21:53 GMT"
-        },
-        {
-          "title": "How to recognise social anxiety disorder: Causes, symptoms and treatments",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQRGI0MGsxVFZQLUIwMnR5UEZJTUZnNFEzLVdoM3pzZVlGRVRWTVNucVJUNTB6clBHMDVCX3dzZ3NLNGNQVEVkMlpHNzFPcG5BSHJ6TE4tQU5SRGJKVVppbF9sTUk5N1dKZVlTeVZtLTFHSE9CR0NvaWlBdThaRjRGU0pBNGJHa3ZVejMwcnJoRXZYQXN0?oc=5",
-          "pubDate": "Wed, 14 Dec 2022 11:02:55 GMT"
-        },
-        {
-          "title": "AIA China accelerates geographical expansion with approval to prepare a new branch in Zhejiang",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMikgFBVV95cUxOWnJOVkJObjFvVFZCaFZPazFldEdpS2xVcVRPN1h0dVhOdlloc0pFNEFkZ3V1c1dIeUt6NmJ5MVRWR0JDcjJnanpxSE9IS1J1X01FR3RVVmQ2TFFpQy0tWEdfcnFSNG51OTFHMFdZN1hETVZpQ0ItU2s5a0VIOWZVbEZNTkQtYmhwM0pka1E0YWV4QQ?oc=5",
-          "pubDate": "Tue, 26 Nov 2024 08:00:00 GMT"
-        },
-        {
-          "title": "Healthy living with Tottenham Hotspur",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxPcWNRQV9raTlOWE41cXNjOVpRX1BEbnBEQUQzSzFEeEtTeEhnOElBWVBWOUhhSF9nOV95YjFpUDNzRnlMbC1rWTV1LVlhUFJmWFM3XzdQMDd1OE1pQ0VrT1BDUFdqZFppRmFBZGRJcUpRbHQ5N3ZzTlFIaWgtOFdzUksya085dGxPX2Z5SUFMdGVKY2tSMG1XNGxhVQ?oc=5",
-          "pubDate": "Wed, 06 Jul 2022 17:19:52 GMT"
-        },
-        {
-          "title": "How financial planning can help your small business",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNUGJXSllDYUI5bm4yN3YtVDFQMk1WY0xTTkh0ZHRDWDB1a0hzMFNtdHF4UV9fRVZSX2NIX3lFZjBlZlpyMEpzVU50ZUEzLVZjMlFPVGZZZzFrVnRRTFJYMlNmcmliYjZHZmY3dnUzTGRlVzRIVVVtRWJHMnZpZDhmazN1RHNBdVNvUHNwRFJKMU1XM1ZnbVk4alNGalVrT19nTWgwMkJ6MA?oc=5",
-          "pubDate": "Mon, 10 Apr 2023 02:44:16 GMT"
-        },
-        {
-          "title": "Brisk walking: How to do it correctly, according to experts",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPZ3hUSkNoUmhmTUVFeUJENEVrcC1sM3pfTll0TFBKMl80SEVZLTZtV2ZrZFB1RGwwZlpaWTc4QzRieGpwNEdvUzFvVXE3RXNyTzR4U2h3QlppNEJIZ1dNTklMeGxtaGk1TVNQR09wLWxZRWFZMDBEU0UtZHlkSE9DM2h4b3l4QWhYRDJxTnZ3?oc=5",
-          "pubDate": "Wed, 14 Dec 2022 10:59:21 GMT"
-        },
-        {
-          "title": "AIA Digital Design Standards | Guidelines for a consistent design and user experience",
-          "source": "AIA Design",
-          "url": "https://news.google.com/rss/articles/CBMiUEFVX3lxTE5tTFRXNWtNV1R5dWRKS1FiMzdPSmwtcmFaWVZCY211c1VEbWtScEFpT29sS1NFd09RazM1TXRYbF9jM3VkeFdUSGZRbVoxczFw?oc=5",
-          "pubDate": "Thu, 13 Mar 2025 12:26:24 GMT"
-        },
-        {
-          "title": "AIG Divests Remaining Holding in AIA, Marking a Milestone in AIA’s History",
-          "source": "AIA Group Limited",
-          "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNVFpBRUotNWtsc2RMbFNDWDFqbl80Y3ZGR21GUUpDdmQzZ0VZVGJKZXg2WkFCVWNXTExSUWJiX1BzVDluUHJRTHFBVEhxLXNGRElQbnZPQTh4SUdMc3JfUWZpbkdnV1VoYzdZbk5VVGlVRWxWTkNONVNhSG1KZ1dvQkNDZGZXaGRET3FLaGp1YjJDbnpOaUFkWEdTSGxFQVg1Ull0MzlsOGRnZ1pJZUJpc2pEUlF4TmFFNkoydVRLZGlLUHlHOHBSeXpsTlpEY0k?oc=5",
-          "pubDate": "Tue, 18 Dec 2012 08:00:00 GMT"
-        },
-        {
-          "title": "Breadcrumb Component | AIA Qi Design System for Navigation Context",
-          "source": "AIA Design",
-          "url": "https://news.google.com/rss/articles/CBMiVkFVX3lxTE5vLVNLb1U1TDJkdE9ySWlnOVF2VGlYUmpIeDAzUkhfMGtyTVVJemU3NE9ycUk1RUdUWW45V2FpaG5SV1F0ejBGYnRVNUszVFk3QkVfc0d3?oc=5",
-          "pubDate": "Fri, 14 Mar 2025 03:44:03 GMT"
-        }
-      ]
+      "source": null,
+      "items": []
     },
     "Shinhan": {
-      "source": {
-        "type": "domain-news",
-        "label": "shinhangroup.com",
-        "kind": "google-news",
-        "query": "site:shinhangroup.com OR site:shinhan.com"
-      },
-      "items": [
-        {
-          "title": "Environmental & Social Risk Management Policy Framework | SHINHAN FINANCIAL GROUP",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE8xTXFjRTlKT210WXZVSTdqb0RLR29hMGp2SGZOOTcyZUVfVlRLLXdxRTRXOE9uUVNfRl9TRC1YWEpVZVpnVTNwcWxILVpkLUhfU1NWZHoyTEQ?oc=5",
-          "pubDate": "Tue, 29 Oct 2024 05:42:05 GMT"
-        },
-        {
-          "title": "ESG DATA PACK",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQcE9vZG1Gb3JUT0hwUGRXYURMVnJTRDdvUkkzREtjTFVFaEo5V2MwVG1jRGxIODFoWDlYckJnTFFTQWt0V1MxYzNYZUI2S1dydDZkZ3pRa09relN0c0hhNFU2SE83Zks4LU1JZTdIQUZZeHh2Z0N2WEJJNGttY1hYYlgzaHJKTjREcTBicTQzam9ZQmM0Umk2eXZIS2JrakY1bWFVazRBRk43andoTlE?oc=5",
-          "pubDate": "Wed, 03 Sep 2025 19:13:28 GMT"
-        },
-        {
-          "title": "PowerPoint 프레젠테이션",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOY1dFdmZKUDBDbDJ6cjBjdnk0OWVtY21nREZPUDBzb01SbXVZTTZUb2NKTkp0YktGeEV4dkxLLVBhXzRUc2tEdmY3TlpIRzJ3OVlYbnN5ckRjYXhaaUdkblFrU1NpcFktQ2NPcUZfMlZBWko4MFRFSXVmYWlqWi1IQ2pTY2ZVQUF0X1Q0akFTYzBCSUNPNUJr?oc=5",
-          "pubDate": "Wed, 26 Mar 2025 07:00:00 GMT"
-        },
-        {
-          "title": "Shinhan Bank",
-          "source": "신한은행",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE1QaVFCQi1OUkY4YzR2R1FlY2J3eFVZS1UxNXljM0dQX1VXSi15TDBDR254NVhxVGs3ZFFkTlRoQ2JJQVBMdU1BMFhab1U?oc=5",
-          "pubDate": "Thu, 11 May 2017 20:23:44 GMT"
-        },
-        {
-          "title": "CI - 신한금융그룹",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE9OaS1OOC01V1pJVUs3WDN1ZmxycUhVMk9CLTZkcjRTZGdQcnJaSzlzN3h3allWTjJkOFEtSTZMZlVJUTVST3FKalRUUjQtdkZHeEs2VnVRT2I?oc=5",
-          "pubDate": "Wed, 24 Jul 2024 04:48:43 GMT"
-        },
-        {
-          "title": "PowerPoint 프레젠테이션",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPRVlDcE9SaktJUlZsdi04MnlLVXV2WVlPaEo1LTB4NEx1TG5KdlhEN0ZGMFZsenp5aHUwVk5aLVFTS0xXY1V4aUFtUWYwbjcxcFBESl95OVBaY0ExeWJpMVBONHBFcnZFT0JsS2twc2QtNzR6MHhaWnNWejZxbGk0OTlsUzRPcVIxcW9j?oc=5",
-          "pubDate": "Wed, 05 Feb 2025 08:00:00 GMT"
-        },
-        {
-          "title": "The level of Complaint Review in Shinhan Financial Group",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPVC1xZUM0NUwyWjNXMFpVaUlJdDgxU0dvTl96bWtFMTlEbGVDZ3dSR19pVmF5MW9aOUhIZ3ZrNnBPVGVfNG5xOFBFRE1OWDZxczBnblJvZUg5dlJwdUJNWkxNaHdTZkc4bTU5SVFYVTh2Zy1xOGU3Rm82ZUt6eTdJYjVR?oc=5",
-          "pubDate": "Thu, 15 Aug 2024 09:24:02 GMT"
-        },
-        {
-          "title": "SFG's Business Results for 1Q 2026 (Including Script)",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzRSdmhTcTg3eVJMazZsYlFJTVkwNmpnZ0loSDVYV05WY2VCZ0xVNUNPWXRvTXgzQmNIOWx1a1dGc1hBd3FkMEVOcl9NRXlLLVFBbHhLWENfLXR1aWQySHhULUxqTHU1eVdqcE4zSGdjYk5TNHdTYm1fUVRESDZ4a3VSTQ?oc=5",
-          "pubDate": "Thu, 23 Apr 2026 07:00:00 GMT"
-        },
-        {
-          "title": "Shinhan Financial Group",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9RMzlRTWNTUDg2bHdhRFhqR0tCa0ZDeWdablMxYmdPY2l0N1RaNlFHOGhzMjdIa2thQTdndW5PWGFndi1HM3pnSG94SFVnT3NLd0VNYmtnUVBPWTI3?oc=5",
-          "pubDate": "Tue, 23 Jul 2024 07:15:24 GMT"
-        },
-        {
-          "title": "Social Responsibility Management Questionnaire for Shinhan Financial Group Partners",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOU2QxcGlVaFpZTlY5aEpfeHlYSS1CZ0dSWVJwRHdyVWhwaXo0UGVYZGtKb2UycXJDalByUjBtLUt4T3dvMzd2SlNNSnpOakhpOUI1VDdYSjJjVHVLYlJwV3JUQzRSVWdTQ3NBcHFpTWFRY1A5SmZwV2xES2lEQUlsSlFkNlVqanBDV1J1N0g5YmZaZUdBRHB5U1J5ZXc?oc=5",
-          "pubDate": "Fri, 23 May 2025 02:20:35 GMT"
-        }
-      ]
+      "source": null,
+      "items": []
     },
     "SMTB": {
       "source": {
@@ -576,74 +444,8 @@
       ]
     },
     "Temasek": {
-      "source": {
-        "type": "domain-news",
-        "label": "temasek.com.sg",
-        "kind": "google-news",
-        "query": "site:temasek.com.sg"
-      },
-      "items": [
-        {
-          "title": "Careers",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTFBWTTZzaEtNNUJkQUI4T0lVbGtWSGg3bFRGODZ2eURTNnBfTTVHd2tON3M1a3U3cnV3ZHZoRGtzTjVVazExcU5ySElUQXdlczJFRHZCRFVSVTJTdw?oc=5",
-          "pubDate": "Wed, 01 Dec 2021 07:41:52 GMT"
-        },
-        {
-          "title": "In appreciation of Mr Miguel Ko's Chairmanship of CapitaLand Investment Limited",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPbmI1Y0RRbnJjUzVnYVZXQ3dfX0hoczR6Y0huUzBCdEpDb1ltVE44ZmZtWnhBMUNoM3NZb05ZcUx1dldUU3Z2V2pOSnRRWDhGYmd4azFEaEUydU00RUNBWVUxa3FRdFNPUFg4YWY3OURYS21EWXJOaEp5U3VMUW5yaXRxT3F4emR2VkZVdmkyZ29wckYtRkxMWUx0WEVKZEw0RG9UYnFvaGU3c2NjOXlQZE9teDBGd2taNzRGMjdrN2NEMGdKZGFUNXpHZ05VZE4yX2NuT3FUX2ZHNzZ5Sm1XRHlWbWx0X00?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "The Dollar, Debt and the US Economy: Pierre Yared",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxONk1aTFV1NGh3ZGlpcWxESk9SamhxejdQOFhJX0pmYTNSZU5kRnFQLTV5aENueUtiSTc2MXExQ241bi1OQzFjd3dvN3ZkdmxpX0RqSmp5a2tMOWJfcUN6ODlIYUFuNzJ5VUptbVRzMmM0dnZwTmdaTmNlZm90SkFnalBETDFldndnUWdtM1RmSk55MGFCeU5oSGh4cDJiM1BIVVIxM2lnNDZGa1RLdFlhVGpoSVBQbEhzT0RBTk9NVnJmVFI1b1Bn?oc=5",
-          "pubDate": "Mon, 21 Dec 2026 09:12:50 GMT"
-        },
-        {
-          "title": "Home",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTFBWRE5aODVRdXZ2eGNLT1cyd1llY3A5SEd1LUVVQnFtS3pVc08xc051TFJUTGVmVHBiWkwta1R4V0Qyb1dFWmV0MThkbko3c1VYalZZdDBxQkRQVEgzRDd1T1dZOA?oc=5",
-          "pubDate": "Wed, 16 Dec 2026 18:13:42 GMT"
-        },
-        {
-          "title": "Powering the Next Phase of Energy Resilience",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMitwFBVV95cUxOTWROWGI5X2N0Vnhld01XR3hxNi1zaHNCY2ppZ1pOeHE3UWVjQ0UyRkJjUGNpLVpjSElTLXo5c1NDelh0NmxxNFRmS3FSWlNqOHpEdkdhMVE2UnVVNzVfSWF6dkdCUmJieWRObGpLV0xWS3JJeGEzVmV5UWUxZUtINnVwbFRjZnF1SWpiZnNkYUp6WnNpLUJXaEtSelN3QVN4QUhWRXRBVENwSU55Q25Va25kbDB0MkE?oc=5",
-          "pubDate": "Mon, 07 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Associate / Senior Associate, Treasury (Cash Management) Job Details",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNWU4yQlAxUUNtYWc1emFxLVFZdEtla1ZqeDVFQl9EZzJMVUo2U2hlTDA1Y2pxVjVWdFQ3YzlNbmZ6V245TjlaVmUtR1pLYUtTRUJ2VzFzX09ETnZaaTJMWU03X29lSEFzdGhYbHdHRnp6YlZPNXFSX01tMmZieGdlMnN1R1cwSTBlYVpUZ1NWS1ZONDh3Z1haNW1jYXdXalZ3cUVRcklYVkFubDIzOFBWZQ?oc=5",
-          "pubDate": "Tue, 08 Dec 2026 07:12:23 GMT"
-        },
-        {
-          "title": "Vice President / Director, Portfolio Development Job Details",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNVkg2RFZOZEE5NVZ0dnR1LVMxamh6U3IxSUlfaGFUeElnT1FVTmFPbG9YSWN3Ry14eGJaVzFtcVJybDZEcXFoSHBJbHBqLWE4a19BYjhZRll0YXJfRUxxd1lfRUd0QkdYTlZLX2JzUk54bm4zRUJlclhOaUNSREdtNFdudERwTnI4VlR5V19TWk1wRWYwcmhtUWhpR1FWamVM?oc=5",
-          "pubDate": "Mon, 07 Dec 2026 04:47:29 GMT"
-        },
-        {
-          "title": "Vice President, Cybersecurity (Architecture & Engineering Operations) Job Details",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNXzNZNnJJTk8zajNncW5RSEZXbTlVZmE1ZF90dmFDQzlyUWNIRDhEZWNqSEtweXZ1YUo4eVBnZU1ac0JSYzktX21nVDVaV1BwRmJkX2ZGZl85THRvdE1yMzQ2THdhZGRpZXVLcXktYnRWVkQzalpYNFpFZWw5dHdOYjdwb3I1ZnBUcTlxeGRWczhmM3NfNVhObTBXRHo3ZmFULXpDYWpvZHRackpXNmVvel9vSDZNNnRCZTZTSUN6anliVEtj?oc=5",
-          "pubDate": "Wed, 09 Dec 2026 00:28:28 GMT"
-        },
-        {
-          "title": "Universal Music Group and Temasek to Establish Joint Venture",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPYkQ2U0wtVjNZMUhDN19hRVI5ZWFWY3Ria29sWE1tanBXZ2NCb0tuZWVqbnNTbGtDQ21QYzdQZGxqR29mY3R1dVdxOUUweDVmSVlld3MzUFFYeTJ5WElDUDc3bjI2TzlCWVR4dmVVWGpQTWotcU9JdlFITVZQenotQWZVWGljWU5PMHd2NHV6U1NHNlpVTnBOaV9uLUdtTXZMQ1Z5U0RTbzFUdVAxMGxjc3dMb0oxTlVJTnowQy1fWldGRG5oRk1tNQ?oc=5",
-          "pubDate": "Fri, 11 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "Powering AI in a Resource-Constrained World: Dr. Ilham Kadri",
-          "source": "Temasek",
-          "url": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPUmlCWHo5Z3FMZzVRazJmN2k3Ry1qc2JQWFgtNW5sQ1lSZHpQVXhkZVByZi1pWUxvMnB3czZjQ3R1WHdPdlZ3b1RPd0lpUzZ2LXQtVFN6ejRPWDdGRktBbVNXcFhTOE9kOFcwdC1jeUFCbkxWQUVaMmptNXBEZkFaQWM3S0M3ekROY3NfQTAwdDIzSUc1NWxkWHdxaS1JQzIxek1ScEg0Q01aVzJmMzNla2NDb2hIVERsc3I1MU9yamVTOWVWNTB3SmNYMnlfWDF1UGc?oc=5",
-          "pubDate": "Thu, 03 Dec 2026 08:00:00 GMT"
-        }
-      ]
+      "source": null,
+      "items": []
     },
     "GIC": {
       "source": {
@@ -696,12 +498,6 @@
           "pubDate": "Wed, 02 Dec 2026 04:08:47 GMT"
         },
         {
-          "title": "GIC Announces New Partnership with TRIAL Holdings, Inc. for Further Business Growth in Japan",
-          "source": "GIC",
-          "url": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNT1RqNlVuR3UxLXVGUEpUd2wzRFdHajl3bkEwTXhCUkxzZWRqWHBiOU1ZcXFDdEFKNHA2YUNKTnhzUlFDOGlHVGoyRVFnX2pOMmJkVGxnWWs0UjBWZXc0QjBGNlRvYWVEQXYtOThtNkRHS3AxOEFaMDk0NFdNdU9iRnVWWGpFSlpmTVN4RnpZemlobFpfbTdMQWJVUDBJWjdLSGNiVmhOZ3N1THNTZkF6LTY3bWVUQXBLVHV4V3I1TkFhTnhIV3c?oc=5",
-          "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
-        },
-        {
           "title": "GIC acquires 25.1% stake in Lendlease International Towers Sydney Trust",
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNZ1lHa294cC1FUWxicnhnSzVWV1h0T3B0Tzk5U0RYREIxS01JNEFzN0hEanJMUnN2U09nQkF1TGtqNTlYQ0wyTmtoVC1wZng5VTdJOW93TkNIamt3MWRSRkRWaWx0UHFrLXVmRmV2QURadnprMkJHaUlNU1hURFE1NEdueHNFbjI1NklwUnVGZ3lpOGRfS2lrOUVWZUVoUmlma2VNSl92MHF0RHNM?oc=5",
@@ -712,148 +508,22 @@
           "source": "GIC",
           "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFA2bTNoX0ltaUcyQmxsZEdYOTZYMGpEZk1kZFdEblhFQzIwd3BlajBUU2JQZ3hfQXIzRmFKTTlkZElpMXlsN2Vla2cwUk4ybkZzQWVxQ05wajlmel9VS3hmdWZybHE1Q0tqYnc?oc=5",
           "pubDate": "Sun, 19 Jun 2022 07:20:23 GMT"
+        },
+        {
+          "title": "Blackstone, GIC & MassMutual to acquire Goldman Sachs’ shareholding in Rothesay Life",
+          "source": "GIC",
+          "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOWHdDeUdxdzJkWVEyUWRVbTFHRzU1alc3dVNFZFp1dmN4X3dBMmpBZkFlVzU1SmZEVXdONDBCbW5yV0dmdV91T1pyckZiTkdBYTl1ZjJSaW4zQjB0OUNyTVNMZnZRUHhmTXAwZ1FSUl9GSkJDLXJiNFlxWVVPbnpKNjNtdFVDTzRETXpIVEg5a2doZnYxM3lEb04yNENNYlVBSklZcTItRjZ4cXNEb3hieGZBbGJTdUNsRUE?oc=5",
+          "pubDate": "Wed, 09 Aug 2017 07:00:00 GMT"
         }
       ]
     },
     "CIC": {
-      "source": {
-        "type": "domain-news",
-        "label": "china-inv.cn",
-        "kind": "google-news",
-        "query": "site:china-inv.cn"
-      },
-      "items": [
-        {
-          "title": "Zhang Qingsong, Chairman, China Investment Corporation",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5sRzJxZmV6ZWh4LWhsTTdPNHJjcVIwLUFOSVIxTEhPXzhOMDgtcVRqVkthbmFzN1pjZjgybnRYR3kzM0syOGRjZW9KeFo0Z0xFOW1PQzVTc05hT0w4a2xFbVZfTE02OXZQaHVKS3JQNUU?oc=5",
-          "pubDate": "Wed, 02 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "ANNUAL REPORT",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5UZENwNDg4aFFnaDhaLVJiNVBoTFFzcHFEQjUwTVZOa2JyZnZra0RRNml0ZDhVUDFLN0xjM3BqU2gxdnplT2RYbU9MRURmWlFPMnhWMWdCNEdwTFVyVWRGRFJEdUNKNWIwWnc?oc=5",
-          "pubDate": "Tue, 09 Dec 2025 06:28:40 GMT"
-        },
-        {
-          "title": "China Investment Corporation",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOd2FVVGVFODg4c3ozM3ZhSjZpNUdyRXVTcG44QmJzczhJLXkySzNQcGtZTnZqNGg3V2pJU2M5QXVYQ2xULW01VVdlUDVoVlYxV3VlV1BlcUdKMU5WMzQzSE11cXkxeEZxeHNpcUJ0Y25QUGNfbGZrTDZoSVVpU1N2OHJQTlFXeEVPc3drYTBydFI?oc=5",
-          "pubDate": "Thu, 06 Feb 2025 08:20:08 GMT"
-        },
-        {
-          "title": "China Investment Corporation",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9JQzc4ZDJ5Y2VoVTMtbjh6Y05YQV9MclVUY0hDS2ZweEwxUVVjaFdSVmMwcm5ib25uc0ppbmJLZk5Bb2VmMjVXOVN1Y1dWdVNRbjZ2VHR0UDV1U3pUNTZzRHIzdERxeEstdlE3aXlENzdqRkpmNVBGT3hBcmc?oc=5",
-          "pubDate": "Sun, 24 Feb 2019 10:27:36 GMT"
-        },
-        {
-          "title": "China Investment Corporation",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE9wV29uenU1TnU5UFRaUlhlcWFWQTJIdXFOVWxDeUdGNk9mTXBkdVp2dkZpcUVPZWpMazQyMzk2VzY2dw?oc=5",
-          "pubDate": "Thu, 18 Apr 2024 03:53:58 GMT"
-        },
-        {
-          "title": "CHINA INVESTMENT CORPORATION ANNUAL REPORT 2022",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1FQnh1Y1FZY3VrelBnamNPeFRKTnNVeW5jTWtHamdfSnlha1hRb1ZqbjFpRE9lY1lWRUtRU1pZeC1QUmRVa3NoVHdCUk1XSmdheTcyZ3pwSWM3cmFUeFVNa3BrRnJUWTBO?oc=5",
-          "pubDate": "Fri, 01 Dec 2023 14:09:47 GMT"
-        },
-        {
-          "title": "China Investment Corporation",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9lTG4xaUQ0dV9RclhyZkZiS0s3cEE4c2RkZE00clQzU3JjZF9hOUJucUVxQ3M0VWRJS29KdnZIX25ZVW42Z3hIN042cjJvT2U0eTl1Q3pySjQ3R1N5OHNrYmk3bWZCcC05OGFOX2R3MXJicWRxMmJjWFJn?oc=5",
-          "pubDate": "Sun, 24 Feb 2019 10:26:04 GMT"
-        },
-        {
-          "title": "China Investment Corporation",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE12NFRCbGhzUk1GeFU5WlVOSVRnU3FLdmV0c09uVEtxaC1CR1lFQU5DYzBwd2tSTUNLdnRNYXFOemdfTlpmXzZTdFptbXp2QmdEeWlqeFY0SUJXZHVmSmlTVnZScGZwZ0M0ODhWeTlpNjhUeXhsZEZUUQ?oc=5",
-          "pubDate": "Fri, 23 Oct 2026 18:00:39 GMT"
-        },
-        {
-          "title": "China Investment Corporation",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNNU1yQ2FpVXVFdUNOWEVDbXI5N2U0ZXQybk00OTdaaFFJU0FPU3hnRmpJT2haUVROU2h2U21WbE40VGJzT0RwTnFvLTRWaDRscnBna3RtcmNISnBxM1UxSU4yN1gxbWROMzFSZlVqY2owdDY0NlR3UDlRVUFFbjAyeFNR?oc=5",
-          "pubDate": "Thu, 18 Apr 2024 00:42:18 GMT"
-        },
-        {
-          "title": "China Investment Corporation",
-          "source": "中国投资有限责任公司",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE41U2ZBamZ6aUd0YWZJMUEyU1FUOERGZzAtR0RBWEg0R2RDWVQyNWZUQ3plNmZtd21GaTRwMGVyRDM0VlJjMEZJZDctM0ZSMHRyeWRtZjdvM2hHVlFIc0prNjFWa3VueUlTellWRUxMUk0?oc=5",
-          "pubDate": "Tue, 09 Dec 2025 08:00:00 GMT"
-        }
-      ]
+      "source": null,
+      "items": []
     },
     "KIC": {
-      "source": {
-        "type": "domain-news",
-        "label": "kic.kr",
-        "kind": "google-news",
-        "query": "site:kic.kr"
-      },
-      "items": [
-        {
-          "title": "Press Releases",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9LOGtzQzVFdG5Lb1JxX01hV3FtYTlIeTRoYS1LMTI0Rnd1azhaTm5vcEFtU3F3bnFzcmNzOThJZ2lkclFseDJhX1VSSjJMWTVpQXltR29rcEM5WEU?oc=5",
-          "pubDate": "Tue, 18 May 2021 07:00:00 GMT"
-        },
-        {
-          "title": "Press Releases 리스트 │ Latest Stories │ Newsroom │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE5DOGxwRUFkcG9xVnpxaG1yZG1ZSkhwOXp4aUpuSnktQVI3VGxtWTRkYjEzdTlIVXBtRGtqR1dsdkhQdm1fS0pYcXZVWl9LOGJRSHZ4Q05uY2U?oc=5",
-          "pubDate": "Mon, 07 Jul 2025 05:21:28 GMT"
-        },
-        {
-          "title": "Benchmark │ Our Portfolio │ Investments │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiYkFVX3lxTFB4MzNRUTdUS3luTkxmZWVTc1JnaTdTMERod01JTGIzWmhtN3MySThvUkhPeXl3OV96c21XLXgyM0o5aUJzek5QOVI1NDIwaXZ2Sm16SmtQY05BcU5zNG9nZHp3?oc=5",
-          "pubDate": "Fri, 27 Jun 2025 04:39:25 GMT"
-        },
-        {
-          "title": "Untitled",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBaaUhlZ3dfWmRnMXh3enJaV0tnaW9QYlduSGFlangtbmhuZ3d1WFZVYmEyd1BMZjFBenUxNEZ1MkxnTnUwRFFvRXhZdFlzbDNsbW9YVHl0VEJSSVJjQ2I5V2pGQVFZRXE0eWtyaXFyXy1UUGJSV2R5TU9B?oc=5",
-          "pubDate": "Fri, 12 Sep 2025 17:18:18 GMT"
-        },
-        {
-          "title": "2023 년 5 월 5 일",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTFAxeW96eGJSUnZJQkFxbW5OcENfdDYtS2luOGZ4SjJLdGQtWk9WN0tLNkNZNkRIWWFWMm5xQTdnR1hhREg3S05UclZEZTRzYVJueENCUWg5NVc2dFpEV1l0NU15cERhLTlZYVdfakxjTlh6a0J6NXpJREtLYXhFZHc?oc=5",
-          "pubDate": "Tue, 06 Jan 2026 06:15:15 GMT"
-        },
-        {
-          "title": "Press Releases 리스트 │ Latest Stories │ Newsroom │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiV0FVX3lxTE4xX2ZKSS0xWFJ0VUNBbndqMV92M1NBTzNGbWVDYmtGaUtIdUJCeUlyVkJWZm9HOVNBa3dNVHRQd0wtOUg4Y3IzLTMySkFtbG1WXy1DaTZfZw?oc=5",
-          "pubDate": "Mon, 07 Jul 2025 05:27:18 GMT"
-        },
-        {
-          "title": "Mumbai Office │ Our Offices │ About Us │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE1SenRuRlJXYTN0aUtoVGN0VzJielZpRk9nNFEwLXR1a01TQmNlZ203X0V4eWFzanMyeHA2TXZETWdnRy1qSXZ6UTY1a0d5b3duMFVkMDZNSlpEVkM0bjRTTzRMMXo?oc=5",
-          "pubDate": "Sun, 16 Nov 2025 17:05:31 GMT"
-        },
-        {
-          "title": "Client Privacy Notice│ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiTEFVX3lxTE9Ca2pUOElDNW9yX1ZLeE5KM1VyU3FoQktBUmszNHhiNzZQS19lcExYRU9qekozcE9tUllaQ1pIa3NGNlVfTTNQTkxTaUM?oc=5",
-          "pubDate": "Sun, 22 Jun 2025 09:03:18 GMT"
-        },
-        {
-          "title": "Co-investments │ Engaging Korean LPs │ Empowerment │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMidEFVX3lxTFBsR3lFNHBWSE96QkhnbEZWOWcwOEFsNjBhTmszQi1teGFkY1VyaXMwYUdjMng2RlJJOXJpMnlHQlEwT3hKZ0h3UnRTS0hpOC1rNUFxSlFvNF8tNnlaMmI2ZlFPbzRkTGJpQzE5SWQ3Vy1wOV9j?oc=5",
-          "pubDate": "Sat, 28 Jun 2025 22:19:53 GMT"
-        },
-        {
-          "title": "Sustainable Investment │ Investments │ Korea Investment Corporation",
-          "source": "한국투자공사/KIC",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTFBpV3h3bExBM3BmT0NKTXRuZUZ2YlZqMnJHRTNHalN6cnF4TlV6T3NYU3ZrYnp6el9TN3Rocl9iTWRyQXM1dXZwT1V4Q055d1c5VWo0bDZ6aTZTUEFlaEMzeW9zaVQwZw?oc=5",
-          "pubDate": "Mon, 14 Jul 2025 04:48:54 GMT"
-        }
-      ]
+      "source": null,
+      "items": []
     },
     "NPS": {
       "source": {
@@ -934,16 +604,10 @@
       },
       "items": [
         {
-          "title": "IMPORTANT UPDATE ABOUT YOUR HOSTPLUS ACCOUNT",
+          "title": "Hostplus takes out top industry award (again)",
           "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxNdkpOMzdiQ1hJOTd4ZE1OZGRjbk5pb2RnT2NjUkVFSTRpdDA1clJUcFZRVmxZMmNjTnE3M3hSOFNKLVJpYXJRVlpFZUh4NnpVSk5fbHBQM01JU3RXVVBCYnBnWWlsV0hyZzRYNnRZQkpqODZheDRCN2d1X0M0SHpnaDZwMXY2c3FieWN1R0JiRHhSamNJdTdocFpCdHhNZWxVNUh3dXRGai1BckdpZFpXUkdLLUJQdw?oc=5",
-          "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
-        },
-        {
-          "title": "IMPORTANT UPDATE ABOUT YOUR HOSTPLUS ACCOUNT",
-          "source": "Hostplus",
-          "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeFFCRXotbE50T1h6Tmx2enRuQzVQNy16OEgySGVaajhlSnMtcXlDTklnVU90OXExbzdXYlhueTlZU3BjLU16YlNmRVE0ZkRkdWMyMUh5QS11NmlBOHc0NHpTX2ZQTjdmUjlCTDF2MkxVNDZZdU5aZUxlYmw3cE01cVJqSUV2bXFLc1Bzb2hxUzcyRG03MVF2WUwzbFhvb1JEU2ZjR1dyVWtSS2steDZXWTZ4V3U3U1ItUUpmRVh4UGhmenM?oc=5",
-          "pubDate": "Tue, 01 Dec 2026 08:00:00 GMT"
+          "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxPYzFTd05XdEtONi1IVExvOFVxeE1RUlBlTlZKUHkzRU9KVXA2MDRwdFVRbFRWUUJFdlpKN1NmSDJ2T0w4Vjd5ZzF5ODYxM0ppaU9LRVRTUE5OVmVJMXpLTFVkZkRuNUktN1hGMTZmdVJkaHlVc3psTTdHcHdBUVJ3ZTVSN1VnX2Fo?oc=5",
+          "pubDate": "Tue, 29 Dec 2026 09:02:54 GMT"
         },
         {
           "title": "GOVERNMENT SUPER CO-CONTRIBUTION",
@@ -992,6 +656,12 @@
           "source": "Hostplus",
           "url": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQUFJQZmVISHhSWHNhR2k1STVBcGF2Qm91dXNta0Z0UHc0a0c1dUsxWWRudEYxQVFONFB5cTk3elhHdmZJNjJjMnlFNG5lUml5Slhoc0dvYmJwWXFIVGFrTzJMa3d2cG9VVWtqeHdQeHlSVXdicUw1RHdHSkV6a3NMTkF1Q2lfamxtSF9HWEVPeWpxYklNa0xjYlpwTVBsNmhrLXNKMm1NZVJaWGlhalVTSW56aE15U0tYMUIweTl1Z0xYNXFxcTExdWZab2puejAzUExpcDZlajFSQ1ZhaEE?oc=5",
           "pubDate": "Wed, 30 Sep 2026 07:00:00 GMT"
+        },
+        {
+          "title": "Understanding market declines",
+          "source": "Hostplus",
+          "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQbVhWNFVTbmZqanMtaVpnOWJzWGxzX0d4V0xXY0UxbjRZekRFeFhQTGRVQ3JlMV90a1FCN3hOZTlLRmhncG5DZlZyRUkzWW9tQ3VOWlJ2ZURtbzN2bUZFQ2VxODl2S09meEVfZGRxdlByaTAtZjNPWTByRU1zeDk1VmNGc1MtLWhQTE52ei1hZHlEZkk?oc=5",
+          "pubDate": "Fri, 29 May 2026 19:06:18 GMT"
         }
       ]
     },
@@ -1074,12 +744,6 @@
       },
       "items": [
         {
-          "title": "Nippon Life Provides Its First Loan under the Nippon Life Nature Finance Approach to Asaka Riken Co., Ltd.",
-          "source": "日本生命保険相互会社",
-          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTE11Y1Fhckhlc0NMRzdLMnYzTWtOOW1oTm54UnZ2eTB2anowTjRJMHVRUWRYaGljTWRmdDctMTdveXRMa1lvQzhoYVFxaFVEUHptdElwRjBhQl9DenJUckRv?oc=5",
-          "pubDate": "Mon, 30 Nov 2026 08:00:00 GMT"
-        },
-        {
           "title": "Major Responsible Investment Examples | Sustainability | Nippon Life Insurance Company",
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5PRUQ4ejI2UVlBWDQ0X0EzUkswMzlVcnZhZUVvS2hyajNoRGwxRzh2VF9KLVczRHp5ZktNV3VPUm0zNl9FaG95SXJ2azVpVzRBN3c2aXhwVFRZNnRaTmNMcHhXMWtTTEZ4Zi1zTnU5QTA?oc=5",
@@ -1132,6 +796,12 @@
           "source": "日本生命保険相互会社",
           "url": "https://news.google.com/rss/articles/CBMiY0FVX3lxTE1vTEVXSVdwM3ZrUmJtdHdhSVU3TF9EcmMyR2JNQ05icEhSOTA1cG5mRVRLX0pPdkFKZDhyY1VUTjM1QmVLV2hQdkk0dEpiSG05YzB3S2VWaU14bEVZVktiMEhsaw?oc=5",
           "pubDate": "Thu, 29 Jun 2023 13:15:42 GMT"
+        },
+        {
+          "title": "Investment in the European Infrastructure Debt Fund Managed by DWS | Newsroom | Nippon Life Insurance Company",
+          "source": "日本生命保険相互会社",
+          "url": "https://news.google.com/rss/articles/CBMiX0FVX3lxTFBuSmtFTDlkQzItMkxmMGZtNkFHbHl2Z0FzU1pvcTA0Z0drQ1pLVS1zanNHZUZqa09fenZDQnZHLVNYSUZtVGVoY01La2FTZUJUSVN4SzFwanRXNHpOUUJj?oc=5",
+          "pubDate": "Tue, 04 Nov 2025 08:00:00 GMT"
         }
       ]
     },
@@ -1206,74 +876,8 @@
       ]
     },
     "Nochu": {
-      "source": {
-        "type": "domain-news",
-        "label": "nochubank.or.jp",
-        "kind": "google-news",
-        "query": "site:nochubank.or.jp"
-      },
-      "items": [
-        {
-          "title": "Corporate Overview｜The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTFB4NWJyVTRmR280eGo4amlsR3QzQ0JWZ2I1clR6RTYtQXBONHdBVUdEWl96a2sxdDhNQ3Z5Qi1rcmNsM25xZ3FpOUZnR2tSUVJ0QWlXc1F4WUs?oc=5",
-          "pubDate": "Tue, 27 Oct 2026 23:49:57 GMT"
-        },
-        {
-          "title": "Financial Information｜The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1fMG54M0FtZnZBWlBmWVlRT0tDemF5Qm00SnBhaWlRTlM0TUhlUkVHZDhYV3hUUUlNcDZsMG5RZjdsNDNScGVweTVyeTNkOW5DazN4Ng?oc=5",
-          "pubDate": "Thu, 31 Aug 2017 03:09:08 GMT"
-        },
-        {
-          "title": "Sustainability｜The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE5YRHR2UjFvaE11TTZUZnV5NmxlY1FUR3pUUUlLSEZWTEluNkZTSnpSMXA5Ynl0cFphb3g1Qzg2UWJxOS1kdF9mRy1Ra3Z0Uk9icVh1akFpcnFSQQ?oc=5",
-          "pubDate": "Sat, 11 Sep 2021 16:02:19 GMT"
-        },
-        {
-          "title": "Policy on Website Accessibility Measures｜The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE1PS2JyMnJRMEd0bHZCME1vNHdhTl9uMTVSMnlVN2ZkQkhuNkxkZ2VldDgtbExDU3VVVG04Zlg2dC1XZ2JzNVIyUHhsTTl5QW40RmMyVk45YTQ?oc=5",
-          "pubDate": "Wed, 04 Jun 2025 02:38:17 GMT"
-        },
-        {
-          "title": "Management｜The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1GQVdSQkV3Qk1hYnBSbWxTaGFRcEU2VU4xa0RodU5tVUFkNGJ1V01ST05QZjltM2hsczkwR2JtYnoweTRmMjYtR1AwZmQtM2MxT3VsbzhUSGl5Zw?oc=5",
-          "pubDate": "Tue, 27 Oct 2026 23:49:57 GMT"
-        },
-        {
-          "title": "The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiRkFVX3lxTE1GVGJuR1BTclFUZ3dENmVkOXdYQ1h5OF8zX25FTUhjWjJnU1UtNngxcUNWcW9TY1U3cVkyNjVjazN0cnJJeHc?oc=5",
-          "pubDate": "Mon, 23 May 2016 04:48:22 GMT"
-        },
-        {
-          "title": "About The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE9LWWNpbk1XSGh1Zm93a01IMk1sa29TTHExSUtkMGxzZWlzdkxpZzZBdXljTjBqZEYzalZ5dVVpUGpqa0liQWlxLXh0OTlFZw?oc=5",
-          "pubDate": "Mon, 23 May 2016 04:54:03 GMT"
-        },
-        {
-          "title": "Annual Reports / Integrated Reports Archive｜The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5pOGRQdHRFZUxPeTFPN0JIUXZfeng5M2R3RkdNcHA4dHd0WmZMbkVJS2J5a0lXWjRudzctSmF6ME0xUmlPNy0xbHY0eDlBOFBMZjVfODlOYzh5N1dUT0ZHbXAyZ0JuQjA?oc=5",
-          "pubDate": "Fri, 30 Oct 2026 13:10:51 GMT"
-        },
-        {
-          "title": "Head Office｜The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5VSF9PakJMOTVFNkxocm5ldXZ5ZE1OcFRTcjNwbHN5TWNQT3VzZmlRZ243OC1KdjZ2OGl3MzFtT0lUclRmU0FUbEZwOXc2TTBjcVQ3MHd5S1BlYUtuWW9Tel8xZ0wyUQ?oc=5",
-          "pubDate": "Wed, 28 Oct 2026 06:51:12 GMT"
-        },
-        {
-          "title": "Warning about scam websites and counterfeit e-mails｜The Norinchukin Bank",
-          "source": "農林中央金庫",
-          "url": "https://news.google.com/rss/articles/CBMicEFVX3lxTE5IRUNTVHBPUEprTU9qRlNSdmNQUHZ4QzQ5eFVyZmJmc2pBblZXMk5JMGdRTjhURGM3WXZnMUlzUE5uTVYwR1I4UDR0bGxaRkgzUXV1YTJEcEtJTEUxTk1mcEllOURUMk92OU5QOG1DWTA?oc=5",
-          "pubDate": "Sat, 31 Oct 2026 07:50:59 GMT"
-        }
-      ]
+      "source": null,
+      "items": []
     }
   }
 }
