@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T05:52:05Z",
+  "generated_at": "2027-01-01T14:41:03Z",
   "clients": [
     {
       "name": "AIA Group",
@@ -398,18 +398,6 @@
           "pubDate": "Wed, 05 Feb 2025 08:00:00 GMT"
         },
         {
-          "title": "SFG's Business Results for 1Q 2026 (Including Script)",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPNzRSdmhTcTg3eVJMazZsYlFJTVkwNmpnZ0loSDVYV05WY2VCZ0xVNUNPWXRvTXgzQmNIOWx1a1dGc1hBd3FkMEVOcl9NRXlLLVFBbHhLWENfLXR1aWQySHhULUxqTHU1eVdqcE4zSGdjYk5TNHdTYm1fUVRESDZ4a3VSTQ?oc=5",
-          "pubDate": "Thu, 23 Apr 2026 07:00:00 GMT"
-        },
-        {
-          "title": "슬라이드 1",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOY1prT21jcFVHSWhROFVxMURudHhncFFuaDdnVWc4ZkhUQkpuN0xScFFUamNyU1pDVXFGRmNWcnlVcmhwVndXOXFsY0xXVy1CU1dNVWYwdHdZcGRPN0c5eUhfSXFlTHNsWGRtTnU3bGhPM3NMRG01YW9nalN1b0d4YkQ1clhFdnJYLXlkMA?oc=5",
-          "pubDate": "Thu, 22 May 2025 21:05:51 GMT"
-        },
-        {
           "title": "- 신한금융그룹",
           "source": "",
           "url": "https://news.google.com/rss/articles/CBMiTkFVX3lxTE4ySTRNdWZlZExQMS1DSTFtTC1XdHI1LWw0YTRvb2tPRHhtQWx1UUwtb2pZdDdPZV9oVEsxeEFoelhqNjJ6R3lYTk41VTdjUQ?oc=5",
@@ -422,16 +410,28 @@
           "pubDate": "Wed, 24 Jul 2024 04:26:55 GMT"
         },
         {
-          "title": "SFG's Business Results for 2025 2Q (Including Script)",
-          "source": "신한금융그룹",
-          "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxOdUhpUThsS0JJbGJnRDlwZWlHOEVfQ1FQcjRnc1FBdFpidl9jN2V4eFY1R2tWeERyQWhhdHh3ZnVCRllHX3pWWlN1TUZyWTVJcExKMXg2c2YwVG9UTDhrcWh3UVhUM1gxOFBtZGtBeEFwT2FOalNEZE1EVUVJaXdPR0dkbw?oc=5",
-          "pubDate": "Fri, 25 Jul 2025 07:00:00 GMT"
-        },
-        {
           "title": "PowerPoint 프레젠테이션",
           "source": "신한금융그룹",
           "url": "https://news.google.com/rss/articles/CBMikAFBVV95cUxOVzVmaHhOWDljVGRBcVBqY2haVUFMZW1sbWlhY09OM3FFaEprcjhzNldRU0FMQ21RUEtneGJ1YnkzMTZHS1A5anpBNnE3bUN5RGlaRlVLZ2hPQXFfMTQtQXNsUVpHT1pmVW9qWEtTVEhsX3daMl8wSlZ4Ny1fcWtuNzVzeVRRQW9RdEg3VDlyMmY?oc=5",
           "pubDate": "Mon, 03 Jan 2022 08:00:00 GMT"
+        },
+        {
+          "title": "Shinhan Financial Group - Climate Change 2023",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOWDZJQkxlS2V4VFBsd0t4VWl2UldpOTNaU2lQR09xeVJvaHZiZFR4MGdMZURzeC1UWmt0aHZETkdGUTNnU2tHRWtFeTVpN0VCcDZPdS1YT1R0SGFBT1c0VGZHTGlBYXZUU2dVQUpRS0ZQLUZIZnRyV0FKcjVqeWY2NkF0MXFKeUY3cEZmV3NEQTZ0QXIyX19v?oc=5",
+          "pubDate": "Thu, 07 May 2026 14:42:25 GMT"
+        },
+        {
+          "title": "新韓金融グループ-",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMibkFVX3lxTFBTY2MyU1c5NWtSRDFMSXEyU096ZDdKanFCV19JMENzOEJxZ3k1TmpsOVVCQjV4VUZOV2lkWWQzdWVoaWtlREVHeWcyRVpPSkdxWnJIZDZyVUNPMENveTIwNEhBX0QyQ09jZWRwVXln?oc=5",
+          "pubDate": "Mon, 16 Sep 2024 16:13:30 GMT"
+        },
+        {
+          "title": "PowerPoint 프레젠테이션",
+          "source": "신한금융그룹",
+          "url": "https://news.google.com/rss/articles/CBMilwFBVV95cUxOaEEzRjFYZ3NaZFVHM0VTZ1paV2pyNUVOM2ZyVDd6OU03SFQyNFRQOVczS0NXdGRzQl9aX3QtTmpKN3ZiQ1NYTzdtWGRIX01vSW82QnpZcDZQTDJkZjZ1Z3hDMFFOWUlZYTBHTjREeFFNcmx5VVlaSzJnWXlkb25rT1FxNDhrWkVCX3YwWVJXYnVIbEZhQ2ZF?oc=5",
+          "pubDate": "Mon, 29 Dec 2025 13:03:07 GMT"
         }
       ]
     },
@@ -1040,6 +1040,12 @@
           "pubDate": "Thu, 29 Oct 2026 05:35:32 GMT"
         },
         {
+          "title": "NSW Sustainability Bond Framework 2024 - TCorp",
+          "source": "NSW Government",
+          "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE5Fa1VodlA4aktpX3ZkT0hoNnBYLTJvR3BIYVQxSldiaS1OTlUyWW0yUU5sVGJoczNWdUhBR2hvaWdxYmhCbHA4NGZ3MWRPRms2ZENfams1YTJDMk9BSkh6dENqTENkTGdsUlZBZkNRdktxRjVhclZQN3JkVVhWUQ?oc=5",
+          "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT"
+        },
+        {
           "title": "Performance Summary Report – October 2026 - TCorp",
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE90OURyeDh3bnVDY0ZBOWRtbmdnaG41ZTFLdmhHWUN2TE4yV010a283UjNGRm1LeXBmRV9XaXFpenFFazJZWHREbEJablJYdzByd2dQalV1ck1pSnRUbXlTYzE2bkY2ekFxekRXN0RtZ3o1cldzRUNwa3FR?oc=5",
@@ -1056,12 +1062,6 @@
           "source": "NSW Government",
           "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPRG40UmJWS3Z1OFR3b0Q3N0NYbW5QUUlXUjhPY3RDNGdDYlZvcFNkU2pWZk1NOVYycmpCeWdZVWtrZTlEM0JOc0Q3cHU1WlBMbVJLU2tsdnIwOTNVX2FKY2dHQ1JUWE5haUVXREZZdWdSY1JsNVhWcm14NkF4clJnUXZlNndxSEh5Wmk1YjJneDE4ZTkwZUk2cVY5WHJwR1hJOVJkUWhlc3M3QjM2ZzlSYnF4cHFPdw?oc=5",
           "pubDate": "Mon, 24 Aug 2026 07:00:00 GMT"
-        },
-        {
-          "title": "TCorp Annual Report 2026 - TCorp",
-          "source": "NSW Government",
-          "url": "https://news.google.com/rss/articles/CBMia0FVX3lxTE5jckdYTTV6bEN2WjlRdEZ0N25JcUdQLWVWbTV2YTRhSzVLOVFhTHVpSmJRZmRjX1lCQlRmRE1RNG11Y1d4R2ZQbndmdjluWUk1bUFZdF9STnNvQVAzaWY5QzJDTjhfVGtjNjVF?oc=5",
-          "pubDate": "Thu, 29 Oct 2026 07:00:00 GMT"
         }
       ]
     },
